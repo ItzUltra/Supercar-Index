@@ -420,22 +420,10 @@ const bmwCars = [
 
         images: [
          {
-            src: "images/bmw/m5cop-1.jpg",
-            license: "CC BY-SA 3.0",
-            author: "Mr.choppers",
-            source: "https://commons.wikimedia.org/wiki/File:2018_BMW_M5_Competition_in_Alpinwei%C3%9F,_front_left.jpg"
-        },
-        {
-            src: "images/bmw/m5cmp-2.jpg",
-            license: "CC BY-SA 3.0",
-            author: "Mr.choppers",
-            source: "https://commons.wikimedia.org/wiki/File:2018_BMW_M5_Competition_in_Alpinwei%C3%9F,_rear_left.jpg"
-        },
-        {
-            src: "images/bmw/m5cmp-3.jpg",
-            license: "CC BY 4.0",
-            author: "OWS Photography",
-            source: "https://commons.wikimedia.org/wiki/File:BMW_M5_Competition_(F90)_Washington_DC_Metro_Area,_USA.jpg"
+            src: "images/bmw/nighthawk-1.jpg",
+            license: "CC BY-SA 2.0",
+            author: "Alexandre Prevot",
+            source: "https://commons.wikimedia.org/wiki/File:BMW_M5_F10_-_Flickr_-_Alexandre_Pr%C3%A9vot_(14).jpg"
         }
     ]
 
