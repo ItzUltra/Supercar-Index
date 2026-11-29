@@ -87,6 +87,8 @@ const chevroletCars = [
 
         location: "unknown",
 
+   description: "3rd generation Corvette,  note: Week oil crisis engines are not included",
+
         images: [
          {
             src: "images/chevrolet/grandsort-1.jpg",
