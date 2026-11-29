@@ -28,10 +28,10 @@ const chevroletCars = [
 
         weight: "1400-1550 kg",
 
-        productionCount: "5",
-        price: "$15-20M",
+        productionCount: "around 117K",
+        price: "$60k-1.4M (depending on the engine)",
 
-        location: "Simeone Foundation Automotive Museum, Philadelphia",
+        location: "unknown",
 
         images: [
          {
@@ -80,10 +80,10 @@ const chevroletCars = [
 
         weight: "898 kg",
 
-        productionCount: "around 117K",
-        price: "$60K-1.4M (depending on engine)",
+        productionCount: "5",
+        price: "$15-20M",
 
-        location: "unknown",
+        location: "Simeone Foundation Automotive Museum, Philadelphia",
 
         images: [
          {
