@@ -91,10 +91,28 @@ const chevroletCars = [
 
         images: [
          {
-            src: "images/chevrolet/grandsort-1.jpg",
-            license: "CC BY-SA 3.0",
-            author: "Bjoertvedt",
-            source: "https://commons.wikimedia.org/wiki/File:Chevrolet_1962_Grand_Sport_IMG_3006.jpg"
+            src: "images/chevrolet/c3-1.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Aos. 1905",
+            source: "https://commons.wikimedia.org/wiki/File:Chevrolet_Corvette_Convertible_(C3,_1968)_(front_three-quarter_view)_at_GLION_MUSEUM.jpg"
+        },
+          {
+            src: "images/chevrolet/c3-2.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Aos. 1905",
+            source: "https://commons.wikimedia.org/wiki/File:Chevrolet_Corvette_Convertible_(C3,_1968)_(rear_three-quarter_view)_at_GLION_MUSEUM.jpg"
+        },
+          {
+            src: "images/chevrolet/c3-3.jpg",
+            license: "CC BY-SA 4.0",
+            author: "ZidaneHartono",
+            source: "https://commons.wikimedia.org/wiki/File:1975_Chevrolet_Corvette_C3_USA175_@_UWA_Car_Park_9,Crawley_(cropped).jpg"
+        },
+         {
+            src: "images/chevrolet/c3-4.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:Chevrolet_Corvette_C3_2.jpg"
         }
     ]
 
