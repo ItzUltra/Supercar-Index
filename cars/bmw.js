@@ -390,6 +390,60 @@ const bmwCars = [
 
  {
         brand: "BMW",
+        model: "M5 Nighthawk",
+
+        production: "2013",
+        country: "Germany",
+
+        engine: "4.4l twinturbo S63TU V8",
+        power: "575 hp",
+        torque: "680 Nm",
+
+        transmission: "7-speed manual",
+        drivetrain: "RWD",
+
+        acceleration: "4.2 s",
+        topSpeed: "250 km/h",
+
+        length: "4910 mm",
+        width: "1891 mm",
+        height: "1467 mm",
+
+        weight: "1870 kg",
+
+        productionCount: "10",
+        price: "$70-100K",
+
+        location: "unknown",
+
+  description: "Better than the M5, Worse than the M5 CS",
+
+        images: [
+         {
+            src: "images/bmw/m5cop-1.jpg",
+            license: "CC BY-SA 3.0",
+            author: "Mr.choppers",
+            source: "https://commons.wikimedia.org/wiki/File:2018_BMW_M5_Competition_in_Alpinwei%C3%9F,_front_left.jpg"
+        },
+        {
+            src: "images/bmw/m5cmp-2.jpg",
+            license: "CC BY-SA 3.0",
+            author: "Mr.choppers",
+            source: "https://commons.wikimedia.org/wiki/File:2018_BMW_M5_Competition_in_Alpinwei%C3%9F,_rear_left.jpg"
+        },
+        {
+            src: "images/bmw/m5cmp-3.jpg",
+            license: "CC BY 4.0",
+            author: "OWS Photography",
+            source: "https://commons.wikimedia.org/wiki/File:BMW_M5_Competition_(F90)_Washington_DC_Metro_Area,_USA.jpg"
+        }
+    ]
+
+    },
+
+ 
+ {
+        brand: "BMW",
         model: "I8",
 
         production: "2014-2020",
