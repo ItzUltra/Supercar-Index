@@ -449,6 +449,48 @@ const bmwCars = [
         productionCount: "10",
         price: "$70-100K",
 
+        location: "The BMW Group Classic Collection",
+
+  description: "Handmade M5 wagon,  400th car on the website",
+
+        images: [
+         {
+            src: "images/bmw/nightawk-1.jpg",
+            license: "CC BY-SA 2.0",
+            author: "Alexandre Prevot",
+            source: "https://commons.wikimedia.org/wiki/File:BMW_M5_F10_-_Flickr_-_Alexandre_Pr%C3%A9vot_(14).jpg"
+        }
+    ]
+
+    },
+
+
+ {
+        brand: "BMW",
+        model: "M5 Touring E34",
+
+        production: "1992-1995",
+        country: "Germany",
+
+        engine: "3.8l S38B38 inline-6",
+        power: "340 hp",
+        torque: "400 Nm",
+
+        transmission: "5 or 6-speed manual",
+        drivetrain: "RWD",
+
+        acceleration: "5.9 s",
+        topSpeed: "250 km/h",
+
+        length: "4720 mm",
+        width: "1751 mm",
+        height: "1392 mm",
+
+        weight: "1700 kg",
+
+        productionCount: "891",
+        price: "$50-100K",
+
         location: "unknown",
 
   description: "Full Black tuned M5 for Japan",
