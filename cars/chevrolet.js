@@ -57,16 +57,16 @@ const chevroletCars = [
     },
  
 
- {
+  {
         brand: "Chevrolet",
-        model: "Corvette Grand Sport",
+        model: "Corvette C3",
 
-        production: "1963",
+        production: "1968-1982",
         country: "USA",
 
-        engine: "6.2l 377 cu in V8",
-        power: "485 hp",
-        torque: "500 Nm",
+        engine: "5.4l 327 V8 / 5.4l 327 L79 V8 / 7l 427 L36 V8 / 7l 427 L68 tri power V8 / 7l 427 L68 tri power V8 / 7l 427 L89 V8 / 7l 427 L88 V8 / 5.7l 350 V8 / 5.7l 350 L46 V8 / 5.7l 350 LT-1 V8 / 7.4l 454 LS5 V8 / 7.4l 454 LS6 V8 / 7.4l 454 LS4 V8 / 5.7l 350 L82 V8",
+        power: "300 / 350 / 390 / 400 / 435 / 435 / 430 / 300 / 350 / 370 / 390 / 425 / 275 / 250 hp",
+        torque: "488 / 488 / 624 / 624 / 624 / 624 / 658 / 515 / 515 / 515 / 678 / 563 / 556 / 380 Nm",
 
         transmission: "4-speed manual",
         drivetrain: "RWD",
@@ -152,6 +152,46 @@ const chevroletCars = [
         }
     ]
 
-    }
-   
+    },
+
+
+  {
+        brand: "Chevrolet",
+        model: "Corvette Grand Sport",
+
+        production: "1963",
+        country: "USA",
+
+        engine: "6.2l 377 cu in V8",
+        power: "485 hp",
+        torque: "500 Nm",
+
+        transmission: "4-speed manual",
+        drivetrain: "RWD",
+
+        acceleration: "4.5 s",
+        topSpeed: "282 km/h",
+
+        length: "4394 mm",
+        width: "1778 mm",
+        height: "1321 mm",
+
+        weight: "898 kg",
+
+        productionCount: "5",
+        price: "$15-20M",
+
+        location: "Simeone Foundation Automotive Museum, Philadelphia",
+
+        images: [
+         {
+            src: "images/chevrolet/grandsport-1.jpg",
+            license: "CC BY-SA 3.0",
+            author: "Bjoertvedt",
+            source: "https://commons.wikimedia.org/wiki/File:Chevrolet_1962_Grand_Sport_IMG_3006.jpg"
+        }
+    ]
+
+    },
+ 
 ];
