@@ -455,7 +455,7 @@ const bmwCars = [
 
         images: [
          {
-            src: "images/bmw/nightawk-1.jpg",
+            src: "images/bmw/nighthawk-1.jpg",
             license: "CC BY-SA 2.0",
             author: "Alexandre Prevot",
             source: "https://commons.wikimedia.org/wiki/File:BMW_M5_F10_-_Flickr_-_Alexandre_Pr%C3%A9vot_(14).jpg"
