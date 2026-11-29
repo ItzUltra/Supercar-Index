@@ -184,6 +184,48 @@ const chevroletCars = [
 
     },
 
+
+ {
+        brand: "Chevrolet",
+        model: "Corvette C3 ZR2",
+
+        production: "1971",
+        country: "USA",
+
+        engine: "7.4l 454 LS6 V8",
+        power: "425 hp",
+        torque: "624 Nm",
+
+        transmission: "4-speed manual",
+        drivetrain: "RWD",
+
+        acceleration: "5 s",
+        topSpeed: "240 km/h",
+
+        length: "4625 mm",
+        width: "1753 mm",
+        height: "1214 mm",
+
+        weight: "1500 kg",
+
+        productionCount: "12",
+        price: "$800K-1.5M",
+
+        location: "unknown",
+
+   description: "A lighter and faster C3 (Zr1 gen 2)",
+
+        images: [
+         {
+            src: "images/chevrolet/grandsort-1.jpg",
+            license: "CC BY-SA 3.0",
+            author: "Bjoertvedt",
+            source: "https://commons.wikimedia.org/wiki/File:Chevrolet_1962_Grand_Sport_IMG_3006.jpg"
+        }
+    ]
+
+    },
+
  
     {
         brand: "Chevrolet",
