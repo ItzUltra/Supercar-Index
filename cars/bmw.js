@@ -258,22 +258,22 @@ const bmwCars = [
 
         images: [
          {
-            src: "images/bmw/m5s-1.jpg",
-            license: "CC BY-SA 4.0",
-            author: "Calreyn88",
-            source: "https://commons.wikimedia.org/wiki/File:2021_BMW_M5_CS_3.jpg"
-        },
-        {
-            src: "images/bmw/m5c-2.jpg",
+            src: "images/bmw/m5-1.jpg",
             license: "CC BY-SA 4.0",
             author: "MrWalkr",
-            source: "https://commons.wikimedia.org/wiki/File:2021_BMW_M5_CS_Rear_F90.jpg"
+            source: "https://commons.wikimedia.org/wiki/File:2007_BMW_M5_E60.jpg"
         },
         {
-            src: "images/bmw/m5c-3.jpg",
+            src: "images/bmw/m5-2.jpg",
             license: "CC BY-SA 4.0",
-            author: "MrWalkr",
-            source: "https://commons.wikimedia.org/wiki/File:2021_BMW_M5_CS_BS_O24.jpg"
+            author: "Ethan Llamas",
+            source: "https://commons.wikimedia.org/wiki/File:BMW_M5_E60_Interlagos_Blue_Metallic_02.jpg"
+        },
+        {
+            src: "images/bmw/m5-3.jpg",
+            license: "CC BY 4.0",
+            author: "OWS Photography",
+            source: "https://commons.wikimedia.org/wiki/File:BMW_M5_(E60)_Greater_Toronto_Area,_Canada.jpg"
         }
     ]
 
