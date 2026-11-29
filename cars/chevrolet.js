@@ -33,6 +33,8 @@ const chevroletCars = [
 
         location: "unknown",
 
+ description: " The Stingray the 2nd generation corvette",
+
         images: [
          {
             src: "images/chevrolet/c2-1.jpg",
@@ -68,26 +70,26 @@ const chevroletCars = [
         power: "300 / 350 / 390 / 400 / 435 / 435 / 430 / 300 / 350 / 370 / 390 / 425 / 275 / 250 hp",
         torque: "488 / 488 / 624 / 624 / 624 / 624 / 658 / 515 / 515 / 515 / 678 / 563 / 556 / 380 Nm",
 
-        transmission: "4-speed manual",
+        transmission: "3 or 4-speed manual",
         drivetrain: "RWD",
 
-        acceleration: "4.5 s",
-        topSpeed: "282 km/h",
+        acceleration: "5-10 s",
+        topSpeed: "180-250 km/h",
 
-        length: "4394 mm",
-        width: "1778 mm",
-        height: "1321 mm",
+        length: "4625 mm",
+        width: "1753 mm",
+        height: "1214 mm",
 
-        weight: "898 kg",
+        weight: "1500-1650 kg",
 
-        productionCount: "5",
-        price: "$15-20M",
+        productionCount: "around 542K",
+        price: "$25K-3M (depending on engine)",
 
-        location: "Simeone Foundation Automotive Museum, Philadelphia",
+        location: "unknown",
 
         images: [
          {
-            src: "images/chevrolet/grandsport-1.jpg",
+            src: "images/chevrolet/grandsort-1.jpg",
             license: "CC BY-SA 3.0",
             author: "Bjoertvedt",
             source: "https://commons.wikimedia.org/wiki/File:Chevrolet_1962_Grand_Sport_IMG_3006.jpg"
@@ -124,6 +126,8 @@ const chevroletCars = [
         price: "$85-140K",
 
         location: "unknown",
+
+     description: "8th generation corvette",
 
         images: [
          {
@@ -182,6 +186,8 @@ const chevroletCars = [
         price: "$15-20M",
 
         location: "Simeone Foundation Automotive Museum, Philadelphia",
+
+   description: "C2 race car",
 
         images: [
          {
