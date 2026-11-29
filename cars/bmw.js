@@ -177,6 +177,66 @@ const bmwCars = [
 
     },
 
+
+ {
+        brand: "BMW",
+        model: "M4 GTS",
+
+        production: "2016",
+        country: "Germany",
+
+        engine: "3l twinturbo S55 inline-6",
+        power: "500 hp",
+        torque: "600 Nm",
+
+        transmission: "7-speed manual",
+        drivetrain: "RWD",
+
+        acceleration: "3.8 s",
+        topSpeed: "305 km/h",
+
+        length: "4671 mm",
+        width: "1870 mm",
+        height: "1383 mm",
+
+        weight: "1510 kg",
+
+        productionCount: "700",
+        price: "$90-130K",
+
+        location: "BMW Museum Golden Beach, Dnipro",
+
+     description: "limited flagship of M4s",
+
+        images: [
+         {
+            src: "images/bmw/m4cop-1.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Alexander-93",
+            source: "https://commons.wikimedia.org/wiki/File:2024_BMW_M4_(G82)_Competition_IMG_9367.jpg"
+        },
+        {
+            src: "images/bmw/m4cop-2.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Alexander-93",
+            source: "https://commons.wikimedia.org/wiki/File:2024_BMW_M4_(G82)_Competition_IMG_9375.jpg"
+        },
+        {
+            src: "images/bmw/m4com-3.jpg",
+            license: "CC BY-SA 2.0",
+            author: "Damian B Oh",
+            source: "https://commons.wikimedia.org/wiki/File:BMW_G83_M4_Convertible_Competition_M_xDrive_Alpine_White_(2).jpg"
+        },
+        {
+            src: "images/bmw/m4cmp-4.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Alexander Migl",
+            source: "https://commons.wikimedia.org/wiki/File:BMW_M4_(G82)_Competition_IMG_4892_retouched.jpg"
+        }
+    ]
+
+    },
+
  
 {
         brand: "BMW",
