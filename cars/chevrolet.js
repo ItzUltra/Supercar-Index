@@ -133,10 +133,10 @@ const chevroletCars = [
 
         images: [
          {
-            src: "images/chevrolet/grandsort-1.jpg",
-            license: "CC BY-SA 3.0",
-            author: "Bjoertvedt",
-            source: "https://commons.wikimedia.org/wiki/File:Chevrolet_1962_Grand_Sport_IMG_3006.jpg"
+            src: "images/chevrolet/zl1-1.jpg",
+            license: "CC BY 2.0",
+            author: "Sicnag",
+            source: "https://commons.wikimedia.org/wiki/File:1969_Chevrolet_C3_Corvette_Roadster_427_(23095311616).jpg"
         }
     ]
 
@@ -175,10 +175,10 @@ const chevroletCars = [
 
         images: [
          {
-            src: "images/chevrolet/grandsort-1.jpg",
+            src: "images/chevrolet/c3zr1-1.jpg",
             license: "CC BY-SA 3.0",
-            author: "Bjoertvedt",
-            source: "https://commons.wikimedia.org/wiki/File:Chevrolet_1962_Grand_Sport_IMG_3006.jpg"
+            author: "Rundvald",
+            source: "https://commons.wikimedia.org/wiki/File:Chevrolet-Corvette-C3-Stingray-verte-av.jpg"
         }
     ]
 
