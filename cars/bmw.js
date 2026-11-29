@@ -210,28 +210,16 @@ const bmwCars = [
 
         images: [
          {
-            src: "images/bmw/m4cop-1.jpg",
+            src: "images/bmw/m4gts-1.jpg",
             license: "CC BY-SA 4.0",
-            author: "Alexander-93",
-            source: "https://commons.wikimedia.org/wiki/File:2024_BMW_M4_(G82)_Competition_IMG_9367.jpg"
+            author: "MrWalkr",
+            source: "https://commons.wikimedia.org/wiki/File:2016_BMW_M4_GTS_BS_O24.jpg"
         },
         {
-            src: "images/bmw/m4cop-2.jpg",
+            src: "images/bmw/m4gts-2.jpg",
             license: "CC BY-SA 4.0",
-            author: "Alexander-93",
-            source: "https://commons.wikimedia.org/wiki/File:2024_BMW_M4_(G82)_Competition_IMG_9375.jpg"
-        },
-        {
-            src: "images/bmw/m4com-3.jpg",
-            license: "CC BY-SA 2.0",
-            author: "Damian B Oh",
-            source: "https://commons.wikimedia.org/wiki/File:BMW_G83_M4_Convertible_Competition_M_xDrive_Alpine_White_(2).jpg"
-        },
-        {
-            src: "images/bmw/m4cmp-4.jpg",
-            license: "CC BY-SA 4.0",
-            author: "Alexander Migl",
-            source: "https://commons.wikimedia.org/wiki/File:BMW_M4_(G82)_Competition_IMG_4892_retouched.jpg"
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:BMW_M4_GTS_6.jpg"
         }
     ]
 
