@@ -142,6 +142,48 @@ const chevroletCars = [
 
     },
 
+
+  {
+        brand: "Chevrolet",
+        model: "Corvette C3 ZR1",
+
+        production: "1970-1972",
+        country: "USA",
+
+        engine: "5.7l 350 LT-1 V8",
+        power: "370 hp",
+        torque: "515 Nm",
+
+        transmission: "4-speed manual",
+        drivetrain: "RWD",
+
+        acceleration: "5.5 s",
+        topSpeed: "225 km/h",
+
+        length: "4625 mm",
+        width: "1753 mm",
+        height: "1214 mm",
+
+        weight: "1500 kg",
+
+        productionCount: "53",
+        price: "$400-800K",
+
+        location: "unknown",
+
+   description: "A lighter and faster C3",
+
+        images: [
+         {
+            src: "images/chevrolet/grandsort-1.jpg",
+            license: "CC BY-SA 3.0",
+            author: "Bjoertvedt",
+            source: "https://commons.wikimedia.org/wiki/File:Chevrolet_1962_Grand_Sport_IMG_3006.jpg"
+        }
+    ]
+
+    },
+
  
     {
         brand: "Chevrolet",
