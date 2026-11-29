@@ -336,6 +336,41 @@ const bmwCars = [
 
  {
         brand: "BMW",
+        model: "M5 CSL",
+
+        production: "2009",
+        country: "Germany",
+
+        engine: "5.5l V10",
+        power: "630 hp",
+        torque: "unknown",
+
+        transmission: "7-speed manual",
+        drivetrain: "RWD",
+
+        acceleration: "unknown",
+        topSpeed: "unknown",
+
+        length: "4855 mm",
+        width: "1846 mm",
+        height: "1469 mm",
+
+        weight: "1630 kg",
+
+        productionCount: "1",
+        price: "unknown",
+
+        location: "The BMW Group Classic Collection",
+
+ description: "Prototype for engine tests",
+
+        images: []
+
+    },
+
+ 
+ {
+        brand: "BMW",
         model: "M5 Competition",
 
         production: "2018-2023",
@@ -416,7 +451,7 @@ const bmwCars = [
 
         location: "unknown",
 
-  description: "Better than the M5, Worse than the M5 CS",
+  description: "Full Black tuned M5 for Japan",
 
         images: [
          {
