@@ -225,6 +225,60 @@ const bmwCars = [
 
     },
 
+
+ {
+        brand: "BMW",
+        model: "M5",
+
+        production: "204-2010",
+        country: "Germany",
+
+        engine: "5l S85B50",
+        power: "507 hp",
+        torque: "520 Nm",
+
+        transmission: "7-speed automatic / 6-speed manual",
+        drivetrain: "RWD",
+
+        acceleration: "4.7 s",
+        topSpeed: "305 km/h",
+
+        length: "4855 mm",
+        width: "1846 mm",
+        height: "1469 mm",
+
+        weight: "1830 kg",
+
+        productionCount: "around 20k",
+        price: "$25-50K",
+
+        location: "unknown",
+
+ description: "Put that V10 in a family sedan yeeeeeeeeeesss!",
+
+        images: [
+         {
+            src: "images/bmw/m5s-1.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:2021_BMW_M5_CS_3.jpg"
+        },
+        {
+            src: "images/bmw/m5c-2.jpg",
+            license: "CC BY-SA 4.0",
+            author: "MrWalkr",
+            source: "https://commons.wikimedia.org/wiki/File:2021_BMW_M5_CS_Rear_F90.jpg"
+        },
+        {
+            src: "images/bmw/m5c-3.jpg",
+            license: "CC BY-SA 4.0",
+            author: "MrWalkr",
+            source: "https://commons.wikimedia.org/wiki/File:2021_BMW_M5_CS_BS_O24.jpg"
+        }
+    ]
+
+    },
+
  
 {
         brand: "BMW",
