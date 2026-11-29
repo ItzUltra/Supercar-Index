@@ -217,10 +217,10 @@ const chevroletCars = [
 
         images: [
          {
-            src: "images/chevrolet/grandsort-1.jpg",
-            license: "CC BY-SA 3.0",
-            author: "Bjoertvedt",
-            source: "https://commons.wikimedia.org/wiki/File:Chevrolet_1962_Grand_Sport_IMG_3006.jpg"
+            src: "images/chevrolet/zr2-1.jpg",
+            license: "CC BY 2.0",
+            author: "More Cars",
+            source: "https://commons.wikimedia.org/wiki/File:Chevrolet_Corvette_C3_(38313782246).jpg"
         }
     ]
 
