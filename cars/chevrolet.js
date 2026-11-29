@@ -100,6 +100,48 @@ const chevroletCars = [
 
     },
 
+
+ {
+        brand: "Chevrolet",
+        model: "Corvette C3 ZL1",
+
+        production: "1969",
+        country: "USA",
+
+        engine: "7l 427 cu in V8",
+        power: "430 hp",
+        torque: "576 Nm",
+
+        transmission: "4-speed manual",
+        drivetrain: "RWD",
+
+        acceleration: "4 s",
+        topSpeed: "270 km/h",
+
+        length: "4625 mm",
+        width: "1753 mm",
+        height: "1214 mm",
+
+        weight: "around 1650 kg",
+
+        productionCount: "2",
+        price: "$3-5M",
+
+        location: "The Suydam Collection",
+
+   description: "ultra rare C3 with an aluminium engine block",
+
+        images: [
+         {
+            src: "images/chevrolet/grandsort-1.jpg",
+            license: "CC BY-SA 3.0",
+            author: "Bjoertvedt",
+            source: "https://commons.wikimedia.org/wiki/File:Chevrolet_1962_Grand_Sport_IMG_3006.jpg"
+        }
+    ]
+
+    },
+
  
     {
         brand: "Chevrolet",
