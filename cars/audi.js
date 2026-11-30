@@ -32,6 +32,8 @@ const audiCars = [
 
         location: "Photobucket Collection",
 
+   description: "Final edtion of the first generation R8",
+
         images: [
          {
             src: "images/audi/r8v10prf-1.jpg",
