@@ -279,7 +279,49 @@ const bmwCars = [
 
     },
 
- 
+
+ {
+        brand: "BMW",
+        model: "M5 25th Anniversary",
+
+        production: "2009",
+        country: "Germany",
+
+        engine: "5l S85B50 V8",
+        power: "507 hp",
+        torque: "520 Nm",
+
+        transmission: "7-speed automatic / 6-speed manual",
+        drivetrain: "RWD",
+
+        acceleration: "4.7 s",
+        topSpeed: "305 km/h",
+
+        length: "4855 mm",
+        width: "1846 mm",
+        height: "1469 mm",
+
+        weight: "1830 kg",
+
+        productionCount: "24",
+        price: "unknown",
+
+        location: "BMW Group UK Historic Press Vehicles",
+
+ description: "Made for the 25th anniversary of M5s",
+
+        images: [
+         {
+            src: "images/bmw/m525th-1.jpg",
+            license: "CC BY.0",
+            author: "nakhon100",
+            source: "https://commons.wikimedia.org/wiki/File:BMW_M5_E60_(13922112716).jpg"
+        }
+    ]
+
+    },
+
+
 {
         brand: "BMW",
         model: "M5 CS",
