@@ -322,6 +322,48 @@ const bmwCars = [
     },
 
 
+  {
+        brand: "BMW",
+        model: "M5 Touring 25th Anniversary",
+
+        production: "2009",
+        country: "Germany",
+
+        engine: "5l S85B50 V8",
+        power: "507 hp",
+        torque: "520 Nm",
+
+        transmission: "7-speed automatic",
+        drivetrain: "RWD",
+
+        acceleration: "4.8 s",
+        topSpeed: "305 km/h",
+
+        length: "4860 mm",
+        width: "1850 mm",
+        height: "1512 mm",
+
+        weight: "1880 kg",
+
+        productionCount: "3",
+        price: "unknown",
+
+        location: "Mirage Motorsport Collection",
+
+ description: "",
+
+        images: [
+         {
+            src: "images/bmw/m525th-2.jpg",
+            license: "CC BY-SA 4.0",
+            author: "MrWalkr",
+            source: "https://commons.wikimedia.org/wiki/File:2007_BMW_M5_Touring.jpg"
+        }
+    ]
+
+    },
+
+ 
 {
         brand: "BMW",
         model: "M5 CS",
@@ -563,7 +605,7 @@ const bmwCars = [
 
   {
         brand: "BMW",
-        model: "M5 E61",
+        model: "M5 Touring E61",
 
         production: "2007-2010",
         country: "Germany",
