@@ -656,6 +656,48 @@ const bmwCars = [
 
     },
 
+
+ {
+        brand: "BMW",
+        model: "M5 W10 Experimental",
+
+        production: "2000",
+        country: "Germany",
+
+        engine: "5l Volkswagen W10",
+        power: "473 hp",
+        torque: "unknown",
+
+        transmission: "6-speed manual",
+        drivetrain: "RWD",
+
+        acceleration: "unknown",
+        topSpeed: "unknown",
+
+        length: "4784 mm",
+        width: "1800 mm",
+        height: "1437 mm",
+
+        weight: "1800 kg",
+
+        productionCount: "5",
+        price: "$285-400K",
+
+        location: "unknown",
+
+ description: "M5 test car with a W10 engine",
+
+        images: [
+         {
+            src: "images/bmw/m5w10exp-1.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Matti Blume",
+            source: "https://commons.wikimedia.org/wiki/File:Techno-Classica_2025,_Essen_(P1046102).jpg"
+        }
+    ]
+
+    },
+
  
  {
         brand: "BMW",
