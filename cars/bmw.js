@@ -230,10 +230,10 @@ const bmwCars = [
         brand: "BMW",
         model: "M5",
 
-        production: "204-2010",
+        production: "2004-2010",
         country: "Germany",
 
-        engine: "5l S85B50",
+        engine: "5l S85B50 V8",
         power: "507 hp",
         torque: "520 Nm",
 
@@ -513,6 +513,60 @@ const bmwCars = [
             license: "CC BY 2.0",
             author: "nakhon100",
             source: "https://commons.wikimedia.org/wiki/File:BMW_M5_Touring_E34_(7235780710).jpg"
+        }
+    ]
+
+    },
+
+
+  {
+        brand: "BMW",
+        model: "M5 E61",
+
+        production: "2007-2010",
+        country: "Germany",
+
+        engine: "5l S85B50 V8",
+        power: "507 hp",
+        torque: "520 Nm",
+
+        transmission: "7-speed automatic",
+        drivetrain: "RWD",
+
+        acceleration: "4.8 s",
+        topSpeed: "305 km/h",
+
+        length: "4860 mm",
+        width: "1850 mm",
+        height: "1512 mm",
+
+        weight: "1880 kg",
+
+        productionCount: "1025",
+        price: "$45-80K",
+
+        location: "The BMW Group Classic Collection",
+
+ description: "Put that V10 in a family wagon yeeeeeeeeeesss!",
+
+        images: [
+         {
+            src: "images/bmw/m5touring2-1.jpg",
+            license: "CC BY-SA 4.0",
+            author: "MrWalkr",
+            source: "https://commons.wikimedia.org/wiki/File:2007_BMW_M5_E60.jpg"
+        },
+        {
+            src: "images/bmw/m5touring2-2.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Ethan Llamas",
+            source: "https://commons.wikimedia.org/wiki/File:BMW_M5_E60_Interlagos_Blue_Metallic_02.jpg"
+        },
+        {
+            src: "images/bmw/m5touring2-3.jpg",
+            license: "CC BY 4.0",
+            author: "OWS Photography",
+            source: "https://commons.wikimedia.org/wiki/File:BMW_M5_(E60)_Greater_Toronto_Area,_Canada.jpg"
         }
     ]
 
