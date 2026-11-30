@@ -689,7 +689,7 @@ const bmwCars = [
 
         images: [
          {
-            src: "images/bmw/m5w10exp-1.jpg",
+            src: "images/bmw/w10exp-1.jpg",
             license: "CC BY-SA 4.0",
             author: "Matti Blume",
             source: "https://commons.wikimedia.org/wiki/File:Techno-Classica_2025,_Essen_(P1046102).jpg"
