@@ -124,6 +124,64 @@ const audiCars = [
 
  {
         brand: "Audi",
+        model: "R8 V10 Plus Exclusive Edition",
+
+        production: "2017",
+        country: "Germany",
+
+        engine: "5.2l v10",
+        power: "610 hp",
+        torque: "560 Nm",
+
+        transmission: "7-speed automatic",
+        drivetrain: "AWD",
+
+        acceleration: "3.2 s",
+        topSpeed: "330 km/h",
+
+        length: "4426 mm",
+        width: "1940 mm",
+        height: "1240 mm",
+
+        weight: "1555 kg",
+
+        productionCount: "25",
+        price: "$200-300K",
+
+        location: "Queudcars Collection",
+
+        images: [
+         {
+            src: "images/audi/r8v10perf-1.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Damian B Oh",
+            source: "https://commons.wikimedia.org/wiki/File:Audi_R8_V10_Performance_4S_green_(1).jpg"
+        },
+        {
+            src: "images/audi/r8v10perf-2.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Damian B Oh",
+            source: "https://commons.wikimedia.org/wiki/File:Audi_R8_V10_Performance_4S_green_(2).jpg"
+        },
+        {
+            src: "images/audi/r8v10perf-3.jpg",
+            license: "CC BY-SA 2.0",
+            author: "Alexandre Prevot",
+            source: "https://commons.wikimedia.org/wiki/File:Audi_R8_Coup%C3%A9_V10_performance_quattro_(49744721803).jpg"
+        },
+        {
+            src: "images/audi/r8v10perf-4.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:Audi_R8_V10_Performance.jpg"
+        }
+    ]
+
+    },
+
+ 
+ {
+        brand: "Audi",
         model: "R8 V10 Plus Selection 24h",
 
         production: "2016",
