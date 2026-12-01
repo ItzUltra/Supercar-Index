@@ -314,3 +314,71 @@ const jeepCars = [
     }
    
 ];
+
+
+ /* ========================================
+   Shelby CAR DATABASE
+======================================== */
+
+const shelbyCars = [
+
+    {
+        brand: "Shelby",
+        model: "Cobra Daytona Coupe",
+
+        production: "1964-1965",
+        country: "USA",
+
+        engine: "4.7l Ford 289 hi-po V8",
+        power: "390 hp",
+        torque: "500 Nm",
+
+        transmission: "4-speed manual",
+        drivetrain: "RWD",
+
+        acceleration: "4 s",
+        topSpeed: "305 km/h",
+
+        length: "4115 mm",
+        width: "1680 mm",
+        height: "1140 mm",
+
+        weight: "1040 kg",
+
+        productionCount: "6",
+        price: "$42M",
+
+        location: "Simeone Foundation Automotive Museum, Philadelphia",
+
+     description: "Cobra with a top, One of the fastest and most succesful race car at the time",
+
+        images: [
+         {
+            src: "images/american/trackhwk-1.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Alexander Migl",
+            source: "https://commons.wikimedia.org/wiki/File:Jeep_Grand_Cherokee_Trackhawk_Genf_2018.jpg"
+        },
+        {
+            src: "images/american/trachawk-2.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Alexander Migl",
+            source: "https://commons.wikimedia.org/wiki/File:Jeep_Grand_Cherokee_Trackhawk_Back_Genf_2018.jpg"
+        },
+          {
+            src: "images/american/trachawk-3.jpg",
+            license: "CC BY 4.0",
+            author: "OWS Photography",
+            source: "https://commons.wikimedia.org/wiki/File:Jeep_Grand_Cherokee_Trackhawk_(WK2)_Washington_DC_Metro_Area,_USA_(5).jpg"
+        },
+          {
+            src: "images/american/trachawk-4.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Matti Blume",
+            source: "https://commons.wikimedia.org/wiki/File:Geiger_Jeep_Trackhawk,_TWB_2018,_Friedrichshafen_(OW1A0528).jpg"
+        }
+    ]
+
+    }
+   
+];
