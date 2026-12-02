@@ -102,6 +102,7 @@ const cars = [
    ...gordonmurrayautomotivesCars,
     ...isoCars,
      ...keatingCars,
+    ...shelbyCars,
     ...tatraCars,
     ...zenvoCars
    
