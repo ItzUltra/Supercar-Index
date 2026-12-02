@@ -47,6 +47,52 @@ const toyotaCars = [
         }
     ]
 
+    },
+
+   
+    {
+        brand: "Toyota",
+        model: "GR Yaris",
+
+        production: "2020-",
+        country: "Japan",
+
+        engine: "1.6l turbocharged G16E-GTS inline-3",
+        power: "280 hp",
+        torque: "390 Nm",
+
+        transmission: "6-speed manual / 8-speed automatic",
+        drivetrain: "AWD",
+
+        acceleration: "5.2 s",
+        topSpeed: "230 km/h",
+
+        length: "3995 mm",
+        width: "1805 mm",
+        height: "1455 mm",
+
+        weight: "1280-1300 kg",
+
+        productionCount: "Currently in production",
+        price: "35-50K",
+
+        location: "unknown",
+
+        images: [
+           {
+            src: "images/toyota/gtoe-1.jpg",
+            license: "CC BY-SA 4.0",
+            author: "350z33",
+            source: "https://commons.wikimedia.org/wiki/File:ToyotaGTone2023Retromobile.jpg"
+        },
+        {
+            src: "images/toyota/gtoe-3.jpg",
+            license: "CC BY-SA 2.0",
+            author: "Andrew Basterfield",
+            source: "https://commons.wikimedia.org/wiki/File:Toyota_TS020_GT-one_-_Flickr_-_andrewbasterfield.jpg"
+        }
+    ]
+
     }
    
 ];
