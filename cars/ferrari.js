@@ -1010,6 +1010,55 @@ const ferrariCars = [
 
     },
 
+
+   {
+        brand: "Ferrari",
+        model: "308 GTS",
+
+        production: "1977-1980",
+        country: "Italy",
+
+        engine: "2.9l F106 V8",
+        power: "255 hp",
+        torque: "276 Nm",
+
+        transmission: "5-speed manual",
+        drivetrain: "RWD",
+
+        acceleration: "6.5 s",
+        topSpeed: "240 km/h",
+
+        length: "4230 mm",
+        width: "1720 mm",
+        height: "1120 mm",
+
+        weight: "1265 kg",
+
+        productionCount: "around 3200",
+        price: "$80-130K",
+
+        location: "unknown",
+
+    description: "308 GTS, One of the cheapest Ferrari",
+
+        images: [
+            {
+            src: "images/ferrari/288gtoeo-1.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:Ferrari_288_GTO_Evoluzione_(47877).jpg"
+        },
+           {
+            src: "images/ferrari/288gtevo-2.jpg",
+            license: "CC BY 4.0",
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:Ferrari_288_GTO_Evoluzione.jpg"
+        }
+        ]
+
+    },
+
+   
    {
         brand: "Ferrari",
         model: "458 Speciale",
