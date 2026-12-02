@@ -78,18 +78,32 @@ const toyotaCars = [
 
         location: "unknown",
 
+       description: "Made for the WRC, Won in 2022,2023,2025 and 2026",
+
         images: [
            {
-            src: "images/toyota/gtoe-1.jpg",
+            src: "images/toyota/gryaris-1.jpg",
             license: "CC BY-SA 4.0",
-            author: "350z33",
-            source: "https://commons.wikimedia.org/wiki/File:ToyotaGTone2023Retromobile.jpg"
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:2021_Toyota_GR_Yaris_Circuit_4WD_(67820).jpg"
         },
         {
-            src: "images/toyota/gtoe-3.jpg",
-            license: "CC BY-SA 2.0",
-            author: "Andrew Basterfield",
-            source: "https://commons.wikimedia.org/wiki/File:Toyota_TS020_GT-one_-_Flickr_-_andrewbasterfield.jpg"
+            src: "images/toyota/gryaris-2.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:2021_Toyota_GR_Yaris_Circuit_4WD_(55564).jpg"
+        },
+           {
+            src: "images/toyota/gryaris-3.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Alexander Migl",
+            source: "https://commons.wikimedia.org/wiki/File:Toyota_Yaris_Hybrid_GR_Sport_(XP210)_Automesse_Ludwigsburg_2022_1X7A5891.jpg"
+        },
+           {
+            src: "images/toyota/gryaris-4.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Tokumeigakarinoaoshima",
+            source: "https://commons.wikimedia.org/wiki/File:Suzuka_Fan_Thanksgiving_Day_2022_(31)_-_TOYOTA_GR_YARIS_RALLY_1_No.18_in_2022_FIA_World_Rally_Championship.jpg"
         }
     ]
 
