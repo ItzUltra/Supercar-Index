@@ -1043,16 +1043,16 @@ const ferrariCars = [
 
         images: [
             {
-            src: "images/ferrari/288gtoeo-1.jpg",
+            src: "images/ferrari/308gts-1.jpg",
             license: "CC BY-SA 4.0",
             author: "Calreyn88",
-            source: "https://commons.wikimedia.org/wiki/File:Ferrari_288_GTO_Evoluzione_(47877).jpg"
+            source: "https://commons.wikimedia.org/wiki/File:1982_Ferrari_308_GTSi.jpg"
         },
            {
-            src: "images/ferrari/288gtevo-2.jpg",
-            license: "CC BY 4.0",
-            author: "Calreyn88",
-            source: "https://commons.wikimedia.org/wiki/File:Ferrari_288_GTO_Evoluzione.jpg"
+            src: "images/ferrari/308gts-2.jpg",
+            license: "CC BY 2.0",
+            author: "nakhon100",
+            source: "https://commons.wikimedia.org/wiki/File:Ferrari_308_GTS_(8998157209).jpg"
         }
         ]
 
