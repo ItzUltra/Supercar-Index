@@ -354,28 +354,22 @@ const shelbyCars = [
 
         images: [
          {
-            src: "images/american/trackhwk-1.jpg",
+            src: "images/american/shelbydaytona-1.jpg",
             license: "CC BY-SA 4.0",
             author: "Alexander Migl",
-            source: "https://commons.wikimedia.org/wiki/File:Jeep_Grand_Cherokee_Trackhawk_Genf_2018.jpg"
+            source: "https://commons.wikimedia.org/wiki/File:Shelby_Cobra_Daytona_Coupe_(1965)_Solitude_Revival_2022_1X7A0004.jpg"
         },
         {
-            src: "images/american/trachawk-2.jpg",
-            license: "CC BY-SA 4.0",
-            author: "Alexander Migl",
-            source: "https://commons.wikimedia.org/wiki/File:Jeep_Grand_Cherokee_Trackhawk_Back_Genf_2018.jpg"
+            src: "images/american/shelbydaytona-2.jpg",
+            license: "CC BY 2.0",
+            author: "Jacob Frey 4A",
+            source: "https://commons.wikimedia.org/wiki/File:Shelby_Daytona_Coupe_(12574760374).jpg"
         },
           {
-            src: "images/american/trachawk-3.jpg",
-            license: "CC BY 4.0",
-            author: "OWS Photography",
-            source: "https://commons.wikimedia.org/wiki/File:Jeep_Grand_Cherokee_Trackhawk_(WK2)_Washington_DC_Metro_Area,_USA_(5).jpg"
-        },
-          {
-            src: "images/american/trachawk-4.jpg",
-            license: "CC BY-SA 4.0",
-            author: "Matti Blume",
-            source: "https://commons.wikimedia.org/wiki/File:Geiger_Jeep_Trackhawk,_TWB_2018,_Friedrichshafen_(OW1A0528).jpg"
+            src: "images/american/shelbydaytona-3.jpg",
+            license: "CC BY-SA 2.0",
+            author: "Kevin Decherf",
+            source: "https://commons.wikimedia.org/wiki/File:Shelby_Cobra_289_MkII_(1963)_(18678249850).jpg"
         }
     ]
 
