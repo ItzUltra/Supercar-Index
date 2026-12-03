@@ -1790,16 +1790,10 @@ const ferrariCars = [
 
         images: [
             {
-            src: "images/ferrari/599x-1.jpg",
-            license: "CC BY-SA 2.0",
-            author: "Ian Leech",
-            source: "https://commons.wikimedia.org/wiki/File:Ferrari_599XX_Evo_no._59.jpg"
-        },
-           {
-            src: "images/ferrari/599x-2.jpg",
-            license: "CC BY-SA 2.0",
-            author: "Ian Leech",
-            source: "https://commons.wikimedia.org/wiki/File:Ferrari_599XX_no._93.jpg"
+            src: "images/ferrari/612bicolore-1.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Herranderssvensson",
+            source: "https://commons.wikimedia.org/wiki/File:Ferrari_612_Scaglietti_60th_fl.jpg"
         }
         ]
 
@@ -1839,16 +1833,10 @@ const ferrariCars = [
 
         images: [
             {
-            src: "images/ferrari/599x-1.jpg",
-            license: "CC BY-SA 2.0",
-            author: "Ian Leech",
-            source: "https://commons.wikimedia.org/wiki/File:Ferrari_599XX_Evo_no._59.jpg"
-        },
-           {
-            src: "images/ferrari/599x-2.jpg",
-            license: "CC BY-SA 2.0",
-            author: "Ian Leech",
-            source: "https://commons.wikimedia.org/wiki/File:Ferrari_599XX_no._93.jpg"
+            src: "images/ferrari/612cornes-1.jpg",
+            license: "CC BY-SA 3.0",
+            author: "Charles01",
+            source: "https://commons.wikimedia.org/wiki/File:Ferrari_612_Scaglietti_5748cc_March_2008.JPG"
         }
         ]
 
@@ -1888,16 +1876,10 @@ const ferrariCars = [
 
         images: [
             {
-            src: "images/ferrari/599x-1.jpg",
+            src: "images/ferrari/612russian-1.jpg",
             license: "CC BY-SA 2.0",
-            author: "Ian Leech",
-            source: "https://commons.wikimedia.org/wiki/File:Ferrari_599XX_Evo_no._59.jpg"
-        },
-           {
-            src: "images/ferrari/599x-2.jpg",
-            license: "CC BY-SA 2.0",
-            author: "Ian Leech",
-            source: "https://commons.wikimedia.org/wiki/File:Ferrari_599XX_no._93.jpg"
+            author: "Ben",
+            source: "https://commons.wikimedia.org/wiki/File:Ferrari_612_Scaglietti_(6363289177).jpg"
         }
         ]
 
