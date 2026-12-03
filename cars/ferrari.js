@@ -1106,6 +1106,54 @@ const ferrariCars = [
 
     },
 
+
+   {
+        brand: "Ferrari",
+        model: "458 Challenge",
+
+        production: "2011-2013",
+        country: "Italy",
+
+        engine: "4.5l F136 FB V8",
+        power: "570 hp",
+        torque: "540 Nm",
+
+        transmission: "7-speed automatic",
+        drivetrain: "RWD",
+
+        acceleration: "3.4 s",
+        topSpeed: "325 km/h",
+
+        length: "4527 mm",
+        width: "1937 mm",
+        height: "1165 mm",
+
+        weight: "1210 kg",
+
+        productionCount: "443",
+        price: "$150-250K",
+
+        location: "Petersen Automotive Museum, Los Angeles",
+
+    description: "458 Italia racecar",
+
+        images: [
+            {
+            src: "images/ferrari/30gts-1.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:1982_Ferrari_308_GTSi.jpg"
+        },
+           {
+            src: "images/ferrari/30gts-2.jpg",
+            license: "CC BY 2.0",
+            author: "nakhon100",
+            source: "https://commons.wikimedia.org/wiki/File:Ferrari_308_GTS_(8998157209).jpg"
+        }
+        ]
+
+    },
+
    
    {
         brand: "Ferrari",
