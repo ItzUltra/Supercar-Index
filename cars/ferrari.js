@@ -1091,17 +1091,29 @@ const ferrariCars = [
 
         images: [
             {
-            src: "images/ferrari/30gts-1.jpg",
+            src: "images/ferrari/458-1.jpg",
             license: "CC BY-SA 4.0",
             author: "Calreyn88",
-            source: "https://commons.wikimedia.org/wiki/File:1982_Ferrari_308_GTSi.jpg"
+            source: "https://commons.wikimedia.org/wiki/File:Ferrari_458_Italia_red.jpg"
         },
            {
-            src: "images/ferrari/30gts-2.jpg",
+            src: "images/ferrari/458-2.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Christian Giersing",
+            source: "https://commons.wikimedia.org/wiki/File:Ferrari_458_Italia_for.jpg"
+        },
+{
+            src: "images/ferrari/458-3.jpg",
             license: "CC BY 2.0",
             author: "nakhon100",
-            source: "https://commons.wikimedia.org/wiki/File:Ferrari_308_GTS_(8998157209).jpg"
-        }
+            source: "https://commons.wikimedia.org/wiki/File:Ferrari_458_Italia_(5108952650).jpg"
+        },
+           {
+            src: "images/ferrari/458-4.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:2012_Ferrari_458_Italia_(12998).jpg"
+        } 
         ]
 
     },
@@ -1185,20 +1197,7 @@ const ferrariCars = [
 
     description: "A One off 458 with a camouflage paint",
 
-        images: [
-            {
-            src: "images/ferrari/30gts-1.jpg",
-            license: "CC BY-SA 4.0",
-            author: "Calreyn88",
-            source: "https://commons.wikimedia.org/wiki/File:1982_Ferrari_308_GTSi.jpg"
-        },
-           {
-            src: "images/ferrari/30gts-2.jpg",
-            license: "CC BY 2.0",
-            author: "nakhon100",
-            source: "https://commons.wikimedia.org/wiki/File:Ferrari_308_GTS_(8998157209).jpg"
-        }
-        ]
+        images: []
 
     },
 
