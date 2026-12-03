@@ -1406,6 +1406,66 @@ const ferrariCars = [
 
    {
         brand: "Ferrari",
+        model: "575 Maranello",
+
+        production: "2002-2006",
+        country: "Italy",
+
+        engine: "5.7l F133E V12",
+        power: "515 hp",
+        torque: "588 Nm",
+
+        transmission: "6-speed manual / 6-speed F1",
+        drivetrain: "RWD",
+
+        acceleration: "4.2 s",
+        topSpeed: "325 km/h",
+
+        length: "4550 mm",
+        width: "1935 mm",
+        height: "1277 mm",
+
+        weight: "1730 kg",
+
+        productionCount: "around 2000",
+        price: "$120-180K",
+
+        location: "unknown",
+
+      description: "V12 powered Ferrari GT",
+
+        images: [
+            {
+            src: "images/ferrari/599go-1.jpg",
+            license: "CC BY 2.0",
+            author: "richard",
+            source: "https://commons.wikimedia.org/wiki/File:Ferrari_599_festival_of_speed_2010.jpg"
+        },
+           {
+            src: "images/ferrari/599to-2.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Hendelsgeselschaft",
+            source: "https://commons.wikimedia.org/wiki/File:Ferrari_599_GTO,_Pau_2015_(3).jpg"
+        },
+            {
+            src: "images/ferrari/599to-3.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:Ferrari_599_GTO_Carugati_2.jpg"
+        },
+            {
+            src: "images/ferrari/599to-4.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:2011_Ferrari_599_GTO_sp25.j"
+        }
+        ]
+
+    },
+
+   
+   {
+        brand: "Ferrari",
         model: "599 GTO",
 
         production: "2010-2011",
