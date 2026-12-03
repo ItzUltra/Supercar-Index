@@ -1436,28 +1436,22 @@ const ferrariCars = [
 
         images: [
             {
-            src: "images/ferrari/599go-1.jpg",
+            src: "images/ferrari/575-1.jpg",
             license: "CC BY 2.0",
-            author: "richard",
-            source: "https://commons.wikimedia.org/wiki/File:Ferrari_599_festival_of_speed_2010.jpg"
+            author: "The Car Spy",
+            source: "https://commons.wikimedia.org/wiki/File:Ferrari_575_Maranello_F1_-_Flickr_-_The_Car_Spy_(27).jpg"
         },
            {
-            src: "images/ferrari/599to-2.jpg",
-            license: "CC BY-SA 4.0",
-            author: "Hendelsgeselschaft",
-            source: "https://commons.wikimedia.org/wiki/File:Ferrari_599_GTO,_Pau_2015_(3).jpg"
+            src: "images/ferrari/575-2.jpg",
+            license: "CC BY 2.0",
+            author: "The Car Spy",
+            source: "https://commons.wikimedia.org/wiki/File:Ferrari_575_Maranello_F1_-_Flickr_-_The_Car_Spy.jpg"
         },
             {
-            src: "images/ferrari/599to-3.jpg",
-            license: "CC BY-SA 4.0",
-            author: "Calreyn88",
-            source: "https://commons.wikimedia.org/wiki/File:Ferrari_599_GTO_Carugati_2.jpg"
-        },
-            {
-            src: "images/ferrari/599to-4.jpg",
-            license: "CC BY-SA 4.0",
-            author: "Calreyn88",
-            source: "https://commons.wikimedia.org/wiki/File:2011_Ferrari_599_GTO_sp25.j"
+            src: "images/ferrari/575-3.jpg",
+            license: "CC BY 2.0",
+            author: "Craig Howell",
+            source: "https://commons.wikimedia.org/wiki/File:Ferrari_550_Maranello_-_Flick_-_Concorso_Italiano_2005.jpg"
         }
         ]
 
