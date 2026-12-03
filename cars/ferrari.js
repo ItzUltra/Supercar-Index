@@ -1598,16 +1598,22 @@ const ferrariCars = [
 
         images: [
             {
-            src: "images/ferrari/599x-1.jpg",
-            license: "CC BY-SA 2.0",
-            author: "Ian Leech",
-            source: "https://commons.wikimedia.org/wiki/File:Ferrari_599XX_Evo_no._59.jpg"
+            src: "images/ferrari/612scaglietti-1.jpg",
+            license: "CC BY-SA 3.0",
+            author: "M 93",
+            source: "https://commons.wikimedia.org/wiki/File:Ferrari_612_Scaglietti_front.JPG"
         },
            {
-            src: "images/ferrari/599x-2.jpg",
-            license: "CC BY-SA 2.0",
-            author: "Ian Leech",
-            source: "https://commons.wikimedia.org/wiki/File:Ferrari_599XX_no._93.jpg"
+            src: "images/ferrari/612scaglietti-2.jpg",
+            license: "CC BY-SA 3.0",
+            author: "The359",
+            source: "https://commons.wikimedia.org/wiki/File:Ferrari_612_Scaglietti_Rear.JPG"
+        },
+            {
+            src: "images/ferrari/612scaglietti-3.jpg",
+            license: "CC BY 2.0",
+            author: "ilikewaffles11",
+            source: "https://commons.wikimedia.org/wiki/File:Ferrari_612_Scaglietti_(7145541185).jpg"
         }
         ]
 
