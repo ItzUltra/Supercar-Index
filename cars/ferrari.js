@@ -1854,6 +1854,55 @@ const ferrariCars = [
 
     },
 
+
+   {
+        brand: "Ferrari",
+        model: "612 Scaglietti Russian Limited Edition",
+
+        production: "2007",
+        country: "Italy",
+
+        engine: "5.7l F133 V12",
+        power: "540 hp",
+        torque: "588 Nm",
+
+        transmission: "6-speed F1",
+        drivetrain: "RWD",
+
+        acceleration: "4.2 s",
+        topSpeed: "320 km/h",
+
+        length: "4902 mm",
+        width: "1957 mm",
+        height: "1344 mm",
+
+        weight: "1840 kg",
+
+        productionCount: "5",
+      
+        price: "$200-300K",
+
+        location: "unknown",
+
+      description: "Made for the Russsian market",
+
+        images: [
+            {
+            src: "images/ferrari/599x-1.jpg",
+            license: "CC BY-SA 2.0",
+            author: "Ian Leech",
+            source: "https://commons.wikimedia.org/wiki/File:Ferrari_599XX_Evo_no._59.jpg"
+        },
+           {
+            src: "images/ferrari/599x-2.jpg",
+            license: "CC BY-SA 2.0",
+            author: "Ian Leech",
+            source: "https://commons.wikimedia.org/wiki/File:Ferrari_599XX_no._93.jpg"
+        }
+        ]
+
+    },
+
    
    {
         brand: "Ferrari",
