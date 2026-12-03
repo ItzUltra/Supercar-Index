@@ -1646,16 +1646,10 @@ const ferrariCars = [
 
         images: [
             {
-            src: "images/ferrari/599x-1.jpg",
+            src: "images/ferrari/612china-1.jpg",
             license: "CC BY-SA 2.0",
-            author: "Ian Leech",
-            source: "https://commons.wikimedia.org/wiki/File:Ferrari_599XX_Evo_no._59.jpg"
-        },
-           {
-            src: "images/ferrari/599x-2.jpg",
-            license: "CC BY-SA 2.0",
-            author: "Ian Leech",
-            source: "https://commons.wikimedia.org/wiki/File:Ferrari_599XX_no._93.jpg"
+            author: "Klaus Nahr",
+            source: "https://commons.wikimedia.org/wiki/File:Galleria_Ferrari_-_Flickr_-_KlausNahr_(28).jpg"
         }
         ]
 
@@ -1694,16 +1688,10 @@ const ferrariCars = [
 
         images: [
             {
-            src: "images/ferrari/599x-1.jpg",
-            license: "CC BY-SA 2.0",
-            author: "Ian Leech",
-            source: "https://commons.wikimedia.org/wiki/File:Ferrari_599XX_Evo_no._59.jpg"
-        },
-           {
-            src: "images/ferrari/599x-2.jpg",
-            license: "CC BY-SA 2.0",
-            author: "Ian Leech",
-            source: "https://commons.wikimedia.org/wiki/File:Ferrari_599XX_no._93.jpg"
+            src: "images/ferrari/612berne-1.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Jeremy Hicks",
+            source: "https://commons.wikimedia.org/wiki/File:Ferrari_612_Berne_GP_Edition.jpg"
         }
         ]
 
@@ -1742,16 +1730,10 @@ const ferrariCars = [
 
         images: [
             {
-            src: "images/ferrari/599x-1.jpg",
+            src: "images/ferrari/612india-1.jpg",
             license: "CC BY-SA 2.0",
-            author: "Ian Leech",
-            source: "https://commons.wikimedia.org/wiki/File:Ferrari_599XX_Evo_no._59.jpg"
-        },
-           {
-            src: "images/ferrari/599x-2.jpg",
-            license: "CC BY-SA 2.0",
-            author: "Ian Leech",
-            source: "https://commons.wikimedia.org/wiki/File:Ferrari_599XX_no._93.jpg"
+            author: "Klaus Nahr",
+            source: "https://commons.wikimedia.org/wiki/File:Galleria_Ferrari_-_Flickr_-_KlausNahr_(32).jpg"
         }
         ]
 
