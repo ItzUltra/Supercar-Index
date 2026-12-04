@@ -2123,6 +2123,60 @@ const ferrariCars = [
 
    {
         brand: "Ferrari",
+        model: "F355",
+
+        production: "1994-1995",
+        country: "Italy",
+
+        engine: "3.5l F129 V8",
+        power: "380 hp",
+        torque: "363 Nm",
+
+        transmission: "6-speed manual / 6-speed F1",
+        drivetrain: "RWD",
+
+        acceleration: "4.7 s",
+        topSpeed: "295 km/h",
+
+        length: "4250 mm",
+        width: "1900 mm",
+        height: "1170 mm",
+
+        weight: "1420 kg",
+
+        productionCount: "around 11200",
+        price: "$150-300K",
+
+        location: "unknown",
+
+       description: "A smaller and cheaper baby Testarossa, not too reliable according to owners",
+
+        images: [
+            {
+            src: "images/ferrari/f12df-1.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:Ferrari_F12_TDF_12.jpg"
+        },
+            {
+            src: "images/ferrari/f12tf-2.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:Ferrari_F12TDF.jpg"
+        },
+            {
+            src: "images/ferrari/f1tdf-3.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:Ferrari_F12_TDF_13.jpg"
+        }
+        ]
+
+    },
+
+   
+   {
+        brand: "Ferrari",
         model: "Monza SP1",
 
         production: "2018-2022",
