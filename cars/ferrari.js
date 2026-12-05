@@ -2282,6 +2282,60 @@ const ferrariCars = [
 
     },
 
+
+   {
+        brand: "Ferrari",
+        model: "F355 Spider Serie Fiorano",
+
+        production: "1999",
+        country: "Italy",
+
+        engine: "3.5l F129 V8",
+        power: "380 hp",
+        torque: "363 Nm",
+
+        transmission: "6-speed manual",
+        drivetrain: "RWD",
+
+        acceleration: "4.7 s",
+        topSpeed: "295 km/h",
+
+        length: "4250 mm",
+        width: "1900 mm",
+        height: "1170 mm",
+
+        weight: "1420 kg",
+
+        productionCount: "100",
+        price: "$300-500K",
+
+        location: "unknown",
+
+       description: "Basically a road version of the Challenge",
+
+        images: [
+            {
+            src: "images/ferrari/f12df-1.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:Ferrari_F12_TDF_12.jpg"
+        },
+            {
+            src: "images/ferrari/f12tf-2.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:Ferrari_F12TDF.jpg"
+        },
+            {
+            src: "images/ferrari/f1tdf-3.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:Ferrari_F12_TDF_13.jpg"
+        }
+        ]
+
+    },
+
    
    {
         brand: "Ferrari",
