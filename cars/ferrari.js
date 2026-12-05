@@ -2228,6 +2228,60 @@ const ferrariCars = [
 
     },
 
+
+   {
+        brand: "Ferrari",
+        model: "F355 Spider Asprey Edition",
+
+        production: "1998",
+        country: "Italy",
+
+        engine: "3.5l F129 V8",
+        power: "380 hp",
+        torque: "363 Nm",
+
+        transmission: "6-speed manual",
+        drivetrain: "RWD",
+
+        acceleration: "4.7 s",
+        topSpeed: "295 km/h",
+
+        length: "4250 mm",
+        width: "1900 mm",
+        height: "1170 mm",
+
+        weight: "1420 kg",
+
+        productionCount: "1",
+        price: "$250-400K",
+
+        location: "The Cooper Family Collection",
+
+       description: "Collaboration between Ferrari F1 and Asprey Jewelleries",
+
+        images: [
+            {
+            src: "images/ferrari/f12df-1.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:Ferrari_F12_TDF_12.jpg"
+        },
+            {
+            src: "images/ferrari/f12tf-2.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:Ferrari_F12TDF.jpg"
+        },
+            {
+            src: "images/ferrari/f1tdf-3.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:Ferrari_F12_TDF_13.jpg"
+        }
+        ]
+
+    },
+
    
    {
         brand: "Ferrari",
