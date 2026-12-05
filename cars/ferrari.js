@@ -2099,10 +2099,22 @@ const ferrariCars = [
 
         images: [
             {
-            src: "images/ferrari/mauale-1.jpg",
-            license: "CC BY-SA 4.0",
-            author: "Calreyn88",
-            source: "https://commons.wikimedia.org/wiki/File:Ferrari_12_Cylindre.jpg"
+            src: "images/ferrari/california-1.jpg",
+            license: "public domain",
+            author: "Jebulon",
+            source: "https://commons.wikimedia.org/wiki/File:Ferrari_California_Paris_August_2010.jpg"
+        },
+           {
+            src: "images/ferrari/california-2.jpg",
+            license: "CC BY-SA 3.0",
+            author: "Arnaud 25",
+            source: "https://commons.wikimedia.org/wiki/File:Ferrari_California_003.jpg"
+        },
+            {
+            src: "images/ferrari/california-3.jpg",
+            license: "CC BY 3.0",
+            author: "Kaotic.nite",
+            source: "https://commons.wikimedia.org/wiki/File:Ferrari_California1.jpg"
         }
         ]
 
