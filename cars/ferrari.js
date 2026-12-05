@@ -3038,22 +3038,16 @@ const ferrariCars = [
 
         images: [
             {
-            src: "images/ferrari/sf90x2-1.jpg",
+            src: "images/ferrari/trspider-1.jpg",
             license: "CC BY-SA 4.0",
-            author: "Calreyn88",
-            source: "https://commons.wikimedia.org/wiki/File:2025_Ferrari_SF90_XX_Spider.jpg"
+            author: "FrDr",
+            source: "https://commons.wikimedia.org/wiki/File:Museo_Enzo_Ferrari_Modena_31_(cropped).jpg"
         },
            {
-            src: "images/ferrari/sf90x2-2.jpg",
-            license: "CC BY-SA 4.0",
+            src: "images/ferrari/trspider-2.jpg",
+            license: "CC BY-SA 2.0",
             author: "Alexandre Prevot",
-            source: "https://commons.wikimedia.org/wiki/File:Ferrari_SF90_XX_Spider_(54869986092).jpg"
-        },
-           {
-            src: "images/ferrari/sf90x2-3.jpg",
-            license: "CC BY-SA 4.0",
-            author: "Alexandre Prevot",
-            source: "https://commons.wikimedia.org/wiki/File:Ferrari_SF90_XX_Spider_(54904721155).jpg"
+            source: "https://commons.wikimedia.org/wiki/File:Ferrari_Testarossa_Spider_Valeo_(52686429802).jpg"
         }
         ]
 
