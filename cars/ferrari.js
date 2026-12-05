@@ -2978,22 +2978,28 @@ const ferrariCars = [
 
         images: [
             {
-            src: "images/ferrari/sf90x2-1.jpg",
+            src: "images/ferrari/testarossa-1.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Alexander Migl",
+            source: "https://commons.wikimedia.org/wiki/File:1987_Ferrari_Testarossa_Classic-Gala_2025_DSC_1131.jpg"
+        },
+           {
+            src: "images/ferrari/testarossa-2.jpg",
+            license: "CC BY-SA 4.0",
+            author: "JoachimKohler-HB",
+            source: "https://commons.wikimedia.org/wiki/File:Ferrari_Testarossa-20190419-2.jpg"
+        },
+           {
+            src: "images/ferrari/testarossa-3.jpg",
+            license: "CC BY 2.0",
+            author: "ilikewaffles11",
+            source: "https://commons.wikimedia.org/wiki/File:Ferrari_Testarossa_(14181534768).jpg"
+        },
+            {
+            src: "images/ferrari/testarossa-4.jpg",
             license: "CC BY-SA 4.0",
             author: "Calreyn88",
-            source: "https://commons.wikimedia.org/wiki/File:2025_Ferrari_SF90_XX_Spider.jpg"
-        },
-           {
-            src: "images/ferrari/sf90x2-2.jpg",
-            license: "CC BY-SA 4.0",
-            author: "Alexandre Prevot",
-            source: "https://commons.wikimedia.org/wiki/File:Ferrari_SF90_XX_Spider_(54869986092).jpg"
-        },
-           {
-            src: "images/ferrari/sf90x2-3.jpg",
-            license: "CC BY-SA 4.0",
-            author: "Alexandre Prevot",
-            source: "https://commons.wikimedia.org/wiki/File:Ferrari_SF90_XX_Spider_(54904721155).jpg"
+            source: "https://commons.wikimedia.org/wiki/File:Ferrari_Testarossa_2.jpg"
         }
         ]
 
