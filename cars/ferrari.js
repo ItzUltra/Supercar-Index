@@ -2174,6 +2174,60 @@ const ferrariCars = [
 
     },
 
+
+   {
+        brand: "Ferrari",
+        model: "F355 Challenge",
+
+        production: "1995-1999",
+        country: "Italy",
+
+        engine: "3.5l F129 V8",
+        power: "380 hp",
+        torque: "363 Nm",
+
+        transmission: "6-speed manual",
+        drivetrain: "RWD",
+
+        acceleration: "5.3 s",
+        topSpeed: "295 km/h",
+
+        length: "4250 mm",
+        width: "1900 mm",
+        height: "1170 mm",
+
+        weight: "1355 kg",
+
+        productionCount: "108",
+        price: "$150-250K",
+
+        location: "Michael Korecky's Ferrari Collection",
+
+       description: "F355 race car",
+
+        images: [
+            {
+            src: "images/ferrari/f12df-1.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:Ferrari_F12_TDF_12.jpg"
+        },
+            {
+            src: "images/ferrari/f12tf-2.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:Ferrari_F12TDF.jpg"
+        },
+            {
+            src: "images/ferrari/f1tdf-3.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:Ferrari_F12_TDF_13.jpg"
+        }
+        ]
+
+    },
+
    
    {
         brand: "Ferrari",
