@@ -2108,6 +2108,48 @@ const ferrariCars = [
 
     },
 
+
+   {
+        brand: "Ferrari",
+        model: "California 30 Giappone",
+
+        production: "2013",
+        country: "Italy",
+
+        engine: "4.3l F136 V8",
+        power: "490 hp",
+        torque: "505 Nm",
+
+        transmission: "7-speed automatic",
+        drivetrain: "RWD",
+
+        acceleration: "3.9 s",
+        topSpeed: "312 km/h",
+
+        length: "4563 mm",
+        width: "1902 mm",
+        height: "108 mm",
+
+        weight: "1630 kg",
+
+        productionCount: "10",
+        price: "$120-180K",
+
+        location: "unknown",
+
+      description: "Made for the 25th anniversary of the first F1 win in japan",
+
+        images: [
+            {
+            src: "images/ferrari/mauale-1.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:Ferrari_12_Cylindre.jpg"
+        }
+        ]
+
+    },
+
    
     {
         brand: "Ferrari",
