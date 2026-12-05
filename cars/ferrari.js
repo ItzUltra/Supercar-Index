@@ -2067,6 +2067,48 @@ const ferrariCars = [
     },
 
 
+   {
+        brand: "Ferrari",
+        model: "California",
+
+        production: "2008-2014",
+        country: "Italy",
+
+        engine: "4.3l F136 V8",
+        power: "460 hp",
+        torque: "485 Nm",
+
+        transmission: "6-speed manual / 7-speed automatic",
+        drivetrain: "RWD",
+
+        acceleration: "4 s",
+        topSpeed: "310 km/h",
+
+        length: "4563 mm",
+        width: "1902 mm",
+        height: "108 mm",
+
+        weight: "1735 kg",
+
+        productionCount: "around 17K",
+        price: "$70-110K",
+
+        location: "unknown",
+
+      description: "first front-midlle engine Ferrari",
+
+        images: [
+            {
+            src: "images/ferrari/mauale-1.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:Ferrari_12_Cylindre.jpg"
+        }
+        ]
+
+    },
+
+   
     {
         brand: "Ferrari",
         model: "F12TDF",
