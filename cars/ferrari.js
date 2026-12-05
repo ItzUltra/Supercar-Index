@@ -2944,5 +2944,59 @@ const ferrariCars = [
         ]
 
     },
+
+
+   {
+        brand: "Ferrari",
+        model: "Testarossa",
+
+        production: "1984-1991",
+        country: "Italy",
+
+        engine: "4.9l F113 flat-12",
+        power: "390 hp",
+        torque: "490 Nm",
+
+        transmission: "5-speed manual",
+        drivetrain: "RWD",
+
+        acceleration: "5.3 s",
+        topSpeed: "290 km/h",
+
+        length: "4486 mm",
+        width: "1976 mm",
+        height: "1130 mm",
+
+        weight: "1506 kg",
+
+        productionCount: "around 7K",
+        price: "$150-250K",
+
+        location: "unknown",
+
+      description: "Absolutely gorgeous sport car",
+
+        images: [
+            {
+            src: "images/ferrari/sf90x2-1.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:2025_Ferrari_SF90_XX_Spider.jpg"
+        },
+           {
+            src: "images/ferrari/sf90x2-2.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Alexandre Prevot",
+            source: "https://commons.wikimedia.org/wiki/File:Ferrari_SF90_XX_Spider_(54869986092).jpg"
+        },
+           {
+            src: "images/ferrari/sf90x2-3.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Alexandre Prevot",
+            source: "https://commons.wikimedia.org/wiki/File:Ferrari_SF90_XX_Spider_(54904721155).jpg"
+        }
+        ]
+
+    },
    
 ];
