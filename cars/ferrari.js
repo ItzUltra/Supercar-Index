@@ -2153,22 +2153,22 @@ const ferrariCars = [
 
         images: [
             {
-            src: "images/ferrari/f12df-1.jpg",
-            license: "CC BY-SA 4.0",
+            src: "images/ferrari/f355-1.jpg",
+            license: "CC BY 4.0",
             author: "Calreyn88",
-            source: "https://commons.wikimedia.org/wiki/File:Ferrari_F12_TDF_12.jpg"
+            source: "https://commons.wikimedia.org/wiki/File:Ferrari_F355_5.jpg"
         },
             {
-            src: "images/ferrari/f12tf-2.jpg",
+            src: "images/ferrari/f355-2.jpg",
             license: "CC BY-SA 4.0",
-            author: "Calreyn88",
-            source: "https://commons.wikimedia.org/wiki/File:Ferrari_F12TDF.jpg"
+            author: "Matti Blume",
+            source: "https://commons.wikimedia.org/wiki/File:Ferrari_F355_GTS,_BAS_24,_Brussels_(P1170457-RR).jpg"
         },
             {
-            src: "images/ferrari/f1tdf-3.jpg",
-            license: "CC BY-SA 4.0",
-            author: "Calreyn88",
-            source: "https://commons.wikimedia.org/wiki/File:Ferrari_F12_TDF_13.jpg"
+            src: "images/ferrari/f355-3.jpg",
+            license: "CC BY-SA 3.0",
+            author: "Jalo",
+            source: "https://commons.wikimedia.org/wiki/File:Ferrari_F355_Spider.jpg"
         }
         ]
 
@@ -2206,26 +2206,13 @@ const ferrariCars = [
        description: "F355 race car",
 
         images: [
-            {
-            src: "images/ferrari/f12df-1.jpg",
+ {
+            src: "images/ferrari/f355chall-1.jpg",
             license: "CC BY-SA 4.0",
-            author: "Calreyn88",
-            source: "https://commons.wikimedia.org/wiki/File:Ferrari_F12_TDF_12.jpg"
+            author: "Thesupermat",
+            source: "https://commons.wikimedia.org/wiki/File:Paris_-_RM_Sotheby%E2%80%99s_2018_-_Ferrari_F355_Challenge_-_1995_-_005.jpg"
         },
-            {
-            src: "images/ferrari/f12tf-2.jpg",
-            license: "CC BY-SA 4.0",
-            author: "Calreyn88",
-            source: "https://commons.wikimedia.org/wiki/File:Ferrari_F12TDF.jpg"
-        },
-            {
-            src: "images/ferrari/f1tdf-3.jpg",
-            license: "CC BY-SA 4.0",
-            author: "Calreyn88",
-            source: "https://commons.wikimedia.org/wiki/File:Ferrari_F12_TDF_13.jpg"
-        }
-        ]
-
+           ]
     },
 
 
@@ -2259,26 +2246,7 @@ const ferrariCars = [
 
        description: "Collaboration between Ferrari F1 and Asprey Jewelleries",
 
-        images: [
-            {
-            src: "images/ferrari/f12df-1.jpg",
-            license: "CC BY-SA 4.0",
-            author: "Calreyn88",
-            source: "https://commons.wikimedia.org/wiki/File:Ferrari_F12_TDF_12.jpg"
-        },
-            {
-            src: "images/ferrari/f12tf-2.jpg",
-            license: "CC BY-SA 4.0",
-            author: "Calreyn88",
-            source: "https://commons.wikimedia.org/wiki/File:Ferrari_F12TDF.jpg"
-        },
-            {
-            src: "images/ferrari/f1tdf-3.jpg",
-            license: "CC BY-SA 4.0",
-            author: "Calreyn88",
-            source: "https://commons.wikimedia.org/wiki/File:Ferrari_F12_TDF_13.jpg"
-        }
-        ]
+        images: []
 
     },
 
@@ -2315,22 +2283,10 @@ const ferrariCars = [
 
         images: [
             {
-            src: "images/ferrari/f12df-1.jpg",
+            src: "images/ferrari/f355seriefiorano-1.jpg",
             license: "CC BY-SA 4.0",
-            author: "Calreyn88",
-            source: "https://commons.wikimedia.org/wiki/File:Ferrari_F12_TDF_12.jpg"
-        },
-            {
-            src: "images/ferrari/f12tf-2.jpg",
-            license: "CC BY-SA 4.0",
-            author: "Calreyn88",
-            source: "https://commons.wikimedia.org/wiki/File:Ferrari_F12TDF.jpg"
-        },
-            {
-            src: "images/ferrari/f1tdf-3.jpg",
-            license: "CC BY-SA 4.0",
-            author: "Calreyn88",
-            source: "https://commons.wikimedia.org/wiki/File:Ferrari_F12_TDF_13.jpg"
+            author: "xYoshii_",
+            source: "https://commons.wikimedia.org/wiki/File:1999_Ferrari_F355_F1.jpg"
         }
         ]
 
