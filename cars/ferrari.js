@@ -2141,10 +2141,10 @@ const ferrariCars = [
 
         images: [
             {
-            src: "images/ferrari/mauale-1.jpg",
+            src: "images/ferrari/30giappone-1.jpg",
             license: "CC BY-SA 4.0",
             author: "Calreyn88",
-            source: "https://commons.wikimedia.org/wiki/File:Ferrari_12_Cylindre.jpg"
+            source: "https://commons.wikimedia.org/wiki/File:2009_Ferrari_California_ZFFLJ65B000169713.jpg"
         }
         ]
 
