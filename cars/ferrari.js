@@ -1199,16 +1199,16 @@ const ferrariCars = [
 
         images: [
             {
-            src: "images/ferrari/30gts-1.jpg",
-            license: "CC BY-SA 4.0",
-            author: "Calreyn88",
-            source: "https://commons.wikimedia.org/wiki/File:1982_Ferrari_308_GTSi.jpg"
+            src: "images/ferrari/360challenge-1.jpg",
+            license: "CC BY 2.0",
+            author: "Axion23",
+            source: "https://commons.wikimedia.org/wiki/File:Ferrari_360_Challenge_(18964877690).jpg"
         },
            {
-            src: "images/ferrari/30gts-2.jpg",
-            license: "CC BY 2.0",
-            author: "nakhon100",
-            source: "https://commons.wikimedia.org/wiki/File:Ferrari_308_GTS_(8998157209).jpg"
+            src: "images/ferrari/360challenge-2.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Yu Chu Chin",
+            source: "https://commons.wikimedia.org/wiki/File:Ferrari_360_Challenge_at_the_2026_Adelaide_Motorsport_Festival_(DSCF2458).jpg"
         }
         ]
 
