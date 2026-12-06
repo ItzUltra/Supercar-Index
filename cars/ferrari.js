@@ -1091,16 +1091,28 @@ const ferrariCars = [
 
         images: [
             {
-            src: "images/ferrari/30gts-1.jpg",
+            src: "images/ferrari/360modena-1.jpg",
             license: "CC BY-SA 4.0",
             author: "Calreyn88",
-            source: "https://commons.wikimedia.org/wiki/File:1982_Ferrari_308_GTSi.jpg"
+            source: "https://commons.wikimedia.org/wiki/File:2002_Ferrari_360_Modena_2.jpg"
         },
            {
-            src: "images/ferrari/30gts-2.jpg",
+            src: "images/ferrari/360modena-2.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Tlaiho",
+            source: "https://commons.wikimedia.org/wiki/File:Ferrari_360_Modena_takaa.jpg"
+        },
+            {
+            src: "images/ferrari/360modena-3.jpg",
             license: "CC BY 2.0",
-            author: "nakhon100",
-            source: "https://commons.wikimedia.org/wiki/File:Ferrari_308_GTS_(8998157209).jpg"
+            author: "Damian Morys",
+            source: "https://commons.wikimedia.org/wiki/File:Ferrari_360_Modena_(3878340961).jpg"
+        },
+             {
+            src: "images/ferrari/360modena-4.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:2001_Ferrari_360_Modena_4.jpg"
         }
         ]
 
