@@ -1106,6 +1106,54 @@ const ferrariCars = [
 
     },
 
+
+   {
+        brand: "Ferrari",
+        model: "360 Barchetta",
+
+        production: "2000",
+        country: "Italy",
+
+        engine: "3.586l F131 V8",
+        power: "400 hp",
+        torque: "373 Nm",
+
+        transmission: "6-speed F1",
+        drivetrain: "RWD",
+
+        acceleration: "4.5 s",
+        topSpeed: "295 km/h",
+
+        length: "4477 mm",
+        width: "1922 mm",
+        height: "1214 mm",
+
+        weight: "1390 kg",
+
+        productionCount: "1",
+        price: "$1-2M",
+
+        location: "unknown",
+
+    description: "Made for Michael Schumacher's wedding",
+
+        images: [
+            {
+            src: "images/ferrari/30gts-1.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:1982_Ferrari_308_GTSi.jpg"
+        },
+           {
+            src: "images/ferrari/30gts-2.jpg",
+            license: "CC BY 2.0",
+            author: "nakhon100",
+            source: "https://commons.wikimedia.org/wiki/File:Ferrari_308_GTS_(8998157209).jpg"
+        }
+        ]
+
+    },
+
    
     {
         brand: "Ferrari",
