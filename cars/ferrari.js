@@ -2841,10 +2841,10 @@ const ferrariCars = [
 
         images: [
             {
-            src: "images/ferrari/f355serieirano-1.jpg",
+            src: "images/ferrari/f430challenge-1.jpg",
             license: "CC BY-SA 4.0",
-            author: "xYoshii_",
-            source: "https://commons.wikimedia.org/wiki/File:1999_Ferrari_F355_F1.jpg"
+            author: "Handelgesselschaft",
+            source: "https://commons.wikimedia.org/wiki/File:Ferrari_F430_Challenge_Toulouse.jpg"
         }
         ]
 
