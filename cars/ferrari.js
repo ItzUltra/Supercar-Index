@@ -2799,10 +2799,22 @@ const ferrariCars = [
 
         images: [
             {
-            src: "images/ferrari/f355seriefirano-1.jpg",
+            src: "images/ferrari/f430-1.jpg",
             license: "CC BY-SA 4.0",
-            author: "xYoshii_",
-            source: "https://commons.wikimedia.org/wiki/File:1999_Ferrari_F355_F1.jpg"
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:2008_Ferrari_F430_Scuderia_3.jpg"
+        },
+            {
+            src: "images/ferrari/f430-2.jpg",
+            license: "CC BY-SA 2.0",
+            author: "Danny Galvez",
+            source: "https://commons.wikimedia.org/wiki/File:Ferrari_F430_(28983963160).jpg"
+        },
+           {
+            src: "images/ferrari/f430-3.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Alexander Migl",
+            source: "https://commons.wikimedia.org/wiki/File:Ferrari_F430_Scuderia_DSC_7017.jpg"
         }
         ]
 
