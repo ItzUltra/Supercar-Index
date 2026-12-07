@@ -1436,6 +1436,54 @@ const ferrariCars = [
 
     },
 
+
+   {
+        brand: "Ferrari",
+        model: "456 GT",
+
+        production: "1992-2004",
+        country: "Italy",
+
+        engine: "3.474l F1116 V12",
+        power: "442 hp",
+        torque: "550 Nm",
+
+        transmission: "6-speed manual",
+        drivetrain: "RWD",
+
+        acceleration: "5.2 s",
+        topSpeed: "302 km/h",
+
+        length: "4730 mm",
+        width: "1980 mm",
+        height: "1300 mm",
+
+        weight: "1690 kg",
+
+        productionCount: "around 1400",
+        price: "$70-120K",
+
+        location: "unknown",
+
+    description: "4-steater V12 GT",
+
+        images: [
+            {
+            src: "images/ferrari/360callenge-1.jpg",
+            license: "CC BY 2.0",
+            author: "Axion23",
+            source: "https://commons.wikimedia.org/wiki/File:Ferrari_360_Challenge_(18964877690).jpg"
+        },
+           {
+            src: "images/ferrari/360chalenge-2.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Yu Chu Chin",
+            source: "https://commons.wikimedia.org/wiki/File:Ferrari_360_Challenge_at_the_2026_Adelaide_Motorsport_Festival_(DSCF2458).jpg"
+        }
+        ]
+
+    },
+
    
     {
         brand: "Ferrari",
