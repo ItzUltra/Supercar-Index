@@ -1489,7 +1489,7 @@ const ferrariCars = [
         brand: "Ferrari",
         model: "456 GT Night Vision",
 
-        production: "1992-2004",
+        production: "1990s",
         country: "Italy",
 
         engine: "5.5l F1116 V12",
@@ -1514,6 +1514,54 @@ const ferrariCars = [
         location: "Brunei Royal Family Collection",
 
     description: "Ordered by the Sultan of Brunei, Built with infrared spy camera system",
+
+        images: [
+            {
+            src: "images/ferrari/360callenge-1.jpg",
+            license: "CC BY 2.0",
+            author: "Axion23",
+            source: "https://commons.wikimedia.org/wiki/File:Ferrari_360_Challenge_(18964877690).jpg"
+        },
+           {
+            src: "images/ferrari/360chalenge-2.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Yu Chu Chin",
+            source: "https://commons.wikimedia.org/wiki/File:Ferrari_360_Challenge_at_the_2026_Adelaide_Motorsport_Festival_(DSCF2458).jpg"
+        }
+        ]
+
+    },
+
+
+   {
+        brand: "Ferrari",
+        model: "456 GT Saloon",
+
+        production: "1990s",
+        country: "Italy",
+
+        engine: "5.5l F1116 V12",
+        power: "442 hp",
+        torque: "550 Nm",
+
+        transmission: "6-speed manual",
+        drivetrain: "RWD",
+
+        acceleration: "5.2 s",
+        topSpeed: "302 km/h",
+
+        length: "4730 mm",
+        width: "1980 mm",
+        height: "1300 mm",
+
+        weight: "1690 kg",
+
+        productionCount: "7",
+        price: "unknown",
+
+        location: "Brunei Royal Family Collection",
+
+    description: "Ordered by the Sultan of Brunei, 4-door 456 GT",
 
         images: [
             {
