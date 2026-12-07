@@ -1139,16 +1139,10 @@ const ferrariCars = [
 
         images: [
             {
-            src: "images/ferrari/308ts-1.jpg",
-            license: "CC BY-SA 4.0",
-            author: "Calreyn88",
-            source: "https://commons.wikimedia.org/wiki/File:1982_Ferrari_308_GTSi.jpg"
-        },
-           {
-            src: "images/ferrari/308ts-2.jpg",
-            license: "CC BY 2.0",
-            author: "nakhon100",
-            source: "https://commons.wikimedia.org/wiki/File:Ferrari_308_GTS_(8998157209).jpg"
+            src: "images/ferrari/348challenge-1.jpg",
+            license: "CC BY-SA 3.0",
+            author: "Mr.choppers",
+            source: "https://commons.wikimedia.org/wiki/File:1990_Ferrari_348ts_Challenge_in_Black,_front_right.jpg"
         }
         ]
 
@@ -1187,16 +1181,10 @@ const ferrariCars = [
 
         images: [
             {
-            src: "images/ferrari/308ts-1.jpg",
+            src: "images/ferrari/348comp-1.jpg",
             license: "CC BY-SA 4.0",
-            author: "Calreyn88",
-            source: "https://commons.wikimedia.org/wiki/File:1982_Ferrari_308_GTSi.jpg"
-        },
-           {
-            src: "images/ferrari/308ts-2.jpg",
-            license: "CC BY 2.0",
-            author: "nakhon100",
-            source: "https://commons.wikimedia.org/wiki/File:Ferrari_308_GTS_(8998157209).jpg"
+            author: "Vauxford",
+            source: "https://commons.wikimedia.org/wiki/File:1993_Ferrari_348_TS_3.4_Front.jpg"
         }
         ]
 
