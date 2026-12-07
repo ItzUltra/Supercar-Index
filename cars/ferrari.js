@@ -1091,16 +1091,22 @@ const ferrariCars = [
 
         images: [
             {
-            src: "images/ferrari/308ts-1.jpg",
+            src: "images/ferrari/348-1.jpg",
             license: "CC BY-SA 4.0",
-            author: "Calreyn88",
-            source: "https://commons.wikimedia.org/wiki/File:1982_Ferrari_308_GTSi.jpg"
+            author: "Charles01",
+            source: "https://commons.wikimedia.org/wiki/File:Ferrari_348_welcomed_at_Schaffen-Diest_2018.jpg"
         },
            {
-            src: "images/ferrari/308ts-2.jpg",
+            src: "images/ferrari/348-2.jpg",
+            license: "CC BY-SA 2.0",
+            author: "Alexandre Prevot",
+            source: "https://commons.wikimedia.org/wiki/File:Ferrari_348_TB_-_Flickr_-_Alexandre_Pr%C3%A9vot.jpg"
+        },
+            {
+            src: "images/ferrari/348-3.jpg",
             license: "CC BY 2.0",
-            author: "nakhon100",
-            source: "https://commons.wikimedia.org/wiki/File:Ferrari_308_GTS_(8998157209).jpg"
+            author: "Damian Morys",
+            source: "https://commons.wikimedia.org/wiki/File:348_GTS_(5300541236).jpg"
         }
         ]
 
