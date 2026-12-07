@@ -1469,16 +1469,22 @@ const ferrariCars = [
 
         images: [
             {
-            src: "images/ferrari/360callenge-1.jpg",
-            license: "CC BY 2.0",
-            author: "Axion23",
-            source: "https://commons.wikimedia.org/wiki/File:Ferrari_360_Challenge_(18964877690).jpg"
+            src: "images/ferrari/456gt-1.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Thesupermat",
+            source: "https://commons.wikimedia.org/wiki/File:Paris_-_RM_Sotheby%E2%80%99s_2018_-_Ferrari_456_GT_-_1995_-_007.jpg"
         },
            {
-            src: "images/ferrari/360chalenge-2.jpg",
-            license: "CC BY-SA 4.0",
-            author: "Yu Chu Chin",
-            source: "https://commons.wikimedia.org/wiki/File:Ferrari_360_Challenge_at_the_2026_Adelaide_Motorsport_Festival_(DSCF2458).jpg"
+            src: "images/ferrari/456gt-2.jpg",
+            license: "CC BY 2.0",
+            author: "Spanish Coches",
+            source: "https://commons.wikimedia.org/wiki/File:2001_Ferrari_456_M_GT_(3953731308).jpg"
+        },
+            {
+            src: "images/ferrari/456gt-3.jpg",
+            license: "public domain",
+            author: "Davidhanley",
+            source: "https://commons.wikimedia.org/wiki/File:1995Ferrari456GT.jpg"
         }
         ]
 
