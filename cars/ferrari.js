@@ -2808,6 +2808,48 @@ const ferrariCars = [
 
     },
 
+
+   {
+        brand: "Ferrari",
+        model: "F430 Challenge",
+
+        production: "2006-2010",
+        country: "Italy",
+
+        engine: "4.3l F136 V8",
+        power: "490 hp",
+        torque: "465 Nm",
+
+        transmission: "6-speed F1",
+        drivetrain: "RWD",
+
+        acceleration: "3.6 s",
+        topSpeed: "320 km/h",
+
+        length: "4512 mm",
+        width: "1923 mm",
+        height: "1214 mm",
+
+        weight: "1225 kg",
+
+        productionCount: "142",
+        price: "$90-180K",
+
+        location: "Michal Koracky's Car Collection",
+
+       description: "F430 race car as you guessed it",
+
+        images: [
+            {
+            src: "images/ferrari/f355serieirano-1.jpg",
+            license: "CC BY-SA 4.0",
+            author: "xYoshii_",
+            source: "https://commons.wikimedia.org/wiki/File:1999_Ferrari_F355_F1.jpg"
+        }
+        ]
+
+    },
+
    
    {
         brand: "Ferrari",
