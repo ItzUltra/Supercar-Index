@@ -2766,6 +2766,48 @@ const ferrariCars = [
 
     },
 
+
+   {
+        brand: "Ferrari",
+        model: "F430",
+
+        production: "2004-2009",
+        country: "Italy",
+
+        engine: "4.3l F136 V8",
+        power: "490 hp",
+        torque: "465 Nm",
+
+        transmission: "6-speed manual / 6-speed F1",
+        drivetrain: "RWD",
+
+        acceleration: "4 s",
+        topSpeed: "315 km/h",
+
+        length: "4512 mm",
+        width: "1923 mm",
+        height: "1214 mm",
+
+        weight: "1450 kg",
+
+        productionCount: "around 18K",
+        price: "$100-170K",
+
+        location: "unknown",
+
+       description: "Successor of the 360 Modena",
+
+        images: [
+            {
+            src: "images/ferrari/f355seriefirano-1.jpg",
+            license: "CC BY-SA 4.0",
+            author: "xYoshii_",
+            source: "https://commons.wikimedia.org/wiki/File:1999_Ferrari_F355_F1.jpg"
+        }
+        ]
+
+    },
+
    
    {
         brand: "Ferrari",
