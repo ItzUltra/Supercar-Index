@@ -1154,6 +1154,54 @@ const ferrariCars = [
 
     },
 
+
+   {
+        brand: "Ferrari",
+        model: "348 Competizione",
+
+        production: "1993-1994",
+        country: "Italy",
+
+        engine: "3.4l F119 V8",
+        power: "320 hp",
+        torque: "324 Nm",
+
+        transmission: "5-speed manual",
+        drivetrain: "RWD",
+
+        acceleration: "5 s",
+        topSpeed: "275 km/h",
+
+        length: "4230 mm",
+        width: "1890 mm",
+        height: "1170 mm",
+
+        weight: "1280 kg",
+
+        productionCount: "50",
+        price: "$400-700K",
+
+        location: "unknown",
+
+    description: "Homologisation car for GT",
+
+        images: [
+            {
+            src: "images/ferrari/308ts-1.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:1982_Ferrari_308_GTSi.jpg"
+        },
+           {
+            src: "images/ferrari/308ts-2.jpg",
+            license: "CC BY 2.0",
+            author: "nakhon100",
+            source: "https://commons.wikimedia.org/wiki/File:Ferrari_308_GTS_(8998157209).jpg"
+        }
+        ]
+
+    },
+
    
    {
         brand: "Ferrari",
