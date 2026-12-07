@@ -1515,20 +1515,7 @@ const ferrariCars = [
 
     description: "Ordered by the Sultan of Brunei, Built with infrared spy camera system",
 
-        images: [
-            {
-            src: "images/ferrari/360callenge-1.jpg",
-            license: "CC BY 2.0",
-            author: "Axion23",
-            source: "https://commons.wikimedia.org/wiki/File:Ferrari_360_Challenge_(18964877690).jpg"
-        },
-           {
-            src: "images/ferrari/360chalenge-2.jpg",
-            license: "CC BY-SA 4.0",
-            author: "Yu Chu Chin",
-            source: "https://commons.wikimedia.org/wiki/File:Ferrari_360_Challenge_at_the_2026_Adelaide_Motorsport_Festival_(DSCF2458).jpg"
-        }
-        ]
+        images: []
 
     },
 
@@ -1563,20 +1550,7 @@ const ferrariCars = [
 
     description: "Ordered by the Sultan of Brunei, 4-door 456 GT",
 
-        images: [
-            {
-            src: "images/ferrari/360callenge-1.jpg",
-            license: "CC BY 2.0",
-            author: "Axion23",
-            source: "https://commons.wikimedia.org/wiki/File:Ferrari_360_Challenge_(18964877690).jpg"
-        },
-           {
-            src: "images/ferrari/360chalenge-2.jpg",
-            license: "CC BY-SA 4.0",
-            author: "Yu Chu Chin",
-            source: "https://commons.wikimedia.org/wiki/File:Ferrari_360_Challenge_at_the_2026_Adelaide_Motorsport_Festival_(DSCF2458).jpg"
-        }
-        ]
+        images: []
 
     },
 
@@ -1613,16 +1587,16 @@ const ferrariCars = [
 
         images: [
             {
-            src: "images/ferrari/360callenge-1.jpg",
-            license: "CC BY 2.0",
-            author: "Axion23",
-            source: "https://commons.wikimedia.org/wiki/File:Ferrari_360_Challenge_(18964877690).jpg"
+            src: "images/ferrari/456venice-1.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Prova MO",
+            source: "https://commons.wikimedia.org/wiki/File:Ferrari_456_Venice_front_left.jpg"
         },
            {
-            src: "images/ferrari/360chalenge-2.jpg",
+            src: "images/ferrari/456venice-2.jpg",
             license: "CC BY-SA 4.0",
-            author: "Yu Chu Chin",
-            source: "https://commons.wikimedia.org/wiki/File:Ferrari_360_Challenge_at_the_2026_Adelaide_Motorsport_Festival_(DSCF2458).jpg"
+            author: "Prova MO",
+            source: "https://commons.wikimedia.org/wiki/File:Ferrari_456_Venice_rear.jpg"
         }
         ]
 
@@ -1661,16 +1635,10 @@ const ferrariCars = [
 
         images: [
             {
-            src: "images/ferrari/360callenge-1.jpg",
-            license: "CC BY 2.0",
-            author: "Axion23",
-            source: "https://commons.wikimedia.org/wiki/File:Ferrari_360_Challenge_(18964877690).jpg"
-        },
-           {
-            src: "images/ferrari/360chalenge-2.jpg",
-            license: "CC BY-SA 4.0",
-            author: "Yu Chu Chin",
-            source: "https://commons.wikimedia.org/wiki/File:Ferrari_360_Challenge_at_the_2026_Adelaide_Motorsport_Festival_(DSCF2458).jpg"
+            src: "images/ferrari/456spyder-1.jpg",
+            license: "CC BY-SA 3.0",
+            author: "Mr.choppers",
+            source: "https://commons.wikimedia.org/wiki/File:1995_Ferrari_456_Convertible_by_Straman_(100281),_front_right.jpg"
         }
         ]
 
