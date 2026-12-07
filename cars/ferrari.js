@@ -1235,16 +1235,10 @@ const ferrariCars = [
 
         images: [
             {
-            src: "images/ferrari/308ts-1.jpg",
-            license: "CC BY-SA 4.0",
-            author: "Calreyn88",
-            source: "https://commons.wikimedia.org/wiki/File:1982_Ferrari_308_GTSi.jpg"
-        },
-           {
-            src: "images/ferrari/308ts-2.jpg",
-            license: "CC BY 2.0",
-            author: "nakhon100",
-            source: "https://commons.wikimedia.org/wiki/File:Ferrari_308_GTS_(8998157209).jpg"
+            src: "images/ferrari/348tb-1.jpg",
+            license: "public domain",
+            author: "TTTNIS",
+            source: "https://commons.wikimedia.org/wiki/File:Ferrari_348_01.jpg"
         }
         ]
 
@@ -1283,16 +1277,10 @@ const ferrariCars = [
 
         images: [
             {
-            src: "images/ferrari/308ts-1.jpg",
-            license: "CC BY-SA 4.0",
-            author: "Calreyn88",
-            source: "https://commons.wikimedia.org/wiki/File:1982_Ferrari_308_GTSi.jpg"
-        },
-           {
-            src: "images/ferrari/308ts-2.jpg",
-            license: "CC BY 2.0",
-            author: "nakhon100",
-            source: "https://commons.wikimedia.org/wiki/File:Ferrari_308_GTS_(8998157209).jpg"
+            src: "images/ferrari/348ts-1.jpg",
+            license: "CC BY-SA 3.0",
+            author: "Cjp24",
+            source: "https://commons.wikimedia.org/wiki/File:Ferrari_348_TS-2.jpg"
         }
         ]
 
