@@ -704,27 +704,9 @@ const lamborghiniCars = [
         images: [
            {
             src: "images/lamborghini/diablo/vtalpine-1.jpg",
-            license: "CC BY-SA 3.0",
-            author: "VT5700",
-            source: "https://commons.wikimedia.org/wiki/File:DIABLO_VT_ROADSTER_1999.jpg"
-        },
-        {
-            src: "images/lamborghini/diablo/vt-2.jpg",
-            license: "CC BY-SA 3.0",
-            author: "Mr.choppers",
-            source: "https://commons.wikimedia.org/wiki/File:1999_Lamborghini_Diablo_VT_Roadster_in_Giallo,_rear_right.jpg"
-        },
-        {
-            src: "images/lamborghini/diablo/vt-3.jpg",
             license: "CC BY 2.0",
-            author: "Axion23",
-            source: "https://commons.wikimedia.org/wiki/File:Lamborghini_Diablo_Roadster_(7193411040).jpg"
-        },
-            {
-            src: "images/lamborghini/diablo/vt-4.jpg",
-            license: "CC BY-SA 3.0",
-            author: "Karrmann",
-            source: "https://commons.wikimedia.org/wiki/File:Lamborghini_Diablo_VT_Roadster_95-98.jpg"
+            author: "Charles",
+            source: "https://commons.wikimedia.org/wiki/File:Lamborghini_Diablo_VT_Roadster_Alpine_Edition_(1999).jpg"
         }
     ]
 
