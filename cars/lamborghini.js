@@ -670,6 +670,66 @@ const lamborghiniCars = [
 
     },
 
+
+   {
+        brand: "Lamborghini",
+        model: "Diablo VT Alpine Edition",
+
+        production: "1999",
+        country: "Italy",
+
+        engine: "5.7l V12",
+        power: "530 hp",
+        torque: "605 Nm",
+
+        transmission: "5-speed manual",
+        drivetrain: "AWD",
+
+        acceleration: "3.95 s",
+        topSpeed: "335 km/h",
+
+        length: "4470 mm",
+        width: "2040 mm",
+        height: "1105 mm",
+
+        weight: "1625 kg",
+
+        productionCount: "12",
+        price: "$350-600K",
+
+        location: "Nicolas Cage's Collection",
+
+       description: "Made for the American market",
+
+        images: [
+           {
+            src: "images/lamborghini/diablo/vtalpine-1.jpg",
+            license: "CC BY-SA 3.0",
+            author: "VT5700",
+            source: "https://commons.wikimedia.org/wiki/File:DIABLO_VT_ROADSTER_1999.jpg"
+        },
+        {
+            src: "images/lamborghini/diablo/vt-2.jpg",
+            license: "CC BY-SA 3.0",
+            author: "Mr.choppers",
+            source: "https://commons.wikimedia.org/wiki/File:1999_Lamborghini_Diablo_VT_Roadster_in_Giallo,_rear_right.jpg"
+        },
+        {
+            src: "images/lamborghini/diablo/vt-3.jpg",
+            license: "CC BY 2.0",
+            author: "Axion23",
+            source: "https://commons.wikimedia.org/wiki/File:Lamborghini_Diablo_Roadster_(7193411040).jpg"
+        },
+            {
+            src: "images/lamborghini/diablo/vt-4.jpg",
+            license: "CC BY-SA 3.0",
+            author: "Karrmann",
+            source: "https://commons.wikimedia.org/wiki/File:Lamborghini_Diablo_VT_Roadster_95-98.jpg"
+        }
+    ]
+
+    },
+
    
    {
         brand: "Lamborghini",
