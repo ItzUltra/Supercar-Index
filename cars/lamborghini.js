@@ -1133,6 +1133,57 @@ const lamborghiniCars = [
     },
 
 
-   
+   {
+        brand: "Lamborghini",
+        model: "Gallardo LP 570-4 Superleggera",
+
+        production: "2010-2013",
+        country: "Italy",
+
+        engine: "5.2l V10",
+        power: "570 hp",
+        torque: "540 Nm",
+
+        transmission: "6-speed manual",
+        drivetrain: "AWD",
+
+        acceleration: "3.4 s",
+        topSpeed: "325 km/h",
+
+        length: "4386 mm",
+        width: "1900 mm",
+        height: "1165 mm",
+
+        weight: "1330 kg",
+
+        productionCount: "unknown",
+        price: "$180-250K",
+
+        location: "unknown",
+
+      description: "An upgraded track focused Gallardo",
+
+        images: [
+           {
+            src: "images/lamborghini/gallardo/superleggera2-1.jpg",
+            license: "CC BY-SA 3.0",
+            author: "Mr.choppers",
+            source: "https://commons.wikimedia.org/wiki/File:Lamborghini_Gallardo_Superleggera_in_Paris.jpg"
+        },
+        {
+            src: "images/lamborghini/gallardo/superleggera2-2.jpg",
+            license: "CC BY-SA 2.0",
+            author: "Alexandre Prévot",
+            source: "https://commons.wikimedia.org/wiki/File:Lamborghini_Gallardo_Superleggera_-_Flickr_-_Alexandre_Pr%C3%A9vot_(13).jpg"
+        },
+        {
+            src: "images/lamborghini/gallardo/superleggera2-3.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:Lamborghini_Gallardo_Superleggera_4.jpg"
+        }
+    ]
+
+    },
 
 ];
