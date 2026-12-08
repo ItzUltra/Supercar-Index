@@ -613,6 +613,66 @@ const lamborghiniCars = [
 
    {
         brand: "Lamborghini",
+        model: "Diablo VT",
+
+        production: "1993-1998",
+        country: "Italy",
+
+        engine: "5.7l V12",
+        power: "492 hp",
+        torque: "580 Nm",
+
+        transmission: "5-speed manual",
+        drivetrain: "AWD",
+
+        acceleration: "4.1 s",
+        topSpeed: "328 km/h",
+
+        length: "4460 mm",
+        width: "2040 mm",
+        height: "1105 mm",
+
+        weight: "1625 kg",
+
+        productionCount: "434",
+        price: "$250-400K",
+
+        location: "The Polish Lamborghini Collection",
+
+       description: "",
+
+        images: [
+           {
+            src: "images/lamborghini/diablo/vt-1.jpg",
+            license: "CC BY-SA 3.0",
+            author: "VT5700",
+            source: "https://commons.wikimedia.org/wiki/File:DIABLO_VT_ROADSTER_1999.jpg"
+        },
+        {
+            src: "images/lamborghini/diablo/vt-2.jpg",
+            license: "CC BY-SA 3.0",
+            author: "Mr.choppers",
+            source: "https://commons.wikimedia.org/wiki/File:1999_Lamborghini_Diablo_VT_Roadster_in_Giallo,_rear_right.jpg"
+        },
+        {
+            src: "images/lamborghini/diablo/vt-3.jpg",
+            license: "CC BY 2.0",
+            author: "Axion23",
+            source: "https://commons.wikimedia.org/wiki/File:Lamborghini_Diablo_Roadster_(7193411040).jpg"
+        },
+            {
+            src: "images/lamborghini/diablo/vt-4.jpg",
+            license: "CC BY-SA 3.0",
+            author: "Karrmann",
+            source: "https://commons.wikimedia.org/wiki/File:Lamborghini_Diablo_VT_Roadster_95-98.jpg"
+        }
+    ]
+
+    },
+
+   
+   {
+        brand: "Lamborghini",
         model: "Diablo VT Roadster",
 
         production: "1995-2000",
