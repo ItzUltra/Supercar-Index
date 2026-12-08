@@ -1166,21 +1166,21 @@ const lamborghiniCars = [
         images: [
            {
             src: "images/lamborghini/gallardo/superleggera2-1.jpg",
-            license: "CC BY-SA 3.0",
-            author: "Mr.choppers",
-            source: "https://commons.wikimedia.org/wiki/File:Lamborghini_Gallardo_Superleggera_in_Paris.jpg"
+            license: "CC BY-SA 4.0",
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:Lamborghini_Gallardo_Superleggera_2012.jpg"
         },
         {
             src: "images/lamborghini/gallardo/superleggera2-2.jpg",
-            license: "CC BY-SA 2.0",
-            author: "Alexandre Prévot",
-            source: "https://commons.wikimedia.org/wiki/File:Lamborghini_Gallardo_Superleggera_-_Flickr_-_Alexandre_Pr%C3%A9vot_(13).jpg"
+            license: "CC BY-SA 4.0",
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:Lamborghini_Gallardo_Superleggera_2011.jpg"
         },
         {
             src: "images/lamborghini/gallardo/superleggera2-3.jpg",
             license: "CC BY-SA 4.0",
             author: "Calreyn88",
-            source: "https://commons.wikimedia.org/wiki/File:Lamborghini_Gallardo_Superleggera_4.jpg"
+            source: "https://commons.wikimedia.org/wiki/File:Lamborghini_Gallardo_Superleggera_Spyder.jpg"
         }
     ]
 
