@@ -1186,4 +1186,58 @@ const lamborghiniCars = [
 
     },
 
+
+   {
+        brand: "Lamborghini",
+        model: "Urraco P111",
+
+        production: "1975",
+        country: "Italy",
+
+        engine: "2.46l V8",
+        power: "220 hp",
+        torque: "220 Nm",
+
+        transmission: "5-speed manual",
+        drivetrain: "AWD",
+
+        acceleration: "7 s",
+        topSpeed: "235 km/h",
+
+        length: "4250 mm",
+        width: "1760 mm",
+        height: "1160 mm",
+
+        weight: "1300 kg",
+
+        productionCount: "21",
+        price: "$100-160K",
+
+        location: "unknown",
+
+      description: "Urraco P250 fo the american market",
+
+        images: [
+           {
+            src: "images/lamborghini/gallardo/supereggera2-1.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:Lamborghini_Gallardo_Superleggera_2012.jpg"
+        },
+        {
+            src: "images/lamborghini/gallardo/supereggera2-2.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:Lamborghini_Gallardo_Superleggera_2011.jpg"
+        },
+        {
+            src: "images/lamborghini/gallardo/suprleggera2-3.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:Lamborghini_Gallardo_Superleggera_Spyder.jpg"
+        }
+    ]
+
+    },
+   
 ];
