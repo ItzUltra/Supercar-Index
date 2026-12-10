@@ -1219,22 +1219,10 @@ const lamborghiniCars = [
 
         images: [
            {
-            src: "images/lamborghini/gallardo/supereggera2-1.jpg",
-            license: "CC BY-SA 4.0",
-            author: "Calreyn88",
-            source: "https://commons.wikimedia.org/wiki/File:Lamborghini_Gallardo_Superleggera_2012.jpg"
-        },
-        {
-            src: "images/lamborghini/gallardo/supereggera2-2.jpg",
-            license: "CC BY-SA 4.0",
-            author: "Calreyn88",
-            source: "https://commons.wikimedia.org/wiki/File:Lamborghini_Gallardo_Superleggera_2011.jpg"
-        },
-        {
-            src: "images/lamborghini/gallardo/suprleggera2-3.jpg",
-            license: "CC BY-SA 4.0",
-            author: "Calreyn88",
-            source: "https://commons.wikimedia.org/wiki/File:Lamborghini_Gallardo_Superleggera_Spyder.jpg"
+            src: "images/lamborghini/urraco1-1.jpg",
+            license: "CC BY-SA 2.0",
+            author: "Alexandre Prevot",
+            source: "https://commons.wikimedia.org/wiki/File:Lamborghini_Urraco_P111_-_Flickr_-_Alexandre_Pr%C3%A9vot_(4).jpg"
         }
     ]
 
@@ -1273,22 +1261,10 @@ const lamborghiniCars = [
 
         images: [
            {
-            src: "images/lamborghini/gallardo/supereggera2-1.jpg",
-            license: "CC BY-SA 4.0",
-            author: "Calreyn88",
-            source: "https://commons.wikimedia.org/wiki/File:Lamborghini_Gallardo_Superleggera_2012.jpg"
-        },
-        {
-            src: "images/lamborghini/gallardo/supereggera2-2.jpg",
-            license: "CC BY-SA 4.0",
-            author: "Calreyn88",
-            source: "https://commons.wikimedia.org/wiki/File:Lamborghini_Gallardo_Superleggera_2011.jpg"
-        },
-        {
-            src: "images/lamborghini/gallardo/suprleggera2-3.jpg",
-            license: "CC BY-SA 4.0",
-            author: "Calreyn88",
-            source: "https://commons.wikimedia.org/wiki/File:Lamborghini_Gallardo_Superleggera_Spyder.jpg"
+            src: "images/lamborghini/urraco2-1.jpg",
+            license: "CC BY 2.0",
+            author: "Sicnag",
+            source: "https://commons.wikimedia.org/wiki/File:1974_Lamborghini_Urraco_S_(31202153236).jpg"
         }
     ]
 
@@ -1327,22 +1303,16 @@ const lamborghiniCars = [
 
         images: [
            {
-            src: "images/lamborghini/gallardo/supereggera2-1.jpg",
-            license: "CC BY-SA 4.0",
-            author: "Calreyn88",
-            source: "https://commons.wikimedia.org/wiki/File:Lamborghini_Gallardo_Superleggera_2012.jpg"
+            src: "images/lamborghini/urraco3-1.jpg",
+            license: "CC BY-SA 2.0",
+            author: "allen watkin",
+            source: "https://commons.wikimedia.org/wiki/File:Lamborghini_(3757680229).jpg"
         },
         {
-            src: "images/lamborghini/gallardo/supereggera2-2.jpg",
-            license: "CC BY-SA 4.0",
-            author: "Calreyn88",
-            source: "https://commons.wikimedia.org/wiki/File:Lamborghini_Gallardo_Superleggera_2011.jpg"
-        },
-        {
-            src: "images/lamborghini/gallardo/suprleggera2-3.jpg",
-            license: "CC BY-SA 4.0",
-            author: "Calreyn88",
-            source: "https://commons.wikimedia.org/wiki/File:Lamborghini_Gallardo_Superleggera_Spyder.jpg"
+            src: "images/lamborghini/urraco3-2.jpg",
+            license: "CC BY 2.0",
+            author: "dave_7",
+            source: "https://commons.wikimedia.org/wiki/File:1976LamborghiniUrracoP300-rear_(cropped).jpg"
         }
     ]
 
@@ -1381,22 +1351,10 @@ const lamborghiniCars = [
 
         images: [
            {
-            src: "images/lamborghini/gallardo/supereggera2-1.jpg",
-            license: "CC BY-SA 4.0",
-            author: "Calreyn88",
-            source: "https://commons.wikimedia.org/wiki/File:Lamborghini_Gallardo_Superleggera_2012.jpg"
-        },
-        {
-            src: "images/lamborghini/gallardo/supereggera2-2.jpg",
-            license: "CC BY-SA 4.0",
-            author: "Calreyn88",
-            source: "https://commons.wikimedia.org/wiki/File:Lamborghini_Gallardo_Superleggera_2011.jpg"
-        },
-        {
-            src: "images/lamborghini/gallardo/suprleggera2-3.jpg",
-            license: "CC BY-SA 4.0",
-            author: "Calreyn88",
-            source: "https://commons.wikimedia.org/wiki/File:Lamborghini_Gallardo_Superleggera_Spyder.jpg"
+            src: "images/lamborghini/urraco4-1.jpg",
+            license: "CC BY-SA 2.0",
+            author: "Triple-green",
+            source: "https://commons.wikimedia.org/wiki/File:Lamborghini_Urraco_P300_(37917544624).jpg"
         }
     ]
 
