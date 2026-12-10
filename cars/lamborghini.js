@@ -1199,7 +1199,7 @@ const lamborghiniCars = [
         torque: "220 Nm",
 
         transmission: "5-speed manual",
-        drivetrain: "AWD",
+        drivetrain: "RWD",
 
         acceleration: "7 s",
         topSpeed: "235 km/h",
@@ -1253,7 +1253,7 @@ const lamborghiniCars = [
         torque: "176 Nm",
 
         transmission: "5-speed manual",
-        drivetrain: "AWD",
+        drivetrain: "RWD",
 
         acceleration: "7.2 s",
         topSpeed: "215 km/h",
@@ -1267,9 +1267,63 @@ const lamborghiniCars = [
         productionCount: "72",
         price: "$80-120K",
 
-        location: "unknown",
+        location: "Geox Collection",
 
       description: "Built to get less tax",
+
+        images: [
+           {
+            src: "images/lamborghini/gallardo/supereggera2-1.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:Lamborghini_Gallardo_Superleggera_2012.jpg"
+        },
+        {
+            src: "images/lamborghini/gallardo/supereggera2-2.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:Lamborghini_Gallardo_Superleggera_2011.jpg"
+        },
+        {
+            src: "images/lamborghini/gallardo/suprleggera2-3.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:Lamborghini_Gallardo_Superleggera_Spyder.jpg"
+        }
+    ]
+
+    },
+
+
+    {
+        brand: "Lamborghini",
+        model: "Urraco P250",
+
+        production: "1972-1976",
+        country: "Italy",
+
+        engine: "2.463l V8",
+        power: "220 hp",
+        torque: "220 Nm",
+
+        transmission: "5-speed manual",
+        drivetrain: "RWD",
+
+        acceleration: "6.9 s",
+        topSpeed: "240 km/h",
+
+        length: "4250 mm",
+        width: "1760 mm",
+        height: "1160 mm",
+
+        weight: "1300 kg",
+
+        productionCount: "520",
+        price: "$75-110K",
+
+        location: "Brunei Royal Family Collection",
+
+      description: "Base Urraco",
 
         images: [
            {
