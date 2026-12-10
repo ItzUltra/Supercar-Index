@@ -1347,5 +1347,59 @@ const lamborghiniCars = [
     ]
 
     },
+
+
+    {
+        brand: "Lamborghini",
+        model: "Urraco P300",
+
+        production: "1974-1979",
+        country: "Italy",
+
+        engine: "3l V8",
+        power: "250 hp",
+        torque: "265 Nm",
+
+        transmission: "5-speed manual",
+        drivetrain: "RWD",
+
+        acceleration: "5.6 s",
+        topSpeed: "260 km/h",
+
+        length: "4250 mm",
+        width: "1760 mm",
+        height: "1160 mm",
+
+        weight: "1300 kg",
+
+        productionCount: "205",
+        price: "$85-130K",
+
+        location: "Museo Ferruccio Lamborghini, Argelato",
+
+      description: "The best Urraco",
+
+        images: [
+           {
+            src: "images/lamborghini/gallardo/supereggera2-1.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:Lamborghini_Gallardo_Superleggera_2012.jpg"
+        },
+        {
+            src: "images/lamborghini/gallardo/supereggera2-2.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:Lamborghini_Gallardo_Superleggera_2011.jpg"
+        },
+        {
+            src: "images/lamborghini/gallardo/suprleggera2-3.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:Lamborghini_Gallardo_Superleggera_Spyder.jpg"
+        }
+    ]
+
+    },
    
 ];
