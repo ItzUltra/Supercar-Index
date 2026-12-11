@@ -349,6 +349,66 @@ const mercedesCars = [
 
     },
 
+
+   {
+        brand: "Mercedes",
+        model: "AMG GT R Pro",
+
+        production: "2019-2021",
+        country: "Germany",
+
+        engine: "4l biturbo M178 V8",
+        power: "585 hp",
+        torque: "700 Nm",
+
+        transmission: "7-speed automatic",
+        drivetrain: "RWD",
+
+        acceleration: "3.6 s",
+        topSpeed: "318 km/h",
+
+        length: "4551 mm",
+        width: "2007 mm",
+        height: "1284 mm",
+
+        weight: "1575 kg",
+
+        productionCount: "750",
+        price: "$150-220K",
+
+        location: "Mercedes Benz World, Weybridge",
+
+      description: "Track focused AMG GT",
+
+        images: [
+            {
+            src: "images/mercedes/gtblck-1.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Alexander-93",
+            source: "https://commons.wikimedia.org/wiki/File:Mercedes-AMG_GT_Black_Series_Classic-Gala_2025_DSC_0768.jpg"
+        },
+        {
+            src: "images/mercedes/gtback-2.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Alexander-93",
+            source: "https://commons.wikimedia.org/wiki/File:Mercedes-AMG_GT_Black_Series_Classic-Gala_2025_DSC_0767.jpg"
+        },
+        {
+            src: "images/mercedes/gtblak-3.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:Mercedes_AMG_GT_Black_Series_AMG_One_Edition_(11827).jpg"
+        },
+        {
+            src: "images/mercedes/gtblck-4.jpg",
+            license: "CC BY-SA 4.0",
+            author: "MrWalkr",
+            source: "https://commons.wikimedia.org/wiki/File:Yellow_2021_Mercedes-AMG_GT_Black_Series_SCD_24.jpg"
+        }
+    ]
+
+    },
+
    
    {
         brand: "Mercedes",
