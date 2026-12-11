@@ -289,6 +289,66 @@ const mercedesCars = [
 
     },
 
+
+   {
+        brand: "Mercedes",
+        model: "AMG GT",
+
+        production: "2014-2021",
+        country: "Germany",
+
+        engine: "4l biturbo M178 V8",
+        power: "462-530 hp",
+        torque: "600-670 Nm",
+
+        transmission: "7-speed automatic",
+        drivetrain: "RWD",
+
+        acceleration: "4 s",
+        topSpeed: "304-310 km/h",
+
+        length: "4544 mm",
+        width: "1939 mm",
+        height: "1288 mm",
+
+        weight: "1540-1615 kg",
+
+        productionCount: "unknown",
+        price: "$65-100K",
+
+        location: "unknown",
+
+      description: "Successor of the SLS AMG",
+
+        images: [
+            {
+            src: "images/mercedes/gtblck-1.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Alexander-93",
+            source: "https://commons.wikimedia.org/wiki/File:Mercedes-AMG_GT_Black_Series_Classic-Gala_2025_DSC_0768.jpg"
+        },
+        {
+            src: "images/mercedes/gtback-2.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Alexander-93",
+            source: "https://commons.wikimedia.org/wiki/File:Mercedes-AMG_GT_Black_Series_Classic-Gala_2025_DSC_0767.jpg"
+        },
+        {
+            src: "images/mercedes/gtblak-3.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:Mercedes_AMG_GT_Black_Series_AMG_One_Edition_(11827).jpg"
+        },
+        {
+            src: "images/mercedes/gtblck-4.jpg",
+            license: "CC BY-SA 4.0",
+            author: "MrWalkr",
+            source: "https://commons.wikimedia.org/wiki/File:Yellow_2021_Mercedes-AMG_GT_Black_Series_SCD_24.jpg"
+        }
+    ]
+
+    },
+
    
    {
         brand: "Mercedes",
