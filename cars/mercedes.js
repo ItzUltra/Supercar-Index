@@ -322,28 +322,28 @@ const mercedesCars = [
 
         images: [
             {
-            src: "images/mercedes/gtblck-1.jpg",
+            src: "images/mercedes/gt-1.jpg",
             license: "CC BY-SA 4.0",
             author: "Alexander-93",
-            source: "https://commons.wikimedia.org/wiki/File:Mercedes-AMG_GT_Black_Series_Classic-Gala_2025_DSC_0768.jpg"
+            source: "https://commons.wikimedia.org/wiki/File:Mercedes-AMG_C190_GT_R_1X7A1632.jpg"
         },
         {
-            src: "images/mercedes/gtback-2.jpg",
-            license: "CC BY-SA 4.0",
-            author: "Alexander-93",
-            source: "https://commons.wikimedia.org/wiki/File:Mercedes-AMG_GT_Black_Series_Classic-Gala_2025_DSC_0767.jpg"
-        },
-        {
-            src: "images/mercedes/gtblak-3.jpg",
+            src: "images/mercedes/gt-2.jpg",
             license: "CC BY-SA 4.0",
             author: "Calreyn88",
-            source: "https://commons.wikimedia.org/wiki/File:Mercedes_AMG_GT_Black_Series_AMG_One_Edition_(11827).jpg"
+            source: "https://commons.wikimedia.org/wiki/File:Mercedes_AMG_GT_R_8.jpg"
         },
         {
-            src: "images/mercedes/gtblck-4.jpg",
+            src: "images/mercedes/gt-3.jpg",
             license: "CC BY-SA 4.0",
-            author: "MrWalkr",
-            source: "https://commons.wikimedia.org/wiki/File:Yellow_2021_Mercedes-AMG_GT_Black_Series_SCD_24.jpg"
+            author: "Alexander-93",
+            source: "https://commons.wikimedia.org/wiki/File:Mercedes-AMG_GT_C_Edition_50_DSC_0658.jpg"
+        },
+        {
+            src: "images/mercedes/gt-4.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:2018_Mercedes_AMG_GT_R_Premium_Autl.jpg"
         }
     ]
 
