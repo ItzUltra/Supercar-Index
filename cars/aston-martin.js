@@ -338,6 +338,48 @@ const astonMartinCars = [
 
     },
 
+
+   {
+        brand: "Aston Martin",
+        model: "V8 Vantage Volante",
+
+        production: "1986-1989",
+        country: "UK",
+
+        engine: "5.34l V8",
+        power: "400 hp",
+        torque: "529 Nm",
+
+        transmission: "3-speed automatic",
+        drivetrain: "RWD",
+
+        acceleration: "5.2 s",
+        topSpeed: "270 km/h",
+
+        length: "4674 mm",
+        width: "1880 mm",
+        height: "1341 mm",
+
+        weight: "1818-1860 kg",
+
+        productionCount: "116",
+        price: "$250-450K",
+
+        location: "Tiriac Collection, Otopeni",
+
+      description: "V8 Vantage roadster",
+
+        images: [
+            {
+            src: "images/astonmartin/v8vantge-1.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Alexander-93",
+            source: "https://commons.wikimedia.org/wiki/File:Aston_Martin_V8_Vantage_Roadster_IMG_8846.jpg"
+        }
+    ]
+
+    },
+
    
    {
         brand: "Aston Martin",
