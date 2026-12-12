@@ -301,6 +301,48 @@ const astonMartinCars = [
         brand: "Aston Martin",
         model: "V8 Vantage",
 
+        production: "1977-1989",
+        country: "UK",
+
+        engine: "5.34l V8",
+        power: "390 hp",
+        torque: "515 Nm",
+
+        transmission: "3-speed automatic / 5-speed manual",
+        drivetrain: "RWD",
+
+        acceleration: "5.2 s",
+        topSpeed: "274 km/h",
+
+        length: "4745 mm",
+        width: "1944 mm",
+        height: "1320 mm",
+
+        weight: "1815-1990 kg",
+
+        productionCount: "342",
+        price: "$150-300K",
+
+        location: "Tiriac Collection, Otopeni",
+
+      description: "One of the first British supercar, Originally a luxury GT",
+
+        images: [
+            {
+            src: "images/astonmartin/v8vantge-1.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Alexander-93",
+            source: "https://commons.wikimedia.org/wiki/File:Aston_Martin_V8_Vantage_Roadster_IMG_8846.jpg"
+        }
+    ]
+
+    },
+
+   
+   {
+        brand: "Aston Martin",
+        model: "V8 Vantage",
+
         production: "2005-2008",
         country: "UK",
 
