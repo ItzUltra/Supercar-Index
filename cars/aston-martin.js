@@ -329,10 +329,22 @@ const astonMartinCars = [
 
         images: [
             {
-            src: "images/astonmartin/v8vantge-1.jpg",
+            src: "images/astonmartin/v8vantge2-1.jpg",
             license: "CC BY-SA 4.0",
-            author: "Alexander-93",
-            source: "https://commons.wikimedia.org/wiki/File:Aston_Martin_V8_Vantage_Roadster_IMG_8846.jpg"
+            author: "MrWalkr",
+            source: "https://commons.wikimedia.org/wiki/File:1978_Aston_Martin_V8_Vantage_Oscar_India_BS_O24.jpg"
+        },
+            {
+            src: "images/astonmartin/v8vantge2-2.jpg",
+            license: "CC BY-SA 3.0",
+            author: "Mr.choppers",
+            source: "https://commons.wikimedia.org/wiki/File:1979_Aston_Martin_V8_Vantage_rear.jpg"
+        },
+           {
+            src: "images/astonmartin/v8vantge2-3.jpg",
+            license: "CC BY-SA 4.0",
+            author: "MrWalkr",
+            source: "https://commons.wikimedia.org/wiki/File:1980_Aston_Martin_V8_Saloon_in_Red,_front_right.jpg"
         }
     ]
 
