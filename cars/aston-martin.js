@@ -275,28 +275,22 @@ const astonMartinCars = [
 
         images: [
             {
-            src: "images/astonmartin/hyper/valhlla-1.jpg",
+            src: "images/astonmartin/db9-1.jpg",
             license: "CC BY-SA 4.0",
-            author: "Vauxford",
-            source: "https://commons.wikimedia.org/wiki/File:2019_Aston_Martin_AM-RB_003_Front.jpg"
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:2006_Aston_Martin_DB9_Auto.jpg"
         },
         {
-            src: "images/astonmartin/hyper/vahalla-2.jpg",
-            license: "CC BY-SA 2.0",
-            author: "Vauxford",
-            source: "https://commons.wikimedia.org/wiki/File:2019_Aston_Martin_AM-RB_003_Rear.jpg"
+            src: "images/astonmartin/db9-2.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:2016_Aston_Martin_DB9_GT_Auto.jpg"
         },
         {
-            src: "images/astonmartin/hyper/valhala-3.jpg",
+            src: "images/astonmartin/db9-3.jpg",
             license: "CC BY-SA 4.0",
-            author: "Alexander Migl",
-            source: "https://commons.wikimedia.org/wiki/File:Aston_Martin_AM-RB_003_Top_Marques_2019_IMG_1077.jpg"
-        },
-        {
-            src: "images/astonmartin/hyper/valalla-4.jpg",
-            license: "CC BY-SA 4.0",
-            author: "MrWalkr",
-            source: "https://commons.wikimedia.org/wiki/File:2026_Aston_Martin_Valhalla_SCD26.jpg"
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:2007_Aston_Martin_DB9_Volante_Auto.jpg"
         }
     ]
 
