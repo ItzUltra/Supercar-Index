@@ -422,6 +422,66 @@ const astonMartinCars = [
 
     },
 
+
+   {
+        brand: "Aston Martin",
+        model: "DB9 Bond Edition",
+
+        production: "2015-2016",
+        country: "UK",
+
+        engine: "5.9l V12",
+        power: "540 hp",
+        torque: "620 Nm",
+
+        transmission: "6-speed automatic",
+        drivetrain: "RWD",
+
+        acceleration: "4.5 s",
+        topSpeed: "295 km/h",
+
+        length: "4720 mm",
+        width: "1875 mm",
+        height: "1270 mm",
+
+        weight: "1785 kg",
+
+        productionCount: "150",
+        price: "$150-250K",
+
+        location: "Aston Martin Lagonda LTD.",
+
+      description: "James Bond: Spectre car",
+
+        images: [
+            {
+            src: "images/astonmartin/hyper/valhlla-1.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Vauxford",
+            source: "https://commons.wikimedia.org/wiki/File:2019_Aston_Martin_AM-RB_003_Front.jpg"
+        },
+        {
+            src: "images/astonmartin/hyper/vahalla-2.jpg",
+            license: "CC BY-SA 2.0",
+            author: "Vauxford",
+            source: "https://commons.wikimedia.org/wiki/File:2019_Aston_Martin_AM-RB_003_Rear.jpg"
+        },
+        {
+            src: "images/astonmartin/hyper/valhala-3.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Alexander Migl",
+            source: "https://commons.wikimedia.org/wiki/File:Aston_Martin_AM-RB_003_Top_Marques_2019_IMG_1077.jpg"
+        },
+        {
+            src: "images/astonmartin/hyper/valalla-4.jpg",
+            license: "CC BY-SA 4.0",
+            author: "MrWalkr",
+            source: "https://commons.wikimedia.org/wiki/File:2026_Aston_Martin_Valhalla_SCD26.jpg"
+        }
+    ]
+
+    },
+
    
    {
         brand: "Aston Martin",
