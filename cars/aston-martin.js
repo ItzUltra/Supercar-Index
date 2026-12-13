@@ -335,28 +335,10 @@ const astonMartinCars = [
 
         images: [
             {
-            src: "images/astonmartin/hyper/valhlla-1.jpg",
-            license: "CC BY-SA 4.0",
-            author: "Vauxford",
-            source: "https://commons.wikimedia.org/wiki/File:2019_Aston_Martin_AM-RB_003_Front.jpg"
-        },
-        {
-            src: "images/astonmartin/hyper/vahalla-2.jpg",
+            src: "images/astonmartin/last9-1.jpg",
             license: "CC BY-SA 2.0",
-            author: "Vauxford",
-            source: "https://commons.wikimedia.org/wiki/File:2019_Aston_Martin_AM-RB_003_Rear.jpg"
-        },
-        {
-            src: "images/astonmartin/hyper/valhala-3.jpg",
-            license: "CC BY-SA 4.0",
-            author: "Alexander Migl",
-            source: "https://commons.wikimedia.org/wiki/File:Aston_Martin_AM-RB_003_Top_Marques_2019_IMG_1077.jpg"
-        },
-        {
-            src: "images/astonmartin/hyper/valalla-4.jpg",
-            license: "CC BY-SA 4.0",
-            author: "MrWalkr",
-            source: "https://commons.wikimedia.org/wiki/File:2026_Aston_Martin_Valhalla_SCD26.jpg"
+            author: "order_242",
+            source: "https://commons.wikimedia.org/wiki/File:Aston_Martin_DB9_2011_(7631838376).jpg"
         }
     ]
 
@@ -395,28 +377,10 @@ const astonMartinCars = [
 
         images: [
             {
-            src: "images/astonmartin/hyper/valhlla-1.jpg",
-            license: "CC BY-SA 4.0",
-            author: "Vauxford",
-            source: "https://commons.wikimedia.org/wiki/File:2019_Aston_Martin_AM-RB_003_Front.jpg"
-        },
-        {
-            src: "images/astonmartin/hyper/vahalla-2.jpg",
-            license: "CC BY-SA 2.0",
-            author: "Vauxford",
-            source: "https://commons.wikimedia.org/wiki/File:2019_Aston_Martin_AM-RB_003_Rear.jpg"
-        },
-        {
-            src: "images/astonmartin/hyper/valhala-3.jpg",
-            license: "CC BY-SA 4.0",
-            author: "Alexander Migl",
-            source: "https://commons.wikimedia.org/wiki/File:Aston_Martin_AM-RB_003_Top_Marques_2019_IMG_1077.jpg"
-        },
-        {
-            src: "images/astonmartin/hyper/valalla-4.jpg",
-            license: "CC BY-SA 4.0",
-            author: "MrWalkr",
-            source: "https://commons.wikimedia.org/wiki/File:2026_Aston_Martin_Valhalla_SCD26.jpg"
+            src: "images/astonmartin/last9volante-1.jpg",
+            license: "CC BY 2.0",
+            author: "nakhon100",
+            source: "https://commons.wikimedia.org/wiki/File:Aston_Martin_DB9_Volante_(4966743883).jpg"
         }
     ]
 
@@ -455,28 +419,10 @@ const astonMartinCars = [
 
         images: [
             {
-            src: "images/astonmartin/hyper/valhlla-1.jpg",
+            src: "images/astonmartin/bonddb9-1.jpg",
             license: "CC BY-SA 4.0",
-            author: "Vauxford",
-            source: "https://commons.wikimedia.org/wiki/File:2019_Aston_Martin_AM-RB_003_Front.jpg"
-        },
-        {
-            src: "images/astonmartin/hyper/vahalla-2.jpg",
-            license: "CC BY-SA 2.0",
-            author: "Vauxford",
-            source: "https://commons.wikimedia.org/wiki/File:2019_Aston_Martin_AM-RB_003_Rear.jpg"
-        },
-        {
-            src: "images/astonmartin/hyper/valhala-3.jpg",
-            license: "CC BY-SA 4.0",
-            author: "Alexander Migl",
-            source: "https://commons.wikimedia.org/wiki/File:Aston_Martin_AM-RB_003_Top_Marques_2019_IMG_1077.jpg"
-        },
-        {
-            src: "images/astonmartin/hyper/valalla-4.jpg",
-            license: "CC BY-SA 4.0",
-            author: "MrWalkr",
-            source: "https://commons.wikimedia.org/wiki/File:2026_Aston_Martin_Valhalla_SCD26.jpg"
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:Aston_Martin_DB9_GT_Bond_Edition_number_9.jpg"
         }
     ]
 
