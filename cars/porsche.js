@@ -423,7 +423,7 @@ const porscheCars = [
             source: "https://commons.wikimedia.org/wiki/File:1980_Porsche_911_SC_Targa_1.jpg"
         },
             {
-            src: "images/porsche/911sc-4.jpg",
+            src: "images/porsche/964/911sc-4.jpg",
             license: "CC BY-SA 4.0",
             author: "Alexander Migl",
             source: "https://commons.wikimedia.org/wiki/File:Porsche_911_G-series_Rallye_SC_RS_Evo_III_(1977)_Solitude_Revival_2022_1X7A0357.jpg"
