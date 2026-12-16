@@ -375,6 +375,60 @@ const porscheCars = [
 
    {
         brand: "Porsche",
+        model: "911 America Roadster (964)",
+
+        production: "1992-1993",
+        country: "Germany",
+
+        engine: "3.6l M64 flat-six boxer",
+        power: "250 hp",
+        torque: "310 Nm",
+
+        transmission: "5-speed manual",
+        drivetrain: "RWD",
+
+        acceleration: "5.6 s",
+        topSpeed: "260 km/h",
+
+        length: "4250 mm",
+        width: "1775 mm",
+        height: "1310 mm",
+
+        weight: "1450 kg",
+
+        productionCount: "250",
+        price: "$150-250K",
+
+        location: "Porsche Warrington Private Collection",
+
+      description: "For the North American market",
+
+        images: [
+             {
+            src: "images/porsche/964/91t-1.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Rundvald",
+            source: "https://commons.wikimedia.org/wiki/File:Porsche-911-T-2.4-Classic-1973-beige-AVD-byRundvald.jpg"
+        },
+            {
+            src: "images/porsche/964/91t-2.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Rundvald",
+            source: "https://commons.wikimedia.org/wiki/File:Porsche-911-T-2.4-Classic-1973-LightIvory131-RAL1015-ARG-badgePCA-byRundvald.jpg"
+        },
+         {
+            src: "images/porsche/964/91t-3.jpg",
+            license: "CC BY 2.0",
+            author: "Chris Keating",
+            source: "https://commons.wikimedia.org/wiki/File:Red_Porsche_911_T_coup%C3%A9.jpg"
+        }  
+    ]
+      
+    },
+
+   
+   {
+        brand: "Porsche",
         model: "911 Carrera 3.2 Speedster Studie",
 
         production: "1987",
