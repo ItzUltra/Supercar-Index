@@ -372,6 +372,60 @@ const porscheCars = [
       
     },
 
+
+   {
+        brand: "Porsche",
+        model: "911 SC",
+
+        production: "1978-1983",
+        country: "Germany",
+
+        engine: "3l flat-six boxer",
+        power: "180-204 hp",
+        torque: "265-267 Nm",
+
+        transmission: "5-speed manual",
+        drivetrain: "RWD",
+
+        acceleration: "6.5-7.5 s",
+        topSpeed: "220-235 km/h",
+
+        length: "4291 mm",
+        width: "1652 mm",
+        height: "1320 mm",
+
+        weight: "1160-1235 kg",
+
+        productionCount: "around 60K",
+        price: "$45-90K",
+
+        location: "unknown",
+
+      description: "SC means Super Carrera, It was originally wanted to be the successor of the 911 but it became an upgraded 911",
+
+        images: [
+             {
+            src: "images/porsche/hyper/911gt18-1.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Alexander Migl",
+            source: "https://commons.wikimedia.org/wiki/File:Porsche_911_GT1_%2798_IMG_0834.jpg"
+        },
+            {
+            src: "images/porsche/hyper/91gt198-2.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Alexander Migl",
+            source: "https://commons.wikimedia.org/wiki/File:Porsche_911_GT1_%2798_(street_version)_in_the_Porsche-Museum_(2009)_1X7A0383.jpg"
+        },
+         {
+            src: "images/porsche/hyper/91gt198-3.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Alexander Migl",
+            source: "https://commons.wikimedia.org/wiki/File:Porsche_911_GT1_%2798_in_the_Porsche-Museum_(2009)_IMG_2772.jpg"
+        }  
+    ]
+      
+    },
+
    
    {
         brand: "Porsche",
