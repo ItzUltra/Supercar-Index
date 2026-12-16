@@ -426,7 +426,61 @@ const porscheCars = [
       
     },
 
-   
+
+    {
+        brand: "Porsche",
+        model: "911 T",
+
+        production: "1967-1973",
+        country: "Germany",
+
+        engine: "2l / 2.2l / 2.4l flat-six boxer",
+        power: "110 / 125 / 140 hp",
+        torque: "157 / 176 / 196 Nm",
+
+        transmission: "4 or 5-speed manual",
+        drivetrain: "RWD",
+
+        acceleration: "8-10 s",
+        topSpeed: "190-205 km/h",
+
+        length: "4163 mm",
+        width: "1610 mm",
+        height: "1320 mm",
+
+        weight: "1050-1090 kg",
+
+        productionCount: "unknown",
+        price: "$65-130K",
+
+        location: "unknown",
+
+      description: "T means Touring, The cheapest and worst 911",
+
+        images: [
+             {
+            src: "images/porsche/hyper/911gt18-1.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Alexander Migl",
+            source: "https://commons.wikimedia.org/wiki/File:Porsche_911_GT1_%2798_IMG_0834.jpg"
+        },
+            {
+            src: "images/porsche/hyper/91gt198-2.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Alexander Migl",
+            source: "https://commons.wikimedia.org/wiki/File:Porsche_911_GT1_%2798_(street_version)_in_the_Porsche-Museum_(2009)_1X7A0383.jpg"
+        },
+         {
+            src: "images/porsche/hyper/91gt198-3.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Alexander Migl",
+            source: "https://commons.wikimedia.org/wiki/File:Porsche_911_GT1_%2798_in_the_Porsche-Museum_(2009)_IMG_2772.jpg"
+        }  
+    ]
+      
+    },
+
+
    {
         brand: "Porsche",
         model: "911 Turbo S (991.1)",
