@@ -426,7 +426,61 @@ const porscheCars = [
       
     },
 
-   
+
+   {
+        brand: "Porsche",
+        model: "911 B17",
+
+        production: "1969",
+        country: "Germany",
+
+        engine: "2.2l flat-six boxer",
+        power: "180 hp",
+        torque: "199 Nm",
+
+        transmission: "5-speed manual",
+        drivetrain: "RWD",
+
+        acceleration: "unknown",
+        topSpeed: "unknown",
+
+        length: "4353 mm",
+        width: "1610 mm",
+        height: "1130 mm",
+
+        weight: "1135 kg",
+
+        productionCount: "1",
+        price: "$1.25M",
+
+        location: "unknown",
+
+      description: "A concept 911 with more interior place for families",
+
+        images: [
+             {
+            src: "images/porsche/964/91t-1.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Rundvald",
+            source: "https://commons.wikimedia.org/wiki/File:Porsche-911-T-2.4-Classic-1973-beige-AVD-byRundvald.jpg"
+        },
+            {
+            src: "images/porsche/964/91t-2.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Rundvald",
+            source: "https://commons.wikimedia.org/wiki/File:Porsche-911-T-2.4-Classic-1973-LightIvory131-RAL1015-ARG-badgePCA-byRundvald.jpg"
+        },
+         {
+            src: "images/porsche/964/91t-3.jpg",
+            license: "CC BY 2.0",
+            author: "Chris Keating",
+            source: "https://commons.wikimedia.org/wiki/File:Red_Porsche_911_T_coup%C3%A9.jpg"
+        }  
+    ]
+      
+    },
+
+
    {
         brand: "Porsche",
         model: "911 Carrera 3.2 Speedster Studie",
