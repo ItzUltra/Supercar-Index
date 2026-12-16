@@ -405,22 +405,28 @@ const porscheCars = [
 
         images: [
              {
-            src: "images/porsche/hyper/911gt18-1.jpg",
+            src: "images/porsche/911/911sc-1.jpg",
             license: "CC BY-SA 4.0",
-            author: "Alexander Migl",
-            source: "https://commons.wikimedia.org/wiki/File:Porsche_911_GT1_%2798_IMG_0834.jpg"
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:1980_Porsche_911_SC_3.0L.jpg"
         },
             {
-            src: "images/porsche/hyper/91gt198-2.jpg",
+            src: "images/porsche/911/911sc-2.jpg",
             license: "CC BY-SA 4.0",
-            author: "Alexander Migl",
-            source: "https://commons.wikimedia.org/wiki/File:Porsche_911_GT1_%2798_(street_version)_in_the_Porsche-Museum_(2009)_1X7A0383.jpg"
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:1980_Porsche_911_SC_3.0L_1.jpg"
         },
          {
-            src: "images/porsche/hyper/91gt198-3.jpg",
+            src: "images/porsche/911sc-3.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:1980_Porsche_911_SC_Targa_1.jpg"
+        },
+            {
+            src: "images/porsche/911sc-4.jpg",
             license: "CC BY-SA 4.0",
             author: "Alexander Migl",
-            source: "https://commons.wikimedia.org/wiki/File:Porsche_911_GT1_%2798_in_the_Porsche-Museum_(2009)_IMG_2772.jpg"
+            source: "https://commons.wikimedia.org/wiki/File:Porsche_911_G-series_Rallye_SC_RS_Evo_III_(1977)_Solitude_Revival_2022_1X7A0357.jpg"
         }  
     ]
       
