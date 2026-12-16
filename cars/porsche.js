@@ -405,19 +405,19 @@ const porscheCars = [
 
         images: [
              {
-            src: "images/porsche/911/911sc-1.jpg",
+            src: "images/porsche/964/911sc-1.jpg",
             license: "CC BY-SA 4.0",
             author: "Calreyn88",
             source: "https://commons.wikimedia.org/wiki/File:1980_Porsche_911_SC_3.0L.jpg"
         },
             {
-            src: "images/porsche/911/911sc-2.jpg",
+            src: "images/porsche/964/911sc-2.jpg",
             license: "CC BY-SA 4.0",
             author: "Calreyn88",
             source: "https://commons.wikimedia.org/wiki/File:1980_Porsche_911_SC_3.0L_1.jpg"
         },
          {
-            src: "images/porsche/911sc-3.jpg",
+            src: "images/porsche/964/911sc-3.jpg",
             license: "CC BY-SA 4.0",
             author: "Calreyn88",
             source: "https://commons.wikimedia.org/wiki/File:1980_Porsche_911_SC_Targa_1.jpg"
@@ -465,19 +465,19 @@ const porscheCars = [
 
         images: [
              {
-            src: "images/porsche/911t-1.jpg",
+            src: "images/porsche/964/911t-1.jpg",
             license: "CC BY-SA 4.0",
             author: "Rundvald",
             source: "https://commons.wikimedia.org/wiki/File:Porsche-911-T-2.4-Classic-1973-beige-AVD-byRundvald.jpg"
         },
             {
-            src: "images/porsche/911t-2.jpg",
+            src: "images/porsche/964/911t-2.jpg",
             license: "CC BY-SA 4.0",
             author: "Rundvald",
             source: "https://commons.wikimedia.org/wiki/File:Porsche-911-T-2.4-Classic-1973-LightIvory131-RAL1015-ARG-badgePCA-byRundvald.jpg"
         },
          {
-            src: "images/porsche/911t-3.jpg",
+            src: "images/porsche/964/911t-3.jpg",
             license: "CC BY 2.0",
             author: "Chris Keating",
             source: "https://commons.wikimedia.org/wiki/File:Red_Porsche_911_T_coup%C3%A9.jpg"
