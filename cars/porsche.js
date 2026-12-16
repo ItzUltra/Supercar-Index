@@ -375,6 +375,66 @@ const porscheCars = [
 
    {
         brand: "Porsche",
+        model: "911 Carrera 3.2 Speedster Studie",
+
+        production: "1987",
+        country: "Germany",
+
+        engine: "3.16l flat-six boxer",
+        power: "231 hp",
+        torque: "284 Nm",
+
+        transmission: "5-speed manual",
+        drivetrain: "RWD",
+
+        acceleration: "unknown",
+        topSpeed: "unknown",
+
+        length: "4250 mm",
+        width: "1652 mm",
+        height: "unknown",
+
+        weight: "unknown",
+
+        productionCount: "1",
+        price: "unknown",
+
+        location: "unknown",
+
+      description: "Concept car inspired by the 356 Speedster",
+
+        images: [
+             {
+            src: "images/porsche/964/911c-1.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:1980_Porsche_911_SC_3.0L.jpg"
+        },
+            {
+            src: "images/porsche/964/911c-2.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:1980_Porsche_911_SC_3.0L_1.jpg"
+        },
+         {
+            src: "images/porsche/964/91sc-3.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:1980_Porsche_911_SC_Targa_1.jpg"
+        },
+            {
+            src: "images/porsche/964/91sc-4.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Alexander Migl",
+            source: "https://commons.wikimedia.org/wiki/File:Porsche_911_G-series_Rallye_SC_RS_Evo_III_(1977)_Solitude_Revival_2022_1X7A0357.jpg"
+        }  
+    ]
+      
+    },
+
+   
+   {
+        brand: "Porsche",
         model: "911 SC",
 
         production: "1978-1983",
