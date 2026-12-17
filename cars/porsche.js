@@ -507,29 +507,17 @@ const porscheCars = [
 
         images: [
              {
-            src: "images/porsche/964/911c-1.jpg",
-            license: "CC BY-SA 4.0",
-            author: "Calreyn88",
-            source: "https://commons.wikimedia.org/wiki/File:1980_Porsche_911_SC_3.0L.jpg"
-        },
-            {
-            src: "images/porsche/964/911c-2.jpg",
-            license: "CC BY-SA 4.0",
-            author: "Calreyn88",
-            source: "https://commons.wikimedia.org/wiki/File:1980_Porsche_911_SC_3.0L_1.jpg"
-        },
-         {
-            src: "images/porsche/964/91sc-3.jpg",
-            license: "CC BY-SA 4.0",
-            author: "Calreyn88",
-            source: "https://commons.wikimedia.org/wiki/File:1980_Porsche_911_SC_Targa_1.jpg"
-        },
-            {
-            src: "images/porsche/964/91sc-4.jpg",
+            src: "images/porsche/964/speedsterstudie-1.jpg",
             license: "CC BY-SA 4.0",
             author: "Alexander Migl",
-            source: "https://commons.wikimedia.org/wiki/File:Porsche_911_G-series_Rallye_SC_RS_Evo_III_(1977)_Solitude_Revival_2022_1X7A0357.jpg"
-        }  
+            source: "https://commons.wikimedia.org/wiki/File:Porsche_911_Carrera_Speedster_Studie_in_the_Porsche-Museum_(2009)_IMG_2765.jpg"
+        },
+            {
+            src: "images/porsche/964/speedsterstudie-2.jpg",
+            license: "CC BY-SA 3.0",
+            author: "Morio",
+            source: "https://commons.wikimedia.org/wiki/File:Porsche_911_Carrera_Speedster_Studie_rear-left_Porsche_Museum.jpg"
+        }
     ]
       
     },
