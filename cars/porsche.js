@@ -405,22 +405,22 @@ const porscheCars = [
 
         images: [
              {
-            src: "images/porsche/964/91t-1.jpg",
-            license: "CC BY-SA 4.0",
-            author: "Rundvald",
-            source: "https://commons.wikimedia.org/wiki/File:Porsche-911-T-2.4-Classic-1973-beige-AVD-byRundvald.jpg"
+            src: "images/porsche/964/911america-1.jpg",
+            license: "CC BY-SA 3.0",
+            author: "Mr.choppers",
+            source: "https://commons.wikimedia.org/wiki/File:1992_Porsche_911_America_Roadster_in_Mint,_front_left.jpg"
         },
             {
-            src: "images/porsche/964/91t-2.jpg",
-            license: "CC BY-SA 4.0",
-            author: "Rundvald",
-            source: "https://commons.wikimedia.org/wiki/File:Porsche-911-T-2.4-Classic-1973-LightIvory131-RAL1015-ARG-badgePCA-byRundvald.jpg"
+            src: "images/porsche/964/911america-2.jpg",
+            license: "CC BY-SA 3.0",
+            author: "Mr.choppers",
+            source: "https://commons.wikimedia.org/wiki/File:1992_Porsche_911_America_Roadster_in_Mint,_rear_right.jpg"
         },
          {
-            src: "images/porsche/964/91t-3.jpg",
+            src: "images/porsche/964/911america-3.jpg",
             license: "CC BY 2.0",
-            author: "Chris Keating",
-            source: "https://commons.wikimedia.org/wiki/File:Red_Porsche_911_T_coup%C3%A9.jpg"
+            author: "Charles",
+            source: "https://commons.wikimedia.org/wiki/File:Porsche_911_America_Roadster_(964,_1992)_(53619641498).jpg"
         }  
     ]
       
