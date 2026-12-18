@@ -522,6 +522,54 @@ const porscheCars = [
       
     },
 
+
+   {
+        brand: "Porsche",
+        model: "911 Carrera RS 3.8",
+
+        production: "1993",
+        country: "Germany",
+
+        engine: "3,75l M64/04 flat-six boxer",
+        power: "300 hp",
+        torque: "359 Nm",
+
+        transmission: "5-speed manual",
+        drivetrain: "RWD",
+
+        acceleration: "4,9 s",
+        topSpeed: "272 km/h",
+
+        length: "4250 mm",
+        width: "1775 mm",
+        height: "1270 mm",
+
+        weight: "1210 kg",
+
+        productionCount: "55",
+        price: "$900K-1.5M",
+
+        location: "911 Motorsport Private Collection",
+
+      description: "",
+
+        images: [
+             {
+            src: "images/porsche/964/911b7-1.jpg",
+            license: "CC BY-SA 3.0",
+            author: "Heranderssvensson",
+            source: "https://commons.wikimedia.org/wiki/File:Autoseum_36_-_Porsche.jpg"
+        },
+            {
+            src: "images/porsche/964/911b1-2.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Matti Blume",
+            source: "https://commons.wikimedia.org/wiki/File:Techno-Classica_2025,_Essen_(P1046076).jpg"
+        }
+    ]
+      
+    },
+
    
    {
         brand: "Porsche",
