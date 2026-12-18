@@ -714,6 +714,54 @@ const porscheCars = [
       
     },
 
+
+    {
+        brand: "Porsche",
+        model: "911 Carrera RS N/GT",
+
+        production: "1992-1993",
+        country: "Germany",
+
+        engine: "3.6l M64/03 flat-six boxer",
+        power: "260 hp",
+        torque: "325 Nm",
+
+        transmission: "5-speed manual",
+        drivetrain: "RWD",
+
+        acceleration: "unknown",
+        topSpeed: "260 km/h",
+
+        length: "4275 mm",
+        width: "1652 mm",
+        height: "1270 mm",
+
+        weight: "1230 kg",
+
+        productionCount: "290",
+        price: "$300-500K",
+
+        location: "Alegra Motorsport Collection",
+
+      description: "Homologisation race car",
+
+        images: [
+             {
+            src: "images/porsche/964/speedstrstudie-1.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Alexander Migl",
+            source: "https://commons.wikimedia.org/wiki/File:Porsche_911_Carrera_Speedster_Studie_in_the_Porsche-Museum_(2009)_IMG_2765.jpg"
+        },
+            {
+            src: "images/porsche/964/speedserstudie-2.jpg",
+            license: "CC BY-SA 3.0",
+            author: "Morio",
+            source: "https://commons.wikimedia.org/wiki/File:Porsche_911_Carrera_Speedster_Studie_rear-left_Porsche_Museum.jpg"
+        }
+    ]
+      
+    },
+
    
    {
         brand: "Porsche",
