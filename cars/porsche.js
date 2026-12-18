@@ -522,7 +522,55 @@ const porscheCars = [
       
     },
 
-   
+
+   {
+        brand: "Porsche",
+        model: "911 Carrera 4 Leichtbau",
+
+        production: "1991",
+        country: "Germany",
+
+        engine: "3.16l M64 flat-six boxer",
+        power: "300 hp",
+        torque: "360 Nm",
+
+        transmission: "5-speed manual",
+        drivetrain: "RWD",
+
+        acceleration: "unknown",
+        topSpeed: "unknown",
+
+        length: "4275 mm",
+        width: "1652 mm",
+        height: "1270 mm",
+
+        weight: "1050 kg",
+
+        productionCount: "22",
+        price: "$800K-1.2M",
+
+        location: "unknown",
+
+      description: "Lightweight 911",
+
+        images: [
+             {
+            src: "images/porsche/964/speedstrstudie-1.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Alexander Migl",
+            source: "https://commons.wikimedia.org/wiki/File:Porsche_911_Carrera_Speedster_Studie_in_the_Porsche-Museum_(2009)_IMG_2765.jpg"
+        },
+            {
+            src: "images/porsche/964/speedserstudie-2.jpg",
+            license: "CC BY-SA 3.0",
+            author: "Morio",
+            source: "https://commons.wikimedia.org/wiki/File:Porsche_911_Carrera_Speedster_Studie_rear-left_Porsche_Museum.jpg"
+        }
+    ]
+      
+    },
+
+
    {
         brand: "Porsche",
         model: "911 SC",
