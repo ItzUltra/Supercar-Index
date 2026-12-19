@@ -741,10 +741,10 @@ const porscheCars = [
 
         images: [
              {
-            src: "images/porsche/964/911rsngt-1.jpg",
+            src: "images/porsche/964/911carrerarsr38-1.jpg",
             license: "CC BY-SA 4.0",
-            author: "Ad Meskens",
-            source: "https://commons.wikimedia.org/wiki/File:Hamburg_Prototyp_Porsche_911(964)_Carrera_RS_N_GT_02.jpg"
+            author: "Ermell",
+            source: "https://commons.wikimedia.org/wiki/File:Porsche_911_RSR-_P5200976.jpg"
         }
     ]
       
