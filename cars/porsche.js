@@ -859,6 +859,41 @@ const porscheCars = [
     },
 
 
+   {
+        brand: "Porsche",
+        model: "911 S-R",
+
+        production: "1971-1972",
+        country: "Germany",
+
+        engine: "2.5l flat-six boxer",
+        power: "270 hp",
+        torque: "262 Nm",
+
+        transmission: "5-speed manual",
+        drivetrain: "RWD",
+
+        acceleration: "5 s",
+        topSpeed: "245 km/h",
+
+        length: "4163 mm",
+        width: "1710 mm",
+        height: "1320 mm",
+
+        weight: "960 kg",
+
+        productionCount: "24",
+        price: "$1-2M",
+
+        location: "Porsche Museum, Stuttgart",
+
+      description: "Rally 911",
+
+        images: []
+      
+    },
+
+   
     {
         brand: "Porsche",
         model: "911 T",
