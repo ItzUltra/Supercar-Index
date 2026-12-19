@@ -375,6 +375,48 @@ const porscheCars = [
 
    {
         brand: "Porsche",
+        model: "911 (964)",
+
+        production: "1989-1994",
+        country: "Germany",
+
+        engine: "3.6l M64 flat-six boxer",
+        power: "250 hp",
+        torque: "310 Nm",
+
+        transmission: "5-speed manual",
+        drivetrain: "RWD",
+
+        acceleration: "5.5 s",
+        topSpeed: "265 km/h",
+
+        length: "4250 mm",
+        width: "1652 mm",
+        height: "1310 mm",
+
+        weight: "1450 kg",
+
+        productionCount: "unknown",
+        price: "$50K",
+
+        location: "",
+
+      description: "The old Porsche",
+
+        images: [
+             {
+            src: "images/porsche/964/911964-1.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:1992_Porsche_911_964_Carrera_2.jpg"
+        }
+    ]
+      
+    },
+
+
+   {
+        brand: "Porsche",
         model: "911 America Roadster (964)",
 
         production: "1992-1993",
@@ -711,7 +753,7 @@ const porscheCars = [
 
    {
         brand: "Porsche",
-        model: "911 Carrera RSR 3,8",
+        model: "911 Carrera RSR 3.8",
 
         production: "1993",
         country: "Germany",
