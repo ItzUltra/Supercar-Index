@@ -750,6 +750,54 @@ const porscheCars = [
       
     },
 
+
+   {
+        brand: "Porsche",
+        model: "911 R",
+
+        production: "1967-1968",
+        country: "Germany",
+
+        engine: "2l 901/22 flat-six boxer",
+        power: "210 hp",
+        torque: "196 Nm",
+
+        transmission: "5-speed manual",
+        drivetrain: "RWD",
+
+        acceleration: "6.5 s",
+        topSpeed: "245 km/h",
+
+        length: "4163 mm",
+        width: "1610 mm",
+        height: "1320 mm",
+
+        weight: "800 kg",
+
+        productionCount: "23",
+        price: "$3-5M",
+
+        location: "Revs Institute, Naples",
+
+      description: "First racing Porsche",
+
+        images: [
+             {
+            src: "images/porsche/964/911r-1.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Ermell",
+            source: "https://commons.wikimedia.org/wiki/File:W%C3%BCrgauer_Bergrennen_Porsche_911-20220911-RM-115032.jpg"
+        },
+            {
+            src: "images/porsche/964/911r-2.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Ermell",
+            source: "https://commons.wikimedia.org/wiki/File:W%C3%BCrgauer_Bergrennen_Porsche_911-20220911-RM-115035.jpg"
+        }
+    ]
+      
+    },
+
    
    {
         brand: "Porsche",
