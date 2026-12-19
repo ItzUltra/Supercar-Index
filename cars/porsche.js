@@ -474,55 +474,7 @@ const porscheCars = [
       
     },
 
-
-   {
-        brand: "Porsche",
-        model: "911 Carrera 3.0",
-
-        production: "1976-1977",
-        country: "Germany",
-
-        engine: "3l flat-six boxer",
-        power: "200 hp",
-        torque: "255 Nm",
-
-        transmission: "5-speed manual",
-        drivetrain: "RWD",
-
-        acceleration: "6.5 s",
-        topSpeed: "230 km/h",
-
-        length: "4291 mm",
-        width: "1652 mm",
-        height: "1320 mm",
-
-        weight: "1120 kg",
-
-        productionCount: "55",
-        price: "$100-170K",
-
-        location: "Coleccion Privada manuel Ferreira",
-
-      description: "",
-
-        images: [
-             {
-            src: "images/porsche/964/911b7-1.jpg",
-            license: "CC BY-SA 3.0",
-            author: "Heranderssvensson",
-            source: "https://commons.wikimedia.org/wiki/File:Autoseum_36_-_Porsche.jpg"
-        },
-            {
-            src: "images/porsche/964/911b1-2.jpg",
-            license: "CC BY-SA 4.0",
-            author: "Matti Blume",
-            source: "https://commons.wikimedia.org/wiki/File:Techno-Classica_2025,_Essen_(P1046076).jpg"
-        }
-    ]
-      
-    },
-
-
+   
    {
         brand: "Porsche",
         model: "911 Carrera RS 3.8",
@@ -555,16 +507,16 @@ const porscheCars = [
 
         images: [
              {
-            src: "images/porsche/964/911b7-1.jpg",
-            license: "CC BY-SA 3.0",
-            author: "Heranderssvensson",
-            source: "https://commons.wikimedia.org/wiki/File:Autoseum_36_-_Porsche.jpg"
-        },
-            {
-            src: "images/porsche/964/911b1-2.jpg",
+            src: "images/porsche/964/911carrerars38-1.jpg",
             license: "CC BY-SA 4.0",
             author: "Matti Blume",
-            source: "https://commons.wikimedia.org/wiki/File:Techno-Classica_2025,_Essen_(P1046076).jpg"
+            source: "https://commons.wikimedia.org/wiki/File:Porsche,_TC_24,_Essen_(TCE42776).jpg"
+        },
+            {
+            src: "images/porsche/964/911carrerars38-2.jpg",
+            license: "CC BY 2.0",
+            author: "Charles",
+            source: "https://commons.wikimedia.org/wiki/File:Porsche_911_Carrera_RS_3.8_(964,_1993)_(52574909885).jpg"
         }
     ]
       
