@@ -699,16 +699,10 @@ const porscheCars = [
 
         images: [
              {
-            src: "images/porsche/964/speedstrstudie-1.jpg",
+            src: "images/porsche/964/911rsngt-1.jpg",
             license: "CC BY-SA 4.0",
-            author: "Alexander Migl",
-            source: "https://commons.wikimedia.org/wiki/File:Porsche_911_Carrera_Speedster_Studie_in_the_Porsche-Museum_(2009)_IMG_2765.jpg"
-        },
-            {
-            src: "images/porsche/964/speedserstudie-2.jpg",
-            license: "CC BY-SA 3.0",
-            author: "Morio",
-            source: "https://commons.wikimedia.org/wiki/File:Porsche_911_Carrera_Speedster_Studie_rear-left_Porsche_Museum.jpg"
+            author: "Ad Meskens",
+            source: "https://commons.wikimedia.org/wiki/File:Hamburg_Prototyp_Porsche_911(964)_Carrera_RS_N_GT_02.jpg"
         }
     ]
       
