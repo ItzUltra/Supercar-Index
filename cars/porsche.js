@@ -935,6 +935,60 @@ const porscheCars = [
       
     },
 
+
+   {
+        brand: "Porsche",
+        model: "911 Speedster",
+
+        production: "1993-1994",
+        country: "Germany",
+
+        engine: "3.6l M64/01 flat-six boxer",
+        power: "250 hp",
+        torque: "310 Nm",
+
+        transmission: "5-speed manual",
+        drivetrain: "RWD",
+
+        acceleration: "5.5 s",
+        topSpeed: "260 km/h",
+
+        length: "4250 mm",
+        width: "1652 mm",
+        height: "1310 mm",
+
+        weight: "1340 kg",
+
+        productionCount: "936",
+        price: "$180-300K",
+
+        location: "Newport Car Museum Portsmouth",
+
+      description: "",
+
+        images: [
+             {
+            src: "images/porsche/964/speedster-1.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Alexander Migl",
+            source: "https://commons.wikimedia.org/wiki/File:Porsche_911_Carrera_3.6_Speedster_(1993)_in_the_Porsche-Museum_(2009)_1X7A0362.jpg"
+        },
+             {
+            src: "images/porsche/964/speedster-2.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Matti Blume",
+            source: "https://commons.wikimedia.org/wiki/File:Paris_Motor_Show_2018,_Paris_(1Y7A1235).jpg"
+        },
+              {
+            src: "images/porsche/964/speedster-3.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Alexander-93",
+            source: "https://commons.wikimedia.org/wiki/File:Porsche_911_G-series_Speedster_IMG_8033.jpg"
+        },
+        ]
+      
+    },
+
    
     {
         brand: "Porsche",
