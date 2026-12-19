@@ -708,6 +708,48 @@ const porscheCars = [
       
     },
 
+
+   {
+        brand: "Porsche",
+        model: "911 Carrera RSR 3,8",
+
+        production: "1993",
+        country: "Germany",
+
+        engine: "3.76l M64/04 flat-six boxer",
+        power: "350 hp",
+        torque: "385 Nm",
+
+        transmission: "5-speed manual",
+        drivetrain: "RWD",
+
+        acceleration: "unknown",
+        topSpeed: "280 km/h",
+
+        length: "4250 mm",
+        width: "1775 mm",
+        height: "1270 mm",
+
+        weight: "1120 kg",
+
+        productionCount: "51",
+        price: "$1-2M",
+
+        location: "American Muscle Car Museum",
+
+      description: "Carrera RS 3.8 race car",
+
+        images: [
+             {
+            src: "images/porsche/964/911rsngt-1.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Ad Meskens",
+            source: "https://commons.wikimedia.org/wiki/File:Hamburg_Prototyp_Porsche_911(964)_Carrera_RS_N_GT_02.jpg"
+        }
+    ]
+      
+    },
+
    
    {
         brand: "Porsche",
