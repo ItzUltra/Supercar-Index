@@ -1046,6 +1046,60 @@ const porscheCars = [
 
    {
         brand: "Porsche",
+        model: "911 Turbo 3.6",
+
+        production: "1993-1994",
+        country: "Germany",
+
+        engine: "3.6l turbocharged M64/50 flat-six boxer",
+        power: "360 hp",
+        torque: "520 Nm",
+
+        transmission: "5-speed manual",
+        drivetrain: "RWD",
+
+        acceleration: "4.8 s",
+        topSpeed: "280 km/h",
+
+        length: "4275 mm",
+        width: "1775 mm",
+        height: "1290 mm",
+
+        weight: "1470 kg",
+
+        productionCount: "1437",
+        price: "$250-450K",
+
+        location: "Automuseum Metropole Druten, Druten",
+
+      description: "",
+
+        images: [
+             {
+            src: "images/porsche/964/911t-1.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Rundvald",
+            source: "https://commons.wikimedia.org/wiki/File:Porsche-911-T-2.4-Classic-1973-beige-AVD-byRundvald.jpg"
+        },
+            {
+            src: "images/porsche/964/911t-2.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Rundvald",
+            source: "https://commons.wikimedia.org/wiki/File:Porsche-911-T-2.4-Classic-1973-LightIvory131-RAL1015-ARG-badgePCA-byRundvald.jpg"
+        },
+         {
+            src: "images/porsche/964/911t-3.jpg",
+            license: "CC BY 2.0",
+            author: "Chris Keating",
+            source: "https://commons.wikimedia.org/wiki/File:Red_Porsche_911_T_coup%C3%A9.jpg"
+        }  
+    ]
+      
+    },
+
+   
+   {
+        brand: "Porsche",
         model: "911 Turbo S (991.1)",
 
         production: "2013-2016",
