@@ -1076,23 +1076,17 @@ const porscheCars = [
 
         images: [
              {
-            src: "images/porsche/964/911t-1.jpg",
-            license: "CC BY-SA 4.0",
-            author: "Rundvald",
-            source: "https://commons.wikimedia.org/wiki/File:Porsche-911-T-2.4-Classic-1973-beige-AVD-byRundvald.jpg"
+            src: "images/porsche/964/turbo36-1.jpg",
+            license: "CC BY 2.0",
+            author: "nakhon100",
+            source: "https://commons.wikimedia.org/wiki/File:Porsche_911_(964)_Turbo_%2B_Turbo_3.6_(7319350504).jpg"
         },
             {
-            src: "images/porsche/964/911t-2.jpg",
+            src: "images/porsche/964/turbo36-2.jpg",
             license: "CC BY-SA 4.0",
-            author: "Rundvald",
-            source: "https://commons.wikimedia.org/wiki/File:Porsche-911-T-2.4-Classic-1973-LightIvory131-RAL1015-ARG-badgePCA-byRundvald.jpg"
-        },
-         {
-            src: "images/porsche/964/911t-3.jpg",
-            license: "CC BY 2.0",
-            author: "Chris Keating",
-            source: "https://commons.wikimedia.org/wiki/File:Red_Porsche_911_T_coup%C3%A9.jpg"
-        }  
+            author: "Matti Blume",
+            source: "https://commons.wikimedia.org/wiki/File:Porsche_911_Turbo_3.6,_TC_24,_Essen_(TCE42631).jpg"
+        }
     ]
       
     },
