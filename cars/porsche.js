@@ -1091,6 +1091,48 @@ const porscheCars = [
       
     },
 
+
+   {
+        brand: "Porsche",
+        model: "911 Turbo LE",
+
+        production: "1989",
+        country: "Germany",
+
+        engine: "3.3l turbocharged flat-six boxer",
+        power: "330 hp",
+        torque: "432 Nm",
+
+        transmission: "5-speed manual",
+        drivetrain: "RWD",
+
+        acceleration: "5 s",
+        topSpeed: "275 km/h",
+
+        length: "4291 mm",
+        width: "1775 mm",
+        height: "1310 mm",
+
+        weight: "1470 kg",
+
+        productionCount: "52",
+        price: "$250-450K",
+
+        location: "Big Mac Collection",
+
+      description: "",
+
+        images: [
+             {
+            src: "images/porsche/964/turbole-1.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Luke Santamaria",
+            source: "https://commons.wikimedia.org/wiki/File:Porsche_911_930_Turbo_LE.jpg"
+        }
+    ]
+      
+    },
+
    
    {
         brand: "Porsche",
