@@ -1120,7 +1120,7 @@ const porscheCars = [
 
         location: "Big Mac Collection",
 
-      description: "",
+      description: "LE: Limitted Edition",
 
         images: [
              {
@@ -1130,6 +1130,41 @@ const porscheCars = [
             source: "https://commons.wikimedia.org/wiki/File:Porsche_911_930_Turbo_LE.jpg"
         }
     ]
+      
+    },
+
+
+    {
+        brand: "Porsche",
+        model: "911 Turbo Von Karajan",
+
+        production: "1975",
+        country: "Germany",
+
+        engine: "3.3l turbocharged flat-six boxer",
+        power: "300 hp",
+        torque: "unknown",
+
+        transmission: "5-speed manual",
+        drivetrain: "RWD",
+
+        acceleration: "unknown",
+        topSpeed: "unknown",
+
+        length: "4291 mm",
+        width: "1775 mm",
+        height: "1310 mm",
+
+        weight: "1000 kg",
+
+        productionCount: "1",
+        price: "unknown",
+
+        location: "unknown",
+
+      description: "Made for Herbert Von Karajan",
+
+        images: []
       
     },
 
