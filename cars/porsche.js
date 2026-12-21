@@ -516,7 +516,67 @@ const porscheCars = [
       
     },
 
-   
+
+   {
+        brand: "Porsche",
+        model: "911 Carrera RS 2.7",
+
+        production: "1972-1973",
+        country: "Germany",
+
+        engine: "2.6l inline-6 boxer",
+        power: "210 hp",
+        torque: "255 Nm",
+
+        transmission: "5-speed manual",
+        drivetrain: "RWD",
+
+        acceleration: "5.8 s",
+        topSpeed: "245 km/h",
+
+        length: "4290 mm",
+        width: "1650 mm",
+        height: "1270 mm",
+
+        weight: "960 kg",
+
+        productionCount: "1580",
+        price: "$350-700K",
+
+        location: "The Keybridge Collection",
+
+      description: "Homoligisation car for the Group 4 GT",
+
+        images: [
+           {
+            src: "images/porsche/964/carrerars27-1.jpg",
+            license: "CC BY-SA 4.0",
+            author: "MrWalkr",
+            source: "https://commons.wikimedia.org/wiki/File:1973_Porsche_911_Carrera_RS_2.7_Lightweight.jpg"
+        },
+        {
+            src: "images/porsche/964/carrerars27-2.jpg",
+            license: "CC BY-SA 4.0",
+            author: "MrWalkr",
+            source: "https://commons.wikimedia.org/wiki/File:1972_Porsche_911_Carrera_RS_2.7_HCC23.jpg"
+        },
+        {
+            src: "images/porsche/964/carrerars27-3.jpg",
+            license: "CC BY-SA 4.0",
+            author: "MrWalkr",
+            source: "https://commons.wikimedia.org/wiki/File:1972_Porsche_911_Carrera_RS_2.7.jpg"
+},
+           {
+            src: "images/porsche/964/carrerars27-4.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:1973_Porsche_911_Carrera_RS_2.7_Rally_Car.jpg" 
+        },
+    ]
+
+    },
+
+
    {
         brand: "Porsche",
         model: "911 Carrera RS 3.8",
@@ -1393,66 +1453,6 @@ const porscheCars = [
             license: "CC BY-SA 4.0",
             author: "Calreyn88",
             source: "https://commons.wikimedia.org/wiki/File:2022_Porsche_911_992_Carrera_GTS.jpg" 
-        },
-    ]
-
-    },
-
-
-   {
-        brand: "Porsche",
-        model: "911 Carrera RS 2.7",
-
-        production: "1972-1973",
-        country: "Germany",
-
-        engine: "2.6l inline-6 boxer",
-        power: "210 hp",
-        torque: "255 Nm",
-
-        transmission: "5-speed manual",
-        drivetrain: "RWD",
-
-        acceleration: "5.8 s",
-        topSpeed: "245 km/h",
-
-        length: "4290 mm",
-        width: "1650 mm",
-        height: "1270 mm",
-
-        weight: "960 kg",
-
-        productionCount: "1580",
-        price: "$350-700K",
-
-        location: "The Keybridge Collection",
-
-      description: "Homoligisation car for the Group 4 GT",
-
-        images: [
-           {
-            src: "images/porsche/964/carrerars27-1.jpg",
-            license: "CC BY-SA 4.0",
-            author: "MrWalkr",
-            source: "https://commons.wikimedia.org/wiki/File:1973_Porsche_911_Carrera_RS_2.7_Lightweight.jpg"
-        },
-        {
-            src: "images/porsche/964/carrerars27-2.jpg",
-            license: "CC BY-SA 4.0",
-            author: "MrWalkr",
-            source: "https://commons.wikimedia.org/wiki/File:1972_Porsche_911_Carrera_RS_2.7_HCC23.jpg"
-        },
-        {
-            src: "images/porsche/964/carrerars27-3.jpg",
-            license: "CC BY-SA 4.0",
-            author: "MrWalkr",
-            source: "https://commons.wikimedia.org/wiki/File:1972_Porsche_911_Carrera_RS_2.7.jpg"
-},
-           {
-            src: "images/porsche/964/carrerars27-4.jpg",
-            license: "CC BY-SA 4.0",
-            author: "Calreyn88",
-            source: "https://commons.wikimedia.org/wiki/File:1973_Porsche_911_Carrera_RS_2.7_Rally_Car.jpg" 
         },
     ]
 
