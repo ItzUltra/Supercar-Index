@@ -1677,22 +1677,16 @@ const paganiCars = [
 
         images: [
            {
-            src: "images/pagani/zonda/zonaf-1.jpg",
+            src: "images/pagani/zonda/zondarevo-1.jpg",
             license: "CC BY-SA 4.0",
             author: "MrWalkr",
-            source: "https://commons.wikimedia.org/wiki/File:Pagani_Zonda_F.jpg"
+            source: "https://commons.wikimedia.org/wiki/File:2013_Pagani_Zonda_Revolucion.jpg"
         },
         {
-            src: "images/pagani/zonda/zonaf-2.jpg",
-            license: "CC BY-SA 4.0",
-            author: "MrWalkr",
-            source: "https://commons.wikimedia.org/wiki/File:Pagani_Utopia_Roadster_Auto_Zuerich_2024_DSC_6399.jpg"
-        },
-           {
-            src: "images/pagani/zonda/zonaf-3.jpg",
-            license: "CC BY-SA 4.0",
-            author: "MrWalkr",
-            source: "https://commons.wikimedia.org/wiki/File:2007_Pagani_Zonda_F_DKEng.jpg"
+            src: "images/pagani/zonda/zondarevo-2.jpg",
+            license: "CC BY-SA 3.0",
+            author: "Navigator84",
+            source: "https://commons.wikimedia.org/wiki/File:Pagani_Zonda_Revolucion_02_--_Geneva_Motor_Show_--_2014-03-09.jpg"
         }
     ]
 
