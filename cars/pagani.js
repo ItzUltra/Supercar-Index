@@ -1587,22 +1587,16 @@ const paganiCars = [
 
         images: [
            {
-            src: "images/pagani/zonda/zonaf-1.jpg",
+            src: "images/pagani/zonda/zondabarchetta-1.jpg",
             license: "CC BY-SA 4.0",
-            author: "MrWalkr",
-            source: "https://commons.wikimedia.org/wiki/File:Pagani_Zonda_F.jpg"
+            author: "Matti Blume",
+            source: "https://commons.wikimedia.org/wiki/File:Geneva_International_Motor_Show_2018,_Le_Grand-Saconnex_(1X7A1467)_(cropped).jpg"
         },
         {
-            src: "images/pagani/zonda/zonaf-2.jpg",
+            src: "images/pagani/zonda/zondabarchetta-2.jpg",
             license: "CC BY-SA 4.0",
-            author: "MrWalkr",
-            source: "https://commons.wikimedia.org/wiki/File:Pagani_Utopia_Roadster_Auto_Zuerich_2024_DSC_6399.jpg"
-        },
-           {
-            src: "images/pagani/zonda/zonaf-3.jpg",
-            license: "CC BY-SA 4.0",
-            author: "MrWalkr",
-            source: "https://commons.wikimedia.org/wiki/File:2007_Pagani_Zonda_F_DKEng.jpg"
+            author: "Alexander Migl",
+            source: "https://commons.wikimedia.org/wiki/File:Pagani_Zonda_HP_Barchetta_Back_Genf_2018.jpg"
         }
     ]
 
