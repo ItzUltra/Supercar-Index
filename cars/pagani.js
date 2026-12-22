@@ -1662,5 +1662,57 @@ const paganiCars = [
 
     },
 
-   
+   {
+        brand: "Pagani",
+        model: "Zonda Roadster S",
+
+        production:  "2003-2005",
+        country: "Italy",
+
+        engine: "7.3l Mercedes-AMG V12",
+        power: "555 hp",
+        torque: "750 Nm",
+
+        transmission: "6-speed manual",
+        drivetrain: "RWD",
+
+        acceleration: "3.7 s",
+        topSpeed: "340 km/h",
+
+        length: "4395 mm",
+        width: "2055 mm",
+        height: "1151 mm",
+
+        weight: "1280 kg",
+
+        productionCount: "12",
+        price: "$5-6M",
+
+        location: "Museo E atelier Pagani, San Cesario Sul Panaro",
+
+      description: "",
+
+        images: [
+           {
+            src: "images/pagani/zonda/zonaf-1.jpg",
+            license: "CC BY-SA 4.0",
+            author: "MrWalkr",
+            source: "https://commons.wikimedia.org/wiki/File:Pagani_Zonda_F.jpg"
+        },
+        {
+            src: "images/pagani/zonda/zonaf-2.jpg",
+            license: "CC BY-SA 4.0",
+            author: "MrWalkr",
+            source: "https://commons.wikimedia.org/wiki/File:Pagani_Utopia_Roadster_Auto_Zuerich_2024_DSC_6399.jpg"
+        },
+           {
+            src: "images/pagani/zonda/zonaf-3.jpg",
+            license: "CC BY-SA 4.0",
+            author: "MrWalkr",
+            source: "https://commons.wikimedia.org/wiki/File:2007_Pagani_Zonda_F_DKEng.jpg"
+        }
+    ]
+
+    },
+
    ];
