@@ -1368,6 +1368,174 @@ const porscheCars = [
     },
 
 
+   {
+        brand: "Porsche",
+        model: "911 Turbo S Flachbau",
+
+        production: "1993-1994",
+        country: "Germany",
+
+        engine: "3.6l turbocharged M64/50 flat-six boxer",
+        power: "385 hp",
+        torque: "520 Nm",
+
+        transmission: "5-speed manual",
+        drivetrain: "RWD",
+
+        acceleration: "4.6 s",
+        topSpeed: "293 km/h",
+
+        length: "4270 mm",
+        width: "1780 mm",
+        height: "1290 mm",
+
+        weight: "1470 kg",
+
+        productionCount: "76",
+        price: "$800K-1.3M",
+
+        location: "Brunei Royal Family Collection",
+
+      description: "Flat Head 911 inspired by Gemballa's tuning car",
+
+        images: [
+             {
+            src: "images/porsche/964/turboflachbau-1.jpg",
+            license: "CC BY-SA 3.0",
+            author: "Mr.choppers",
+            source: "https://commons.wikimedia.org/wiki/File:Porsche_930_Turbo_flachbau_in_Guards_Red,_front_left.jpg"
+        }
+    ]
+      
+    },
+
+
+   {
+        brand: "Porsche",
+        model: "911 Turbo S Leichtbau",
+
+        production: "1992-1993",
+        country: "Germany",
+
+        engine: "3.3l turbocharged flat-six boxer",
+        power: "381 hp",
+        torque: "490 Nm",
+
+        transmission: "5-speed manual",
+        drivetrain: "RWD",
+
+        acceleration: "4.7 s",
+        topSpeed: "290 km/h",
+
+        length: "4275 mm",
+        width: "1775 mm",
+        height: "1270 mm",
+
+        weight: "1290 kg",
+
+        productionCount: "86",
+        price: "$800K-1.5M",
+
+        location: "Brunei Royal Family Collection",
+
+      description: "Lightweight Turbo",
+
+        images: [
+             {
+            src: "images/porsche/964/turboleichtbau-1.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Alexander Migl",
+            source: "https://commons.wikimedia.org/wiki/File:Porsche_911_Turbo_S_3.3_Leichtbau_(1992)_in_the_Porsche-Museum_(2009)_IMG_2771.jpg"
+        }
+    ]
+      
+    },
+
+
+   {
+        brand: "Porsche",
+        model: "911 Turbo S Flachbau",
+
+        production: "1993-1994",
+        country: "Germany",
+
+        engine: "3.6l turbocharged M64/50 flat-six boxer",
+        power: "385 hp",
+        torque: "520 Nm",
+
+        transmission: "5-speed manual",
+        drivetrain: "RWD",
+
+        acceleration: "4.6 s",
+        topSpeed: "293 km/h",
+
+        length: "4270 mm",
+        width: "1780 mm",
+        height: "1290 mm",
+
+        weight: "1470 kg",
+
+        productionCount: "76",
+        price: "$800K-1.3M",
+
+        location: "Brunei Royal Family Collection",
+
+      description: "Flat Head 911 inspired by Gemballa's tuning car",
+
+        images: [
+             {
+            src: "images/porsche/964/turboflachbau-1.jpg",
+            license: "CC BY-SA 3.0",
+            author: "Mr.choppers",
+            source: "https://commons.wikimedia.org/wiki/File:Porsche_930_Turbo_flachbau_in_Guards_Red,_front_left.jpg"
+        }
+    ]
+      
+    },
+
+
+   {
+        brand: "Porsche",
+        model: "911 Turbo S2",
+
+        production: "1992",
+        country: "Germany",
+
+        engine: "3.3l turbocharged flat-six boxer",
+        power: "322 hp",
+        torque: "470 Nm",
+
+        transmission: "5-speed manual",
+        drivetrain: "RWD",
+
+        acceleration: "5 s",
+        topSpeed: "270 km/h",
+
+        length: "4275 mm",
+        width: "1775 mm",
+        height: "1270 mm",
+
+        weight: "1470 kg",
+
+        productionCount: "20",
+        price: "$250-450K",
+
+        location: "Unknown",
+
+      description: "Homologisation car for IMSA",
+
+        images: [
+             {
+            src: "images/porsche/964/turbos2-1.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:1993_Porsche_911_964_Turbo_S_Leichtbau_2.jpg"
+        }
+    ]
+      
+    },
+
+   
     {
         brand: "Porsche",
         model: "911 Turbo Von Karajan",
