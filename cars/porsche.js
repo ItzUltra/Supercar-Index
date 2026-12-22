@@ -1283,6 +1283,48 @@ const porscheCars = [
       
     },
 
+
+   {
+        brand: "Porsche",
+        model: "911 Turbo S Leichtbau",
+
+        production: "1992-1993",
+        country: "Germany",
+
+        engine: "3.3l turbocharged flat-six boxer",
+        power: "381 hp",
+        torque: "490 Nm",
+
+        transmission: "5-speed manual",
+        drivetrain: "RWD",
+
+        acceleration: "4.7 s",
+        topSpeed: "290 km/h",
+
+        length: "4275 mm",
+        width: "1775 mm",
+        height: "1270 mm",
+
+        weight: "1290 kg",
+
+        productionCount: "86",
+        price: "$800K-1.5M",
+
+        location: "Brunei Royal Family Collection",
+
+      description: "Lightweight Turbo",
+
+        images: [
+             {
+            src: "images/porsche/964/turboleichtbau-1.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Alexander Migl",
+            source: "https://commons.wikimedia.org/wiki/File:Porsche_911_Turbo_S_3.3_Leichtbau_(1992)_in_the_Porsche-Museum_(2009)_IMG_2771.jpg"
+        }
+    ]
+      
+    },
+
    
    {
         brand: "Porsche",
