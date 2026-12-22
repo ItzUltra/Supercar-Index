@@ -1724,22 +1724,22 @@ const paganiCars = [
 
         images: [
            {
-            src: "images/pagani/zonda/zonaf-1.jpg",
+            src: "images/pagani/zonda/zondasr-1.jpg",
             license: "CC BY-SA 4.0",
-            author: "MrWalkr",
-            source: "https://commons.wikimedia.org/wiki/File:Pagani_Zonda_F.jpg"
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:Pagani_Zonda_S_Roadster_7.jpg"
         },
         {
-            src: "images/pagani/zonda/zonaf-2.jpg",
+            src: "images/pagani/zonda/zondasr-2.jpg",
             license: "CC BY-SA 4.0",
-            author: "MrWalkr",
-            source: "https://commons.wikimedia.org/wiki/File:Pagani_Utopia_Roadster_Auto_Zuerich_2024_DSC_6399.jpg"
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:Pagani_Zonda_S_Roadster_4.jpg"
         },
            {
-            src: "images/pagani/zonda/zonaf-3.jpg",
+            src: "images/pagani/zonda/zondasr-3.jpg",
             license: "CC BY-SA 4.0",
-            author: "MrWalkr",
-            source: "https://commons.wikimedia.org/wiki/File:2007_Pagani_Zonda_F_DKEng.jpg"
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:2005_Pagani_Zonda_S_Roadster.jpg"
         }
     ]
 
