@@ -1152,6 +1152,54 @@ const porscheCars = [
     },
 
 
+ {
+        brand: "Porsche",
+        model: "911 Turbo Cabriolet",
+
+        production: "1993",
+        country: "Germany",
+
+        engine: "3.6l turbocharged M64/50 flat-six boxer",
+        power: "360 hp",
+        torque: "520 Nm",
+
+        transmission: "5-speed manual",
+        drivetrain: "RWD",
+
+        acceleration: "4.8 s",
+        topSpeed: "280 km/h",
+
+        length: "4275 mm",
+        width: "1775 mm",
+        height: "1290 mm",
+
+        weight: "1500 kg",
+
+        productionCount: "6",
+        price: "$1-2M",
+
+        location: "Brunei Royal Family Collection",
+
+      description: "Exclusive 964 turbo cabriolet",
+
+        images: [
+             {
+            src: "images/porsche/964/turbocabriolet-1.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Damian B Oh",
+            source: "https://commons.wikimedia.org/wiki/File:Porsche_964_Turbo_Cabriolet_White_(3).jpg"
+        },
+            {
+            src: "images/porsche/964/turbo36-2.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Damian B Oh",
+            source: "https://commons.wikimedia.org/wiki/File:Porsche_964_Turbo_Cabriolet_White_(7).jp"
+        }
+    ]
+      
+    },
+
+   
    {
         brand: "Porsche",
         model: "911 Turbo LE",
