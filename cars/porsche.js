@@ -1152,6 +1152,48 @@ const porscheCars = [
     },
 
 
+   {
+        brand: "Porsche",
+        model: "911 Turbo 3.6 Package",
+
+        production: "1993-1994",
+        country: "Germany",
+
+        engine: "3.6l turbocharged M64/50 flat-six boxer",
+        power: "385 hp",
+        torque: "520 Nm",
+
+        transmission: "5-speed manual",
+        drivetrain: "RWD",
+
+        acceleration: "4.5 s",
+        topSpeed: "290 km/h",
+
+        length: "4275 mm",
+        width: "1775 mm",
+        height: "1290 mm",
+
+        weight: "1470 kg",
+
+        productionCount: "17",
+        price: "$700K-1.3M",
+
+        location: "Lefty-Mobile Collection",
+
+      description: "Turbo 3.6 with a better engine",
+
+        images: [
+             {
+            src: "images/porsche/964/turbo36package-1.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Thesupermat",
+            source: "https://commons.wikimedia.org/wiki/File:Paris_-_RM_Sotheby%E2%80%99s_2018_-_Porsche_911_turbo_3.6_-_1994_-_001.jpg"
+        }
+    ]
+      
+    },
+
+   
  {
         brand: "Porsche",
         model: "911 Turbo Cabriolet",
