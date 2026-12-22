@@ -1503,6 +1503,60 @@ const paganiCars = [
 
    {
         brand: "Pagani",
+        model: "Zonda Roadster F",
+
+        production:  "2006-2009",
+        country: "Italy",
+
+        engine: "7.3l Mercedes-AMG V12",
+        power: "650 hp",
+        torque: "780 Nm",
+
+        transmission: "6-speed manual",
+        drivetrain: "RWD",
+
+        acceleration: "3.6 s",
+        topSpeed: "345 km/h",
+
+        length: "4435 mm",
+        width: "2055 mm",
+        height: "1141 mm",
+
+        weight: "1230 kg",
+
+        productionCount: "25",
+        price: "$2.5-4M",
+
+        location: "The Keybridge Collection",
+
+      description: "",
+
+        images: [
+           {
+            src: "images/pagani/zonda/zondaf-1.jpg",
+            license: "CC BY-SA 4.0",
+            author: "MrWalkr",
+            source: "https://commons.wikimedia.org/wiki/File:Pagani_Zonda_F.jpg"
+        },
+        {
+            src: "images/pagani/zonda/zondaf-2.jpg",
+            license: "CC BY-SA 4.0",
+            author: "MrWalkr",
+            source: "https://commons.wikimedia.org/wiki/File:Pagani_Utopia_Roadster_Auto_Zuerich_2024_DSC_6399.jpg"
+        },
+           {
+            src: "images/pagani/zonda/zondaf-3.jpg",
+            license: "CC BY-SA 4.0",
+            author: "MrWalkr",
+            source: "https://commons.wikimedia.org/wiki/File:2007_Pagani_Zonda_F_DKEng.jpg"
+        }
+    ]
+
+    },
+
+   
+   {
+        brand: "Pagani",
         model: "Zonda HP Barchetta",
 
         production:  "2017",
@@ -1686,7 +1740,7 @@ const paganiCars = [
         weight: "1280 kg",
 
         productionCount: "12",
-        price: "$5-6M",
+        price: "$3M",
 
         location: "Museo E atelier Pagani, San Cesario Sul Panaro",
 
