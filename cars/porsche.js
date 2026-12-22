@@ -1370,48 +1370,6 @@ const porscheCars = [
 
    {
         brand: "Porsche",
-        model: "911 Turbo S Flachbau",
-
-        production: "1993-1994",
-        country: "Germany",
-
-        engine: "3.6l turbocharged M64/50 flat-six boxer",
-        power: "385 hp",
-        torque: "520 Nm",
-
-        transmission: "5-speed manual",
-        drivetrain: "RWD",
-
-        acceleration: "4.6 s",
-        topSpeed: "293 km/h",
-
-        length: "4270 mm",
-        width: "1780 mm",
-        height: "1290 mm",
-
-        weight: "1470 kg",
-
-        productionCount: "76",
-        price: "$800K-1.3M",
-
-        location: "Brunei Royal Family Collection",
-
-      description: "Flat Head 911 inspired by Gemballa's tuning car",
-
-        images: [
-             {
-            src: "images/porsche/964/turboflachbau-1.jpg",
-            license: "CC BY-SA 3.0",
-            author: "Mr.choppers",
-            source: "https://commons.wikimedia.org/wiki/File:Porsche_930_Turbo_flachbau_in_Guards_Red,_front_left.jpg"
-        }
-    ]
-      
-    },
-
-
-   {
-        brand: "Porsche",
         model: "911 Turbo S2",
 
         production: "1992",
