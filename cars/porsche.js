@@ -1486,6 +1486,48 @@ const porscheCars = [
       
     },
 
+
+   {
+        brand: "Porsche",
+        model: "911 Carrera RS (993)",
+
+        production: "1995-1996",
+        country: "Germany",
+
+        engine: "3.8l M64/20 flat-six boxer",
+        power: "300 hp",
+        torque: "355 Nm",
+
+        transmission: "6-speed manual",
+        drivetrain: "RWD",
+
+        acceleration: "5 s",
+        topSpeed: "277 km/h",
+
+        length: "4245 mm",
+        width: "1735 mm",
+        height: "1270 mm",
+
+        weight: "1270 kg",
+
+        productionCount: "1104",
+        price: "$250-450K",
+
+        location: "Porsche Museum, Stuttgart",
+
+      description: "Lightweight 993",
+
+        images: [
+             {
+            src: "images/porsche/964/91196-1.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:1992_Porsche_911_964_Carrera_2.jpg"
+        }
+    ]
+      
+    },
+
    
    {
         brand: "Porsche",
