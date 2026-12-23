@@ -1570,6 +1570,48 @@ const porscheCars = [
       
     },
 
+
+   {
+        brand: "Porsche",
+        model: "911 Speedster (993)",
+
+        production: "1995-2024",
+        country: "Germany",
+
+        engine: "3.8l M64/20 flat-six boxer",
+        power: "272 hp",
+        torque: "330 Nm",
+
+        transmission: "6-speed manual",
+        drivetrain: "RWD",
+
+        acceleration: "unknown",
+        topSpeed: "270 km/h",
+
+        length: "4245 mm",
+        width: "1735 mm",
+        height: "1280 mm",
+
+        weight: "1350 kg",
+
+        productionCount: "3",
+        price: "$300-700K",
+
+        location: "Jerry Seinfeld's Car Collection",
+
+      description: "Specially made for Ferdinand Alexander in 1995 (911 designer), Jerry Seinfeld (actor) in 1998, Luca Trazzi (designer) in 2021",
+
+        images: [
+             {
+            src: "images/porsche/964/91196-1.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:1992_Porsche_911_964_Carrera_2.jpg"
+        }
+    ]
+      
+    },
+
    
    {
         brand: "Porsche",
