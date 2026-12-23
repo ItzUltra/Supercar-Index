@@ -1579,10 +1579,10 @@ const porscheCars = [
 
         images: [
              {
-            src: "images/porsche/964/91196-1.jpg",
-            license: "CC BY-SA 4.0",
-            author: "Calreyn88",
-            source: "https://commons.wikimedia.org/wiki/File:1992_Porsche_911_964_Carrera_2.jpg"
+            src: "images/porsche/993/cuprsr-1.jpg",
+            license: "CC BY 2.0",
+            author: "Curt Smith",
+            source: "https://commons.wikimedia.org/wiki/File:Porsche_Rennsport_Reunion_IV_(6259135093).jpg"
         }
     ]
       
@@ -1621,10 +1621,10 @@ const porscheCars = [
 
         images: [
              {
-            src: "images/porsche/964/91196-1.jpg",
-            license: "CC BY-SA 4.0",
-            author: "Calreyn88",
-            source: "https://commons.wikimedia.org/wiki/File:1992_Porsche_911_964_Carrera_2.jpg"
+            src: "images/porsche/993/speedster993-1.jpg",
+            license: "CC BY 2.0",
+            author: "Valder137",
+            source: "https://commons.wikimedia.org/wiki/File:Porsche_911_1995_Carrera_3.6_Speedster_RSideFront_PorscheM_9June2013_(15012643705).jpg"
         }
     ]
       
