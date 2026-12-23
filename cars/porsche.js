@@ -1477,13 +1477,13 @@ const porscheCars = [
 
         images: [
              {
-            src: "images/porsche/964/911993-1.jpg",
+            src: "images/porsche/993/911993-1.jpg",
             license: "CC BY-SA 4.0",
             author: "Calreyn88",
             source: "https://commons.wikimedia.org/wiki/File:Porsche_911_993_(82657).jpg"
         },
             {
-            src: "images/porsche/964/911993-2.jpg",
+            src: "images/porsche/993/911993-2.jpg",
             license: "CC BY-SA 4.0",
             author: "Calreyn88",
             source: "https://commons.wikimedia.org/wiki/File:1996_Porsche_911_993_Carrera_4_(46807).jpg"
@@ -1525,19 +1525,19 @@ const porscheCars = [
 
         images: [
              {
-            src: "images/porsche/964/carrerars993-1.jpg",
+            src: "images/porsche/993/carrerars993-1.jpg",
             license: "CC BY-SA 4.0",
             author: "MrWalkr",
             source: "https://commons.wikimedia.org/wiki/File:1996_Porsche_911_Carrera_RS_(GT2_Spec)_SCD_24.jpg"
         },
             {
-            src: "images/porsche/964/carrerars993-2.jpg",
+            src: "images/porsche/993/carrerars993-2.jpg",
             license: "CC BY-SA 4.0",
             author: "MrWalkr",
             source: "https://commons.wikimedia.org/wiki/File:1996_Porsche_911_Carrera_RS_(GT2_Spec)_Rear_SCD_24.jpg"
         },
              {
-            src: "images/porsche/964/carrerars993-3.jpg",
+            src: "images/porsche/993/carrerars993-3.jpg",
             license: "CC BY-SA 4.0",
             author: "MrWalkr",
             source: "https://commons.wikimedia.org/wiki/File:1995_Porsche_911_993_Carrera_RS.jpg"
