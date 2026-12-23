@@ -1805,14 +1805,7 @@ const porscheCars = [
 
       description: "Made for the 70th anniversary of Porsche Classic",
 
-        images: [
-             {
-            src: "images/porsche/993/speedster93-1.jpg",
-            license: "CC BY 2.0",
-            author: "Valder137",
-            source: "https://commons.wikimedia.org/wiki/File:Porsche_911_1995_Carrera_3.6_Speedster_RSideFront_PorscheM_9June2013_(15012643705).jpg"
-        }
-    ]
+        images: []
       
     },
 
@@ -1849,10 +1842,10 @@ const porscheCars = [
 
         images: [
              {
-            src: "images/porsche/993/speedster93-1.jpg",
-            license: "CC BY 2.0",
-            author: "Valder137",
-            source: "https://commons.wikimedia.org/wiki/File:Porsche_911_1995_Carrera_3.6_Speedster_RSideFront_PorscheM_9June2013_(15012643705).jpg"
+            src: "images/porsche/993/thelastwaltz-1.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:1998_Porsche_911_Turbo_993_Chassis_WP0ZZZ99ZWS370750_1.jpg"
         }
     ]
       
