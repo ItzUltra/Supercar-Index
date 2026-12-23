@@ -1447,6 +1447,48 @@ const porscheCars = [
 
    {
         brand: "Porsche",
+        model: "911 (993)",
+
+        production: "1993-1998",
+        country: "Germany",
+
+        engine: "3.6l M64 flat-six boxer",
+        power: "272 / 285 hp",
+        torque: "330 Nm",
+
+        transmission: "6-speed manual or 4-speed automatic",
+        drivetrain: "RWD",
+
+        acceleration: "5.6 s",
+        topSpeed: "275 km/h",
+
+        length: "4245 mm",
+        width: "1735 mm",
+        height: "1300 mm",
+
+        weight: "1400 kg",
+
+        productionCount: "unknown",
+        price: "around $70K",
+
+        location: "",
+
+      description: "Basic 993",
+
+        images: [
+             {
+            src: "images/porsche/964/91196-1.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:1992_Porsche_911_964_Carrera_2.jpg"
+        }
+    ]
+      
+    },
+
+   
+   {
+        brand: "Porsche",
         model: "911 GT2 (993)",
 
         production: "1995-1998",
