@@ -1525,10 +1525,22 @@ const porscheCars = [
 
         images: [
              {
-            src: "images/porsche/964/91196-1.jpg",
+            src: "images/porsche/964/carrerars993-1.jpg",
             license: "CC BY-SA 4.0",
-            author: "Calreyn88",
-            source: "https://commons.wikimedia.org/wiki/File:1992_Porsche_911_964_Carrera_2.jpg"
+            author: "MrWalkr",
+            source: "https://commons.wikimedia.org/wiki/File:1996_Porsche_911_Carrera_RS_(GT2_Spec)_SCD_24.jpg"
+        },
+            {
+            src: "images/porsche/964/carrerars993-2.jpg",
+            license: "CC BY-SA 4.0",
+            author: "MrWalkr",
+            source: "https://commons.wikimedia.org/wiki/File:1996_Porsche_911_Carrera_RS_(GT2_Spec)_Rear_SCD_24.jpg"
+        },
+             {
+            src: "images/porsche/964/carrerars993-3.jpg",
+            license: "CC BY-SA 4.0",
+            author: "MrWalkr",
+            source: "https://commons.wikimedia.org/wiki/File:1995_Porsche_911_993_Carrera_RS.jpg"
         }
     ]
       
