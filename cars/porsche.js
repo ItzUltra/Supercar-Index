@@ -1591,48 +1591,6 @@ const porscheCars = [
 
    {
         brand: "Porsche",
-        model: "911 Speedster (993)",
-
-        production: "1995-2024",
-        country: "Germany",
-
-        engine: "3.8l M64/20 flat-six boxer",
-        power: "272 hp",
-        torque: "330 Nm",
-
-        transmission: "6-speed manual",
-        drivetrain: "RWD",
-
-        acceleration: "unknown",
-        topSpeed: "270 km/h",
-
-        length: "4245 mm",
-        width: "1735 mm",
-        height: "1280 mm",
-
-        weight: "1350 kg",
-
-        productionCount: "3",
-        price: "$300-700K",
-
-        location: "Jerry Seinfeld's Car Collection",
-
-      description: "Specially made for Ferdinand Alexander in 1995 (911 designer), Jerry Seinfeld (actor) in 1998, Luca Trazzi (designer) in 2021",
-
-        images: [
-             {
-            src: "images/porsche/993/speedster993-1.jpg",
-            license: "CC BY 2.0",
-            author: "Valder137",
-            source: "https://commons.wikimedia.org/wiki/File:Porsche_911_1995_Carrera_3.6_Speedster_RSideFront_PorscheM_9June2013_(15012643705).jpg"
-        }
-    ]
-      
-    },
-
-   
-   {
-        brand: "Porsche",
         model: "911 GT2 (993)",
 
         production: "1995-1998",
@@ -1682,6 +1640,90 @@ const porscheCars = [
         }
     ]
 
+    },
+
+   
+   {
+        brand: "Porsche",
+        model: "911 Speedster (993)",
+
+        production: "1995-2024",
+        country: "Germany",
+
+        engine: "3.8l M64/20 flat-six boxer",
+        power: "272 hp",
+        torque: "330 Nm",
+
+        transmission: "6-speed manual",
+        drivetrain: "RWD",
+
+        acceleration: "unknown",
+        topSpeed: "270 km/h",
+
+        length: "4245 mm",
+        width: "1735 mm",
+        height: "1280 mm",
+
+        weight: "1350 kg",
+
+        productionCount: "3",
+        price: "$300-700K",
+
+        location: "Jerry Seinfeld's Car Collection",
+
+      description: "Specially made for Ferdinand Alexander in 1995 (911 designer), Jerry Seinfeld (actor) in 1998, Luca Trazzi (designer) in 2021",
+
+        images: [
+             {
+            src: "images/porsche/993/speedster993-1.jpg",
+            license: "CC BY 2.0",
+            author: "Valder137",
+            source: "https://commons.wikimedia.org/wiki/File:Porsche_911_1995_Carrera_3.6_Speedster_RSideFront_PorscheM_9June2013_(15012643705).jpg"
+        }
+    ]
+      
+    },
+
+
+    {
+        brand: "Porsche",
+        model: "911 Turbo Cabriolet (993)",
+
+        production: "1995",
+        country: "Germany",
+
+        engine: "3.6l M64/20 flat-six boxer",
+        power: "360 hp",
+        torque: "520 Nm",
+
+        transmission: "5-speed manual",
+        drivetrain: "RWD",
+
+        acceleration: "4.8 s",
+        topSpeed: "280 km/h",
+
+        length: "4245 mm",
+        width: "1735 mm",
+        height: "1300 mm",
+
+        weight: "1395 kg",
+
+        productionCount: "14",
+        price: "$800K-1.3M",
+
+        location: "Brunei Royal Family Collection",
+
+      description: "The 964 Turbo Cabriolet in a 933 chassis",
+
+        images: [
+             {
+            src: "images/porsche/993/speedster93-1.jpg",
+            license: "CC BY 2.0",
+            author: "Valder137",
+            source: "https://commons.wikimedia.org/wiki/File:Porsche_911_1995_Carrera_3.6_Speedster_RSideFront_PorscheM_9June2013_(15012643705).jpg"
+        }
+    ]
+      
     },
 
    
