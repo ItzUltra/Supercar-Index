@@ -1477,10 +1477,16 @@ const porscheCars = [
 
         images: [
              {
-            src: "images/porsche/964/91196-1.jpg",
+            src: "images/porsche/964/911993-1.jpg",
             license: "CC BY-SA 4.0",
             author: "Calreyn88",
-            source: "https://commons.wikimedia.org/wiki/File:1992_Porsche_911_964_Carrera_2.jpg"
+            source: "https://commons.wikimedia.org/wiki/File:Porsche_911_993_(82657).jpg"
+        },
+            {
+            src: "images/porsche/964/911993-2.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:1996_Porsche_911_993_Carrera_4_(46807).jpg"
         }
     ]
       
