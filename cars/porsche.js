@@ -1810,6 +1810,48 @@ const porscheCars = [
       
     },
 
+
+   {
+        brand: "Porsche",
+        model: "911 Turbo WLS2 The Last Waltz (993)",
+
+        production: "1998",
+        country: "Germany",
+
+        engine: "3.6l M64/20 flat-six boxer",
+        power: "444 hp",
+        torque: "unknown",
+
+        transmission: "6-speed manual",
+        drivetrain: "AWD",
+
+        acceleration: "4.1 s",
+        topSpeed: "300 km/h",
+
+        length: "4245 mm",
+        width: "1795 mm",
+        height: "1290 mm",
+
+        weight: "1500 kg",
+
+        productionCount: "1",
+        price: "$818K",
+
+        location: "unknown",
+
+      description: "Special One Off",
+
+        images: [
+             {
+            src: "images/porsche/993/speedster93-1.jpg",
+            license: "CC BY 2.0",
+            author: "Valder137",
+            source: "https://commons.wikimedia.org/wiki/File:Porsche_911_1995_Carrera_3.6_Speedster_RSideFront_PorscheM_9June2013_(15012643705).jpg"
+        }
+    ]
+      
+    },
+
    
    {
         brand: "Porsche",
