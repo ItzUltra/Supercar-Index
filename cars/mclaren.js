@@ -670,6 +670,48 @@ const mclarenCars = [
 
    {
         brand: "McLaren",
+        model: "Elva",
+
+        production: "2020-2021",
+        country: "UK",
+
+        engine: "4l biturbo V8",
+        power: "815 hp",
+        torque: "800 Nm",
+
+        transmission: "7-speed automatic",
+        drivetrain: "RWD",
+
+        acceleration: "2.8 s",
+        topSpeed: "326 km/h",
+
+        length: "4611 mm",
+        width: "1944 mm",
+        height: "1088 mm",
+
+        weight: "1148 kg",
+
+        productionCount: "149",
+        price: "$1.5-2.5M",
+
+        location: "Royal Cars Museum, Seeb",
+
+      description: "Barchetta McLaren named after Elva racecars",
+
+        images: [
+                           {
+            src: "images/mclaren/hyper/sennal-1.jpg",
+            license: "CC BY 2.0",
+            author: "pelican-actor",
+            source: "https://commons.wikimedia.org/wiki/File:McLaren_Senna_GTR_LM.jpg"
+       }
+        ]
+
+    },
+
+
+   {
+        brand: "McLaren",
         model: "650S",
 
         production: "2014-2017",
