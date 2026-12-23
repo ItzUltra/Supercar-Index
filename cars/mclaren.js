@@ -712,6 +712,48 @@ const mclarenCars = [
 
    {
         brand: "McLaren",
+        model: "Solus GT",
+
+        production: "2023",
+        country: "UK",
+
+        engine: "5.2l V10",
+        power: "840 hp",
+        torque: "650 Nm",
+
+        transmission: "7-speed sequential",
+        drivetrain: "RWD",
+
+        acceleration: "2.5 s",
+        topSpeed: "322 km/h",
+
+        length: "4500 mm",
+        width: "2050 mm",
+        height: "1200 mm",
+
+        weight: "1000 kg",
+
+        productionCount: "25",
+        price: "$3.5-4M",
+
+        location: "The LEE Collection",
+
+      description: "Virtual car concpet came to real life",
+
+        images: [
+                           {
+            src: "images/mclaren/hyper/sennal-1.jpg",
+            license: "CC BY 2.0",
+            author: "pelican-actor",
+            source: "https://commons.wikimedia.org/wiki/File:McLaren_Senna_GTR_LM.jpg"
+       }
+        ]
+
+    },
+
+   
+   {
+        brand: "McLaren",
         model: "650S",
 
         production: "2014-2017",
