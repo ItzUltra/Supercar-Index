@@ -1528,6 +1528,48 @@ const porscheCars = [
       
     },
 
+
+   {
+        brand: "Porsche",
+        model: "911 Cup RSR (993)",
+
+        production: "1995-1996",
+        country: "Germany",
+
+        engine: "3.8l M64/20 flat-six boxer",
+        power: "350 hp",
+        torque: "385 Nm",
+
+        transmission: "6-speed manual",
+        drivetrain: "RWD",
+
+        acceleration: "around 5 s",
+        topSpeed: "280 km/h",
+
+        length: "4245 mm",
+        width: "1800 mm",
+        height: "1270 mm",
+
+        weight: "1200 kg",
+
+        productionCount: "30",
+        price: "$300-700K",
+
+        location: "BANZAI Collection",
+
+      description: "Racing 993",
+
+        images: [
+             {
+            src: "images/porsche/964/91196-1.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:1992_Porsche_911_964_Carrera_2.jpg"
+        }
+    ]
+      
+    },
+
    
    {
         brand: "Porsche",
