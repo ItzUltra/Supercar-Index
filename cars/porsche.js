@@ -1765,10 +1765,10 @@ const porscheCars = [
 
         images: [
              {
-            src: "images/porsche/993/speedster93-1.jpg",
-            license: "CC BY 2.0",
-            author: "Valder137",
-            source: "https://commons.wikimedia.org/wiki/File:Porsche_911_1995_Carrera_3.6_Speedster_RSideFront_PorscheM_9June2013_(15012643705).jpg"
+            src: "images/porsche/993/turbos993-1.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Alexander Migl",
+            source: "https://commons.wikimedia.org/wiki/File:Porsche_911_Turbo_S_(1998)_in_the_Porsche-Museum_(2009)_1X7A0365.jpg"
         }
     ]
       
