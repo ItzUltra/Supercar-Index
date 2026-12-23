@@ -1717,10 +1717,16 @@ const porscheCars = [
 
         images: [
              {
-            src: "images/porsche/993/speedster93-1.jpg",
-            license: "CC BY 2.0",
-            author: "Valder137",
-            source: "https://commons.wikimedia.org/wiki/File:Porsche_911_1995_Carrera_3.6_Speedster_RSideFront_PorscheM_9June2013_(15012643705).jpg"
+            src: "images/porsche/993/turbocabriolet993-1.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Thesupermat",
+            source: "https://commons.wikimedia.org/wiki/File:RM_Sotheby%E2%80%99s_2017_-_Porsche_911_turbo_cabriolet_-_1995_-_001.jpg"
+        },
+            {
+            src: "images/porsche/993/turbocabriolet993-2.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Thesupermat",
+            source: "https://commons.wikimedia.org/wiki/File:RM_Sotheby%E2%80%99s_2017_-_Porsche_911_turbo_cabriolet_-_1995_-_003.jpg"
         }
     ]
       
