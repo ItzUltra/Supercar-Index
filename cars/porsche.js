@@ -1936,14 +1936,7 @@ const porscheCars = [
 
       description: "Made for 10 year anniversary of Porsceh in China,  The 500th on the website",
 
-        images: [
-             {
-            src: "images/porsche/993/thelastwatz-1.jpg",
-            license: "CC BY-SA 4.0",
-            author: "Calreyn88",
-            source: "https://commons.wikimedia.org/wiki/File:1998_Porsche_911_Turbo_993_Chassis_WP0ZZZ99ZWS370750_1.jpg"
-        }
-    ]
+        images: []
       
     },
 
@@ -1980,10 +1973,16 @@ const porscheCars = [
 
         images: [
              {
-            src: "images/porsche/993/thelastwatz-1.jpg",
+            src: "images/porsche/997/997turbo918-1.jpg",
             license: "CC BY-SA 4.0",
-            author: "Calreyn88",
-            source: "https://commons.wikimedia.org/wiki/File:1998_Porsche_911_Turbo_993_Chassis_WP0ZZZ99ZWS370750_1.jpg"
+            author: "Ank Kumar",
+            source: "https://commons.wikimedia.org/wiki/File:2012_Porsche_911_Turbo_S_Edition_918_Spyder_Coupe_(Ank_Kumar,_Infosys_Limited)_02.jpg"
+        },
+              {
+            src: "images/porsche/997/997turbo918-2.jpg",
+            license: "CC BY-SA 3.0 de",
+            author: "M 93",
+            source: "https://commons.wikimedia.org/wiki/File:Porsche_911_Turbo_S_Cabriolet_Edition_918_Spyder_(997,_Facelift)_%E2%80%93_Frontansicht_(1),_10._Mai_2013,_D%C3%BCsseldorf.jpg"
         }
     ]
       
