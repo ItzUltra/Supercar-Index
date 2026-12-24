@@ -1884,10 +1884,22 @@ const porscheCars = [
 
         images: [
              {
-            src: "images/porsche/993/thelastwatz-1.jpg",
+            src: "images/porsche/997/997turbo-1.jpg",
             license: "CC BY-SA 4.0",
             author: "Calreyn88",
-            source: "https://commons.wikimedia.org/wiki/File:1998_Porsche_911_Turbo_993_Chassis_WP0ZZZ99ZWS370750_1.jpg"
+            source: "https://commons.wikimedia.org/wiki/File:2010_Porsche_911_997_Turbo.jpg"
+        },
+             {
+            src: "images/porsche/997/997turbo-2.jpg",
+            license: "CC BY-SA 4.0",
+            author: "MrWalkr",
+            source: "https://commons.wikimedia.org/wiki/File:2009_Porsche_911_(997.1)_Turbo_silver_rear.jpg"
+        },
+             {
+            src: "images/porsche/997/997turbo-3.jpg",
+            license: "CC BY-SA 4.0",
+            author: "MrWalkr",
+            source: "https://commons.wikimedia.org/wiki/File:2007_Porsche_911_997.1_Turbo_997_T.jpg"
         }
     ]
       
@@ -1962,7 +1974,7 @@ const porscheCars = [
         productionCount: "918",
         price: "$160-230K",
 
-        location: "unknown",
+        location: "American Muscle Car Museum, Melbourne",
 
       description: "Made for the 918 buyers while they where waiting for their 918 they got this",
 
