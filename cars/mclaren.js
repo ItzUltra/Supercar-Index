@@ -760,10 +760,22 @@ const mclarenCars = [
 
         images: [
                            {
-            src: "images/mclaren/hyper/sennal-1.jpg",
-            license: "CC BY 2.0",
-            author: "pelican-actor",
-            source: "https://commons.wikimedia.org/wiki/File:McLaren_Senna_GTR_LM.jpg"
+            src: "images/mclaren/hyper/solusgt-1.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Yu Chu Chin",
+            source: "https://commons.wikimedia.org/wiki/File:Mika_H%C3%A4kkinen_in_a_McLaren_Solus_GT_at_the_2026_Adelaide_Motorsport_Festival_(028A7401).jpg"
+       },
+        {
+            src: "images/mclaren/hyper/solusgt-2.jpg",
+            license: "CC BY-SA 2.0",
+            author: "Andrew Basterfield",
+            source: "https://commons.wikimedia.org/wiki/File:McLaren_Solus_GT_(53048639263).jpg"
+       },
+            {
+            src: "images/mclaren/hyper/solusgt-3.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:McLaren_Solus_GT.jpg"
        }
         ]
 
