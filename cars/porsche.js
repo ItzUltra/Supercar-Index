@@ -1935,6 +1935,48 @@ const porscheCars = [
       
     },
 
+
+    {
+        brand: "Porsche",
+        model: "911 Turbo S Edition 918 (997)",
+
+        production: "2011-2012",
+        country: "Germany",
+
+        engine: "3.8l biturbo flat-six boxer",
+        power:  "530 hp",
+        torque: "700 Nm",
+
+        transmission: "7-speed automatic",
+        drivetrain: "AWD",
+
+        acceleration: "3.3 s",
+        topSpeed: "315 km/h",
+
+        length: "4435 mm",
+        width: "1852 mm",
+        height: "1300 mm",
+
+        weight: "1660 kg",
+
+        productionCount: "918",
+        price: "$160-230K",
+
+        location: "unknown",
+
+      description: "Made for the 918 buyers while they where waiting for their 918 they got this",
+
+        images: [
+             {
+            src: "images/porsche/993/thelastwatz-1.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:1998_Porsche_911_Turbo_993_Chassis_WP0ZZZ99ZWS370750_1.jpg"
+        }
+    ]
+      
+    },
+
    
    {
         brand: "Porsche",
