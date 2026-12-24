@@ -700,10 +700,28 @@ const mclarenCars = [
 
         images: [
                            {
-            src: "images/mclaren/hyper/sennal-1.jpg",
-            license: "CC BY 2.0",
-            author: "pelican-actor",
-            source: "https://commons.wikimedia.org/wiki/File:McLaren_Senna_GTR_LM.jpg"
+            src: "images/mclaren/hyper/elva-1.jpg",
+            license: "CC BY-SA 4.0",
+            author: "ZidaneHartono",
+            source: "https://commons.wikimedia.org/wiki/File:2020_McLaren_Elva_DGE81Z_@_Cottesloe_Civic_Centre.jpg"
+       },
+       {
+            src: "images/mclaren/hyper/elva-2.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Liam Walker",
+            source: "https://commons.wikimedia.org/wiki/File:2021_McLaren_Elva_4.0_Rear.jpg"
+       },
+             {
+            src: "images/mclaren/hyper/elva-3.jpg",
+            license: "CC BY 4.0",
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:McLaren_Elva_1.jpg"
+       },
+            {
+            src: "images/mclaren/hyper/elva-4.jpg",
+            license: "CC BY-SA 4.0",
+            author: "MrWalkr",
+            source: "https://commons.wikimedia.org/wiki/File:McLaren_Elva_in_Gulf_livery.jpg"
        }
         ]
 
