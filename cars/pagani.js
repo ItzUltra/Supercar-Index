@@ -1605,6 +1605,54 @@ const paganiCars = [
 
    {
         brand: "Pagani",
+        model: "Zonda R",
+
+        production:  "2009-2011",
+        country: "Italy",
+
+        engine: "6l Mercedes-AMG V12",
+        power: "750 hp",
+        torque: "710 Nm",
+
+        transmission: "6-speed sequential",
+        drivetrain: "RWD",
+
+        acceleration: "2.7 s",
+        topSpeed: "350 km/h",
+
+        length: "4886 mm",
+        width: "2014 mm",
+        height: "1141 mm",
+
+        weight: "1070 kg",
+
+        productionCount: "10",
+        price: "$5-8M",
+
+        location: "The Ceasario Collection",
+
+      description: "Zonda race car",
+
+        images: [
+           {
+            src: "images/pagani/zonda/zondarvo-1.jpg",
+            license: "CC BY-SA 4.0",
+            author: "MrWalkr",
+            source: "https://commons.wikimedia.org/wiki/File:2013_Pagani_Zonda_Revolucion.jpg"
+        },
+        {
+            src: "images/pagani/zonda/zondareo-2.jpg",
+            license: "CC BY-SA 3.0",
+            author: "Navigator84",
+            source: "https://commons.wikimedia.org/wiki/File:Pagani_Zonda_Revolucion_02_--_Geneva_Motor_Show_--_2014-03-09.jpg"
+        }
+    ]
+
+    },
+
+   
+   {
+        brand: "Pagani",
         model: "Zonda Revo Barchetta",
 
         production:  "2022",
