@@ -1806,7 +1806,7 @@ const paganiCars = [
         brand: "Pagani",
         model: "Zonda S 7.3",
 
-        production:  "2002",
+        production:  "2002-2005",
         country: "Italy",
 
         engine: "7.3l Mercedes-AMG V12",
@@ -1831,6 +1831,60 @@ const paganiCars = [
         location: "The Johor Royal Family Collection",
 
       description: "Zonda S with 7.3l engine",
+
+        images: [
+           {
+            src: "images/pagani/zonda/zodasr-1.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:Pagani_Zonda_S_Roadster_7.jpg"
+        },
+        {
+            src: "images/pagani/zonda/zondsr-2.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:Pagani_Zonda_S_Roadster_4.jpg"
+        },
+           {
+            src: "images/pagani/zonda/zondsr-3.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:2005_Pagani_Zonda_S_Roadster.jpg"
+        }
+    ]
+
+    },
+
+
+   {
+        brand: "Pagani",
+        model: "Zonda Tricolore",
+
+        production:  "2010",
+        country: "Italy",
+
+        engine: "7.3l Mercedes-AMG V12",
+        power: "670 hp",
+        torque: "780 Nm",
+
+        transmission: "6-speed sequential",
+        drivetrain: "RWD",
+
+        acceleration: "3.4 s",
+        topSpeed: "350 km/h",
+
+        length: "4395 mm",
+        width: "2055 mm",
+        height: "1151 mm",
+
+        weight: "1210 kg",
+
+        productionCount: "3",
+        price: "$10-15M",
+
+        location: "Azimut AHE Collection",
+
+      description: "Made for Frecce Tricolori air force team's 50th anniversary",
 
         images: [
            {
