@@ -1802,5 +1802,57 @@ const paganiCars = [
     },
 
 
+ {
+        brand: "Pagani",
+        model: "Zonda S 7.3",
 
+        production:  "2002",
+        country: "Italy",
+
+        engine: "7.3l Mercedes-AMG V12",
+        power: "555 hp",
+        torque: "750 Nm",
+
+        transmission: "6-speed manual",
+        drivetrain: "RWD",
+
+        acceleration: "3.7 s",
+        topSpeed: "335 km/h",
+
+        length: "4395 mm",
+        width: "2055 mm",
+        height: "1151 mm",
+
+        weight: "1280 kg",
+
+        productionCount: "17",
+        price: "$7-10M",
+
+        location: "The Johor Royal Family Collection",
+
+      description: "Zonda S with 7.3l engine",
+
+        images: [
+           {
+            src: "images/pagani/zonda/zodasr-1.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:Pagani_Zonda_S_Roadster_7.jpg"
+        },
+        {
+            src: "images/pagani/zonda/zondsr-2.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:Pagani_Zonda_S_Roadster_4.jpg"
+        },
+           {
+            src: "images/pagani/zonda/zondsr-3.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:2005_Pagani_Zonda_S_Roadster.jpg"
+        }
+    ]
+
+    },
+   
    ];
