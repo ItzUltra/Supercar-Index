@@ -1635,16 +1635,22 @@ const paganiCars = [
 
         images: [
            {
-            src: "images/pagani/zonda/zondarvo-1.jpg",
-            license: "CC BY-SA 4.0",
-            author: "MrWalkr",
-            source: "https://commons.wikimedia.org/wiki/File:2013_Pagani_Zonda_Revolucion.jpg"
+            src: "images/pagani/zonda/zondar-1.jpg",
+            license: "CC BY-SA 2.0",
+            author: "Alexandre Prevot",
+            source: "https://commons.wikimedia.org/wiki/File:Pagani_Zonda_R_(54360962420).jpg"
         },
         {
-            src: "images/pagani/zonda/zondareo-2.jpg",
+            src: "images/pagani/zonda/zondar-2.jpg",
             license: "CC BY-SA 3.0",
-            author: "Navigator84",
-            source: "https://commons.wikimedia.org/wiki/File:Pagani_Zonda_Revolucion_02_--_Geneva_Motor_Show_--_2014-03-09.jpg"
+            author: "Automobili Pagani",
+            source: "https://commons.wikimedia.org/wiki/File:Zonda_R_Rear_1.jpg"
+        },
+           {
+            src: "images/pagani/zonda/zondar-3.jpg",
+            license: "CC BY-SA 3.0",
+            author: "Damiano.46",
+            source: "https://commons.wikimedia.org/wiki/File:Zonda_R_Front_1.jpg"
         }
     ]
 
