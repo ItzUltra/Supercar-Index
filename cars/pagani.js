@@ -1924,22 +1924,10 @@ const paganiCars = [
 
         images: [
            {
-            src: "images/pagani/zonda/zodasr-1.jpg",
-            license: "CC BY-SA 4.0",
-            author: "Calreyn88",
-            source: "https://commons.wikimedia.org/wiki/File:Pagani_Zonda_S_Roadster_7.jpg"
-        },
-        {
-            src: "images/pagani/zonda/zondsr-2.jpg",
-            license: "CC BY-SA 4.0",
-            author: "Calreyn88",
-            source: "https://commons.wikimedia.org/wiki/File:Pagani_Zonda_S_Roadster_4.jpg"
-        },
-           {
-            src: "images/pagani/zonda/zondsr-3.jpg",
-            license: "CC BY-SA 4.0",
-            author: "Calreyn88",
-            source: "https://commons.wikimedia.org/wiki/File:2005_Pagani_Zonda_S_Roadster.jpg"
+            src: "images/pagani/zonda/tricolore-1.jpg",
+            license: "CC BY-SA 3.0",
+            author: "DomiD19",
+            source: "https://commons.wikimedia.org/wiki/File:2010-Pagani-Zonda-Tricolore-4.jpg"
         }
     ]
 
