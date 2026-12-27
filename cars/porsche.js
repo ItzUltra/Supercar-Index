@@ -417,6 +417,48 @@ const porscheCars = [
 
    {
         brand: "Porsche",
+        model: "911 30 Jahre (964)",
+
+        production: "1993-1994",
+        country: "Germany",
+
+        engine: "3.6l M64 flat-six boxer",
+        power: "250 hp",
+        torque: "310 Nm",
+
+        transmission: "5-speed manual",
+        drivetrain: "AWD",
+
+        acceleration: "5.7 s",
+        topSpeed: "260 km/h",
+
+        length: "4250 mm",
+        width: "1775 mm",
+        height: "1310 mm",
+
+        weight: "1470 kg",
+
+        productionCount: "911",
+        price: "$150-250K",
+
+        location: "Porsche Museum, Stuttgart",
+
+      description: "Made for 30th anniversary of the 911s, Carrerra 4 x Turbo",
+
+        images: [
+             {
+            src: "images/porsche/964/30jahre-1.jpg",
+            license: "CC BY 2.0",
+            author: "The Car Spy",
+            source: "https://commons.wikimedia.org/wiki/File:1993_Porsche_911_964_30_Jahre_(36652266062).jpg"
+        }
+    ]
+      
+    },
+
+   
+   {
+        brand: "Porsche",
         model: "911 America Roadster (964)",
 
         production: "1992-1993",
