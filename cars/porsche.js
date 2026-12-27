@@ -2208,6 +2208,42 @@ const porscheCars = [
     ]
 
     },
+
+
+   {
+        brand: "Porsche",
+        model: "911 GT3 Cup PCA Edition (991.2)",
+
+        production: "2018",
+        country: "Germany",
+
+        engine: "4l flat-six boxer",
+        power: "485 hp",
+        torque: "480 Nm",
+
+        transmission: "6-speed sequential",
+        drivetrain: "RWD",
+
+        acceleration: "unknown",
+        topSpeed: "unknown",
+
+        length: "4564 mm",
+        width: "1980 mm",
+        height: "1246 mm",
+
+        weight: "1200 kg",
+
+        productionCount: "5",
+        price: "$200-300K",
+
+        location: "unknown",
+
+      description: "Tribute to Porsche Club Of America",
+
+        images: []
+
+    },
+
    
    {
         brand: "Porsche",
