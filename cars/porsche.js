@@ -1852,6 +1852,60 @@ const porscheCars = [
     },
 
 
+    {
+        brand: "Porsche",
+        model: "911 GT3 (997)",
+
+        production: "2006-2011",
+        country: "Germany",
+
+        engine: "3.6l or 3.8l flat-six boxer",
+        power: "415 or 435 hp",
+        torque: "405 or 430 Nm",
+
+        transmission: "6-speed manual",
+        drivetrain: "RWD",
+
+        acceleration: "4.1-4.3 s",
+        topSpeed: "310-312 km/h",
+
+        length: "4450 mm",
+        width: "1808 mm",
+        height: "1280 mm",
+
+        weight: "1400 kg",
+
+        productionCount: "unknown",
+        price: "$90-180K",
+
+        location: "unknown",
+
+      description: "",
+
+        images: [
+             {
+            src: "images/porsche/997/997turo-1.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:2010_Porsche_911_997_Turbo.jpg"
+        },
+             {
+            src: "images/porsche/997/997turo-2.jpg",
+            license: "CC BY-SA 4.0",
+            author: "MrWalkr",
+            source: "https://commons.wikimedia.org/wiki/File:2009_Porsche_911_(997.1)_Turbo_silver_rear.jpg"
+        },
+             {
+            src: "images/porsche/997/997turo-3.jpg",
+            license: "CC BY-SA 4.0",
+            author: "MrWalkr",
+            source: "https://commons.wikimedia.org/wiki/File:2007_Porsche_911_997.1_Turbo_997_T.jpg"
+        }
+    ]
+      
+    },
+
+   
    {
         brand: "Porsche",
         model: "911 Turbo (997)",
