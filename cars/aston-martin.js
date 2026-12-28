@@ -422,6 +422,66 @@ const astonMartinCars = [
 
     },
 
+
+   {
+        brand: "Aston Martin",
+        model: "Valiant",
+
+        production: "2024-2025",
+        country: "UK",
+
+        engine: "5.2l biturbo V12",
+        power: "745 hp",
+        torque: "753 Nm",
+
+        transmission: "6-speed manual",
+        drivetrain: "RWD",
+
+        acceleration: "3.3 s",
+        topSpeed: "322 km/h",
+
+        length: "4600 mm",
+        width: "2000 mm",
+        height: "1250 mm",
+
+        weight: "1690 kg",
+
+        productionCount: "38",
+        price: "$3-3.5M",
+
+        location: "1999 Collection",
+
+      description: "Track focused Valour ordered by Valiant Fernando Alonso",
+
+        images: [
+            {
+            src: "images/astonmartin/hyper/valalla-1.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Vauxford",
+            source: "https://commons.wikimedia.org/wiki/File:2019_Aston_Martin_AM-RB_003_Front.jpg"
+        },
+        {
+            src: "images/astonmartin/hyper/valhlla-2.jpg",
+            license: "CC BY-SA 2.0",
+            author: "Vauxford",
+            source: "https://commons.wikimedia.org/wiki/File:2019_Aston_Martin_AM-RB_003_Rear.jpg"
+        },
+        {
+            src: "images/astonmartin/hyper/valhlla-3.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Alexander Migl",
+            source: "https://commons.wikimedia.org/wiki/File:Aston_Martin_AM-RB_003_Top_Marques_2019_IMG_1077.jpg"
+        },
+        {
+            src: "images/astonmartin/hyper/valhala-4.jpg",
+            license: "CC BY-SA 4.0",
+            author: "MrWalkr",
+            source: "https://commons.wikimedia.org/wiki/File:2026_Aston_Martin_Valhalla_SCD26.jpg"
+        }
+    ]
+
+    },
+
    
 {
         brand: "Aston Martin",
