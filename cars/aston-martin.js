@@ -303,6 +303,66 @@ const astonMartinCars = [
     },
 
 
+   {
+        brand: "Aston Martin",
+        model: "Vulcan",
+
+        production: "2015-2016",
+        country: "UK",
+
+        engine: "7l V12",
+        power: "820 hp",
+        torque: "780 Nm",
+
+        transmission: "6-speed sequential",
+        drivetrain: "RWD",
+
+        acceleration: "3 s",
+        topSpeed: "360 km/h",
+
+        length: "4807 mm",
+        width: "2063 mm",
+        height: "1235 mm",
+
+        weight: "1350 kg",
+
+        productionCount: "24",
+        price: "$2-3M",
+
+        location: "Petersen Automotive Museum, Los Angeles",
+
+      description: "Extrme track hypercar",
+
+        images: [
+            {
+            src: "images/astonmartin/hyper/valalla-1.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Vauxford",
+            source: "https://commons.wikimedia.org/wiki/File:2019_Aston_Martin_AM-RB_003_Front.jpg"
+        },
+        {
+            src: "images/astonmartin/hyper/valhlla-2.jpg",
+            license: "CC BY-SA 2.0",
+            author: "Vauxford",
+            source: "https://commons.wikimedia.org/wiki/File:2019_Aston_Martin_AM-RB_003_Rear.jpg"
+        },
+        {
+            src: "images/astonmartin/hyper/valhlla-3.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Alexander Migl",
+            source: "https://commons.wikimedia.org/wiki/File:Aston_Martin_AM-RB_003_Top_Marques_2019_IMG_1077.jpg"
+        },
+        {
+            src: "images/astonmartin/hyper/valhala-4.jpg",
+            license: "CC BY-SA 4.0",
+            author: "MrWalkr",
+            source: "https://commons.wikimedia.org/wiki/File:2026_Aston_Martin_Valhalla_SCD26.jpg"
+        }
+    ]
+
+    },
+
+   
 {
         brand: "Aston Martin",
         model: "DB9",
