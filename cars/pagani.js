@@ -1779,22 +1779,10 @@ const paganiCars = [
 
         images: [
            {
-            src: "images/pagani/zonda/zodasr-1.jpg",
-            license: "CC BY-SA 4.0",
-            author: "Calreyn88",
-            source: "https://commons.wikimedia.org/wiki/File:Pagani_Zonda_S_Roadster_7.jpg"
-        },
-        {
-            src: "images/pagani/zonda/zondsr-2.jpg",
-            license: "CC BY-SA 4.0",
-            author: "Calreyn88",
-            source: "https://commons.wikimedia.org/wiki/File:Pagani_Zonda_S_Roadster_4.jpg"
-        },
-           {
-            src: "images/pagani/zonda/zondsr-3.jpg",
-            license: "CC BY-SA 4.0",
-            author: "Calreyn88",
-            source: "https://commons.wikimedia.org/wiki/File:2005_Pagani_Zonda_S_Roadster.jpg"
+            src: "images/pagani/zonda/zondas-1.jpg",
+            license: "CC BY-SA 2.0",
+            author: "Alexandre Prevot",
+            source: "https://commons.wikimedia.org/wiki/File:Pagani_Zonda_S_(54551759296).jpg"
         }
     ]
 
@@ -1833,11 +1821,23 @@ const paganiCars = [
       description: "",
 
         images: [
+            {
+            src: "images/pagani/zonda/zondasr-1.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:Pagani_Zonda_S_Roadster_7.jpg"
+        },
+        {
+            src: "images/pagani/zonda/zondasr-2.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:Pagani_Zonda_S_Roadster_4.jpg"
+        },
            {
-            src: "images/pagani/zonda/zondas-1.jpg",
-            license: "CC BY-SA 2.0",
-            author: "Alexandre Prevot",
-            source: "https://commons.wikimedia.org/wiki/File:Pagani_Zonda_S_(54551759296).jpg"
+            src: "images/pagani/zonda/zondasr-3.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:2005_Pagani_Zonda_S_Roadster.jpg"
         }
     ]
 
@@ -1876,13 +1876,13 @@ const paganiCars = [
 
         images: [
            {
-            src: "images/pagani/zonda/zodas73-1.jpg",
+            src: "images/pagani/zonda/zondas73-1.jpg",
             license: "CC BY-SA 4.0",
             author: "Chelsea Jay",
             source: "https://commons.wikimedia.org/wiki/File:2003_Pagani_Zonda_C12_S_7.3_Front.jpg"
         },
             {
-            src: "images/pagani/zonda/zodas73-2.jpg",
+            src: "images/pagani/zonda/zondas73-2.jpg",
             license: "CC BY-SA 4.0",
             author: "Chelsea Jay",
             source: "https://commons.wikimedia.org/wiki/File:2003_Pagani_Zonda_C12_S_7.3_Rear.jpg"
