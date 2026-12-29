@@ -1311,6 +1311,41 @@ const paganiCars = [
 
    {
         brand: "Pagani",
+        model: "Zonda 760 Roadster",
+
+        production:  "2021-2022",
+        country: "Italy",
+
+        engine: "7.3l Mercedes-AMG V12",
+        power: "760 hp",
+        torque: "780 Nm",
+
+        transmission: "6-speed sequential",
+        drivetrain: "RWD",
+
+        acceleration: "3.1 s",
+        topSpeed: "350 km/h",
+
+        length: "4440 mm",
+        width: "2055 mm",
+        height: "1151 mm",
+
+        weight: "1280 kg",
+
+        productionCount: "1",
+        price: "unknown",
+
+        location: "Somewhere in Warsaw",
+
+      description: "The last Zonda 760, The roadster",
+
+        images: []
+
+    },
+
+   
+   {
+        brand: "Pagani",
         model: "Zonda C12 S Monza",
 
         production:  "2004",
