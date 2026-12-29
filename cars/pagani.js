@@ -1311,6 +1311,54 @@ const paganiCars = [
 
    {
         brand: "Pagani",
+        model: "Zonda C12 S Monza",
+
+        production:  "2004",
+        country: "Italy",
+
+        engine: "7.3l Mercedes-AMG V12",
+        power: "600 hp",
+        torque: "786 Nm",
+
+        transmission: "6-speed manual",
+        drivetrain: "RWD",
+
+        acceleration: "unknown",
+        topSpeed: "346 km/h",
+
+        length: "4395 mm",
+        width: "2055 mm",
+        height: "1151 mm",
+
+        weight: "unknown",
+
+        productionCount: "1",
+        price: "$1.2M",
+
+        location: "unknown",
+
+      description: "Someone ordered a racing Zonda C12",
+
+        images: [
+           {
+            src: "images/pagani/zonda/c12monza-1.jpg",
+            license: "CC BY-SA 3.0",
+            author: "Mr.choppers",
+            source: "https://commons.wikimedia.org/wiki/File:2004_Pagani_Zonda_C12_S_7.3_Monza,_front_left_(Miller).jpg"
+        },
+        {
+            src: "images/pagani/zonda/c12monza-2.jpg",
+            license: "CC BY-SA 3.0",
+            author: "Mr.choppers",
+            source: "https://commons.wikimedia.org/wiki/File:2004_Pagani_Zonda_C12_S_7.3_Monza,_rear_right_(Miller).jpg"
+        }
+    ]
+
+    },
+
+
+   {
+        brand: "Pagani",
         model: "Zonda 760 Roadster",
 
         production:  "2021-2022",
@@ -1385,51 +1433,38 @@ const paganiCars = [
 
     },
 
-   
+
    {
         brand: "Pagani",
-        model: "Zonda C12 S Monza",
+        model: "Zonda 760 LH",
 
-        production:  "2004",
+        production:  "2012-2014",
         country: "Italy",
 
         engine: "7.3l Mercedes-AMG V12",
-        power: "600 hp",
-        torque: "786 Nm",
+        power: "760 hp",
+        torque: "780 Nm",
 
-        transmission: "6-speed manual",
+        transmission: "6-speed sequential",
         drivetrain: "RWD",
 
-        acceleration: "unknown",
-        topSpeed: "346 km/h",
+        acceleration: "2.6 s",
+        topSpeed: "350 km/h",
 
-        length: "4395 mm",
+        length: "4440 mm",
         width: "2055 mm",
         height: "1151 mm",
 
-        weight: "unknown",
+        weight: "1280 kg",
 
         productionCount: "1",
-        price: "$1.2M",
+        price: "unknown",
 
-        location: "unknown",
+        location: "Somewhere in Monaco",
 
-      description: "Someone ordered a racing Zonda C12",
+      description: "LH means Lewis Hamilton because it was ordered by him",
 
-        images: [
-           {
-            src: "images/pagani/zonda/c12monza-1.jpg",
-            license: "CC BY-SA 3.0",
-            author: "Mr.choppers",
-            source: "https://commons.wikimedia.org/wiki/File:2004_Pagani_Zonda_C12_S_7.3_Monza,_front_left_(Miller).jpg"
-        },
-        {
-            src: "images/pagani/zonda/c12monza-2.jpg",
-            license: "CC BY-SA 3.0",
-            author: "Mr.choppers",
-            source: "https://commons.wikimedia.org/wiki/File:2004_Pagani_Zonda_C12_S_7.3_Monza,_rear_right_(Miller).jpg"
-        }
-    ]
+        images: []
 
     },
 
