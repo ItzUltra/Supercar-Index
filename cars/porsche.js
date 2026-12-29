@@ -2439,6 +2439,41 @@ const porscheCars = [
 
     },
 
+
+   {
+        brand: "Porsche",
+        model: "911 GT3 Rs Le Mans Collection",
+
+        production: "2026",
+        country: "Germany",
+
+        engine: "4l flat-six boxer",
+        power: "525 hp",
+        torque: "465 Nm",
+
+        transmission: "7-speed manual",
+        drivetrain: "RWD",
+
+        acceleration: "3.2 s",
+        topSpeed: "296 km/h",
+
+        length: "4572 mm",
+        width: "1900 mm",
+        height: "1322 mm",
+
+        weight: "1525 kg",
+
+        productionCount: "2",
+        price: "unknown",
+
+        location: "Piech Family Collection",
+
+      description: "Tribute to the 911 GT1 racecars",
+
+        images: []
+
+    },
+
    
    {
         brand: "Porsche",
