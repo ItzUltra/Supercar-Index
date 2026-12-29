@@ -1343,6 +1343,48 @@ const paganiCars = [
 
     },
 
+
+   {
+        brand: "Pagani",
+        model: "Zonda 760 Viola",
+
+        production:  "2010",
+        country: "Italy",
+
+        engine: "7.3l Mercedes-AMG V12",
+        power: "760 hp",
+        torque: "780 Nm",
+
+        transmission: "6-speed sequential",
+        drivetrain: "RWD",
+
+        acceleration: "3.1 s",
+        topSpeed: "350 km/h",
+
+        length: "4440 mm",
+        width: "2055 mm",
+        height: "1151 mm",
+
+        weight: "1280 kg",
+
+        productionCount: "1",
+        price: "unknown",
+
+        location: "Somewhere in New York",
+
+      description: "Originally it was the Zonda 760 RSJX but rebuilt to the Viola",
+
+        images: [
+             {
+            src: "images/pagani/zonda/viola-1.jpg",
+            license: "CC BY-SA 2.0",
+            author: "Bryan S",
+            source: "https://commons.wikimedia.org/wiki/File:Pagani_Zonda_760_Viola.jpg"
+        },
+        ]
+
+    },
+
    
    {
         brand: "Pagani",
