@@ -1510,6 +1510,48 @@ const paganiCars = [
 
     },
 
+
+   {
+        brand: "Pagani",
+        model: "Zonda 760 KAQ",
+
+        production:  "2014",
+        country: "Italy",
+
+        engine: "7.3l Mercedes-AMG V12",
+        power: "760 hp",
+        torque: "780 Nm",
+
+        transmission: "6-speed sequential",
+        drivetrain: "RWD",
+
+        acceleration: "2.6 s",
+        topSpeed: "350 km/h",
+
+        length: "4440 mm",
+        width: "2055 mm",
+        height: "1151 mm",
+
+        weight: "1210 kg",
+
+        productionCount: "1",
+        price: "unknown",
+
+        location: "Somewhere in Haar",
+
+      description: "",
+
+        images: [
+             {
+            src: "images/pagani/zonda/760kaq-1.jpg",
+            license: "CC BY-SA 4.0",
+            author: "MrWalkr",
+            source: "https://commons.wikimedia.org/wiki/File:2019_Pagani_Zonda_Oliver_Evolution_Roadster_SP22.jpg"
+        },
+        ]
+
+    },
+
    
    {
         brand: "Pagani",
