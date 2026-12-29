@@ -2407,7 +2407,7 @@ const porscheCars = [
 
    {
         brand: "Porsche",
-        model: "911 GT3 Rs Buzz Lightyear",
+        model: "911 GT3 RS Buzz Lightyear",
 
         production: "2026",
         country: "Germany",
@@ -2442,7 +2442,7 @@ const porscheCars = [
 
    {
         brand: "Porsche",
-        model: "911 GT3 Rs Le Mans Collection",
+        model: "911 GT3 RS Le Mans Collection",
 
         production: "2026",
         country: "Germany",
@@ -2469,6 +2469,41 @@ const porscheCars = [
         location: "Piech Family Collection",
 
       description: "Tribute to the 911 GT1 racecars",
+
+        images: []
+
+    },
+
+
+   {
+        brand: "Porsche",
+        model: "911 GT3 RS PECTO",
+
+        production: "2024",
+        country: "Germany",
+
+        engine: "4l flat-six boxer",
+        power: "525 hp",
+        torque: "465 Nm",
+
+        transmission: "7-speed manual",
+        drivetrain: "RWD",
+
+        acceleration: "3.2 s",
+        topSpeed: "296 km/h",
+
+        length: "4572 mm",
+        width: "1900 mm",
+        height: "1322 mm",
+
+        weight: "1430 kg",
+
+        productionCount: "1",
+        price: "unknown",
+
+        location: "unknown",
+
+      description: "PECTO=Porsche Experience Ceneter Toronto, livery is inspired by the Canadian flag",
 
         images: []
 
