@@ -1471,6 +1471,48 @@ const paganiCars = [
 
    {
         brand: "Pagani",
+        model: "Zonda 760 RS",
+
+        production:  "2012",
+        country: "Italy",
+
+        engine: "7.3l Mercedes-AMG V12",
+        power: "760 hp",
+        torque: "780 Nm",
+
+        transmission: "6-speed sequential",
+        drivetrain: "RWD",
+
+        acceleration: "2.6 s",
+        topSpeed: "350 km/h",
+
+        length: "4440 mm",
+        width: "2055 mm",
+        height: "1151 mm",
+
+        weight: "1280 kg",
+
+        productionCount: "1",
+        price: "unknown",
+
+        location: "Somewhere in Warsaw",
+
+      description: "La Bestia was the first Zonda 760, Zonda R and Cinque's child",
+
+        images: [
+             {
+            src: "images/pagani/zonda/760rs-1.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:2008_Pagani_Zonda_760_Attack.jpg"
+        },
+        ]
+
+    },
+
+   
+   {
+        brand: "Pagani",
         model: "Zonda Cinque",
 
         production:  "2009-2010",
