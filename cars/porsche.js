@@ -2610,6 +2610,41 @@ const porscheCars = [
 
     },
 
+
+   {
+        brand: "Porsche",
+        model: "911 GT3 70 Years Porsche Australia Edition (992.2)",
+
+        production: "2021-2022",
+        country: "Germany",
+
+        engine: "4l flat-six boxer",
+        power: "510 hp",
+        torque: "450 Nm",
+
+        transmission: "6-speed manual",
+        drivetrain: "RWD",
+
+        acceleration: "3.9 s",
+        topSpeed: "320 km/h",
+
+        length: "4573 mm",
+        width: "1852 mm",
+        height: "1279 mm",
+
+        weight: "1418 kg",
+
+        productionCount: "25",
+        price: "unknown",
+
+        location: "Somewhere in Beijing",
+
+      description: "Made for 70th anniversary of Porsche being in Australia",
+      
+        images: []
+
+    },
+
    
    {
         brand: "Porsche",
