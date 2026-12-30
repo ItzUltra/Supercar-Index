@@ -2643,7 +2643,7 @@ const porscheCars = [
       
         images: [
             {
-            src: "images/porsche/996/newzealand-1.jpg",
+            src: "images/porsche/992/newzealand-1.jpg",
             license: "CC BY-SA 4.0",
             author: "Calreyn88",
             source: "https://commons.wikimedia.org/wiki/File:Porsche_911_GT3_Touring_(10956).jpg"
@@ -2684,6 +2684,48 @@ const porscheCars = [
       description: "Made for Ferdinand Alexander Porsceh's 90th birthday",
       
         images: []
+
+    },
+
+
+   {
+        brand: "Porsche",
+        model: "911 GT3 Bergsport (992.2)",
+
+        production: "2026",
+        country: "Germany",
+
+        engine: "4l flat-six boxer",
+        power: "510 hp",
+        torque: "450 Nm",
+
+        transmission: "6-speed manual",
+        drivetrain: "RWD",
+
+        acceleration: "3.9 s",
+        topSpeed: "320 km/h",
+
+        length: "4573 mm",
+        width: "1852 mm",
+        height: "1279 mm",
+
+        weight: "1418 kg",
+
+        productionCount: "100",
+        price: "unknown",
+
+        location: "Porsche Classic Collection",
+
+      description: "Tribute to races in the Alps",
+      
+        images: [
+            {
+            src: "images/porsche/992/bergsport-1.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Alexander Migl",
+            source: "https://commons.wikimedia.org/wiki/File:Porsche_911_GT3_Touring_Bergsport_Auto_Zuerich_2026_IMG_8982.jpg"
+        },
+        ]
 
     },
 
