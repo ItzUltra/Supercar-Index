@@ -2436,28 +2436,28 @@ const porscheCars = [
 
         images: [
            {
-            src: "images/porsche/992/carreragts992-1.jpg",
-            license: "CC BY-SA 4.0",
-            author: "MrWalkr",
-            source: "https://commons.wikimedia.org/wiki/File:Porsche_911_(992)_Carrera_GTS.jpg"
-        },
-        {
-            src: "images/porsche/992/carreragts992-2.jpg",
-            license: "CC BY-SA 4.0",
-            author: "MrWalkr",
-            source: "https://commons.wikimedia.org/wiki/File:2021_Porsche_911_Carrera_GTS_Rear.jpg"
-        },
-        {
-            src: "images/porsche/992/carreragts992-3.jpg",
-            license: "CC BY-SA 4.0",
-            author: "Damian B Oh",
-            source: "https://commons.wikimedia.org/wiki/File:Porsche_992_911_Carrera_4_GTS_Convertible_Crayon_(5).jpg"
-},
-           {
-            src: "images/porsche/992/carreragts992-4.jpg",
+            src: "images/porsche/992/992gt32-1.jpg",
             license: "CC BY-SA 4.0",
             author: "Calreyn88",
-            source: "https://commons.wikimedia.org/wiki/File:2022_Porsche_911_992_Carrera_GTS.jpg" 
+            source: "https://commons.wikimedia.org/wiki/File:2023_Porsche_911_992_GT3_Touring.jpg"
+        },
+        {
+            src: "images/porsche/992/992gt32-2.jpg",
+            license: "CC BY 4.0",
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:2023_Porsche_911_GT3_Touring_2.jpg"
+        },
+        {
+            src: "images/porsche/992/992gt32-3.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:2022_Porsche_911_GT3_Touring.jpg"
+},
+           {
+            src: "images/porsche/992/992gt32-4.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:Porsche_911_GT3_992_2.jpg" 
         },
     ]
 
