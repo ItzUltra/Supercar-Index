@@ -2637,7 +2637,7 @@ const porscheCars = [
         productionCount: "25",
         price: "unknown",
 
-        location: "Somewhere in Beijing",
+        location: "Porsche Classic Collection",
 
       description: "Made for 70th anniversary of Porsche being in Australia",
       
@@ -2900,7 +2900,7 @@ const porscheCars = [
 
     {
         brand: "Porsche",
-        model: "911 TAG Turbo by Lazante",
+        model: "911 TAG Turbo by Lanzante",
 
         production: "2018-",
         country: "Germany-UK",
@@ -2948,7 +2948,7 @@ const porscheCars = [
 
    {
         brand: "Porsche",
-        model: "911 TAG Turbo Championship by Lazante",
+        model: "911 TAG Turbo Championship by Lanzante",
 
         production: "2024-",
         country: "Germany-UK",
