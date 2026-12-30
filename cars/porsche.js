@@ -2641,7 +2641,14 @@ const porscheCars = [
 
       description: "Made for 70th anniversary of Porsche being in Australia",
       
-        images: []
+        images: [
+            {
+            src: "images/porsche/996/newzealand-1.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:Porsche_911_GT3_Touring_(10956).jpg"
+        },
+        ]
 
     },
 
