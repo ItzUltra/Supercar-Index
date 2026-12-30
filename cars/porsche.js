@@ -2491,8 +2491,52 @@ const porscheCars = [
         price: "unknown",
 
         location: "Porsche Classic Collection",
+
+      description: "30th anniversary of Porsche Supercup",
       
         images: []
+
+    },
+
+
+   {
+        brand: "Porsche",
+        model: "911 GT3 Letzebuaerg Legacy (992.2)",
+
+        production: "2025",
+        country: "Germany",
+
+        engine: "4l flat-six boxer",
+        power: "510 hp",
+        torque: "450 Nm",
+
+        transmission: "6-speed manual",
+        drivetrain: "RWD",
+
+        acceleration: "3.9 s",
+        topSpeed: "320 km/h",
+
+        length: "4573 mm",
+        width: "1852 mm",
+        height: "1279 mm",
+
+        weight: "1435 kg",
+
+        productionCount: "1",
+        price: "unknown",
+
+        location: "Somewhere in Reckange-Sur-Mess",
+
+      description: "Made for Luxembourg's 75th birthday, paint by Jacques Schneider",
+      
+        images: [
+             {
+            src: "images/porsche/992/letzebuerg-4.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Alexander-93",
+            source: "https://commons.wikimedia.org/wiki/File:Porsche_992_GT3_with_touring_package_L%C3%ABtzebuerg_Legacy_IAA_2025_DSC_2023.jpg" 
+        },
+        ]
 
     },
 
