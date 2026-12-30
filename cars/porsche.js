@@ -2575,6 +2575,41 @@ const porscheCars = [
 
     },
 
+
+    {
+        brand: "Porsche",
+        model: "911 GT3 25 Years of Porsche China (992.2)",
+
+        production: "2026",
+        country: "Germany",
+
+        engine: "4l flat-six boxer",
+        power: "510 hp",
+        torque: "450 Nm",
+
+        transmission: "6-speed manual",
+        drivetrain: "RWD",
+
+        acceleration: "3.4 s",
+        topSpeed: "313 km/h",
+
+        length: "4573 mm",
+        width: "1852 mm",
+        height: "1279 mm",
+
+        weight: "1435 kg",
+
+        productionCount: "1",
+        price: "unknown",
+
+        location: "Somewhere in Beijing",
+
+      description: "Made for 25th anniversary of Porsche being in China",
+      
+        images: []
+
+    },
+
    
    {
         brand: "Porsche",
