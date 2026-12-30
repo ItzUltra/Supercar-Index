@@ -2729,6 +2729,76 @@ const porscheCars = [
 
     },
 
+
+   {
+        brand: "Porsche",
+        model: "911 GT3 Earls Cort 51 Edition (992.2)",
+
+        production: "2026",
+        country: "Germany",
+
+        engine: "4l flat-six boxer",
+        power: "510 hp",
+        torque: "450 Nm",
+
+        transmission: "6-speed manual / 7-speed automatic",
+        drivetrain: "RWD",
+
+        acceleration: "3.9 s",
+        topSpeed: "313 km/h",
+
+        length: "4573 mm",
+        width: "1852 mm",
+        height: "1279 mm",
+
+        weight: "1420 kg",
+
+        productionCount: "51",
+        price: "unknown",
+
+        location: "Somewhere in Chichester",
+
+      description: "Named after the first British Porsche show the Earls Court Motor Show in 1951",
+      
+        images: []
+
+    },
+
+
+   {
+        brand: "Porsche",
+        model: "911 GT3 Le Mans 1985 (992.2)",
+
+        production: "2021",
+        country: "Germany",
+
+        engine: "4l flat-six boxer",
+        power: "510 hp",
+        torque: "450 Nm",
+
+        transmission: "6-speed manual",
+        drivetrain: "RWD",
+
+        acceleration: "3.4 s",
+        topSpeed: "320 km/h",
+
+        length: "4573 mm",
+        width: "1852 mm",
+        height: "1279 mm",
+
+        weight: "1435 kg",
+
+        productionCount: "14",
+        price: "unknown",
+
+        location: "Somewhere in Karlskoga",
+
+      description: "Tribute to the 1985 winner Porsche 956",
+      
+        images: []
+
+    },
+
    
    {
         brand: "Porsche",
