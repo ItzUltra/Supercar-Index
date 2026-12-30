@@ -2501,7 +2501,7 @@ const porscheCars = [
 
    {
         brand: "Porsche",
-        model: "911 GT3 Letzebuaerg Legacy (992.2)",
+        model: "911 GT3 Letzebuerg Legacy (992.2)",
 
         production: "2025",
         country: "Germany",
@@ -2531,7 +2531,7 @@ const porscheCars = [
       
         images: [
              {
-            src: "images/porsche/992/letzebuerg-4.jpg",
+            src: "images/porsche/992/letzebuerg-1.jpg",
             license: "CC BY-SA 4.0",
             author: "Alexander-93",
             source: "https://commons.wikimedia.org/wiki/File:Porsche_992_GT3_with_touring_package_L%C3%ABtzebuerg_Legacy_IAA_2025_DSC_2023.jpg" 
