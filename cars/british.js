@@ -87,21 +87,15 @@ const arashCars = [
         images: [
             {
             src: "images/british/arash1-1.jpg",
-            license: "CC BY 4.0",
-            author: "Norbert Aepli",
-            source: "https://commons.wikimedia.org/wiki/File:2016-03-01_Geneva_Motor_Show_0775.JPG"
+            license: "CC BY-SA 4.0",
+            author: "Pablo Montoya Diego",
+            source: "https://commons.wikimedia.org/wiki/File:Arash_AF8_Cassini_(15).JPG"
         },
              {
             src: "images/british/arash1-2.jpg",
             license: "CC BY-SA 4.0",
-            author: "Alexander Migl",
-            source: "https://commons.wikimedia.org/wiki/File:Arash_AF10_Monaco_IMG_1211.jpg"
-        },
-              {
-            src: "images/british/arash1-3.jpg",
-            license: "CC BY 4.0",
-            author: "Norbert Aepli",
-            source: "https://commons.wikimedia.org/wiki/File:2016-03-01_Geneva_Motor_Show_0772.JPG"
+            author: "Pablo Montoya Diego",
+            source: "https://commons.wikimedia.org/wiki/File:Arash_AF8_Cassini_(17).JPG"
         }
         ]
 
