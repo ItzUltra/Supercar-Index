@@ -310,6 +310,68 @@ const landroverCars = [
    
 ];
 
+
+ /* ========================================
+   Lanzante CAR DATABASE
+======================================== */
+
+const lanzanteCars = [
+
+    {
+        brand: "Lanzante",
+        model: "95-59",
+
+        production: "2026",
+        country: "UK",
+
+        engine: "4l biturbo McLaren M840T V8",
+        power: "850 hp",
+        torque: "880 Nm",
+
+        transmission: "7-speed automatic",
+        drivetrain: "RWD",
+
+        acceleration: "2.8 s",
+        topSpeed: "330 km/h",
+
+        length: "4574 mm",
+        width: "1974 mm",
+        height: "1186 mm",
+
+        weight: "1250 kg",
+
+        productionCount: "59",
+        price: "$1.3-1.6M",
+
+        location: "Lanzante Ltd.",
+
+       description: "A 3 seater hypercar by Lanzante, Inspired by the McLaren F1, 95: 1995 when the Lanzante McLaren F1 GTR won in Le Man, 59: the F1 GTR had the number 59",
+
+        images: [
+            {
+            src: "images/british/defeder-1.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Mr.choppers",
+            source: "https://commons.wikimedia.org/wiki/File:2025_Land_Rover_Defender_110_P635_OCTA_in_Charente_Grey,_front_right.jpg"
+        },
+        {
+            src: "images/british/deender-2.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Mr.choppers",
+            source: "https://commons.wikimedia.org/wiki/File:2025_Land_Rover_Defender_110_P635_OCTA_in_Charente_Grey,_rear_right.jpg"
+        },
+        {
+            src: "images/british/defeder-3.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Matti Blume",
+            source: "https://commons.wikimedia.org/wiki/File:Land_Rover,_Auto_2025,_Zurich_(20251029-P1074453).jpg"
+        }
+        ]
+
+    }
+   
+];
+
 /* ========================================
    Gordon Murray Automotives CAR DATABASE
 ======================================== */
