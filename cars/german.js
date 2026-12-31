@@ -1,4 +1,69 @@
  /* ========================================
+   Capricorn CAR DATABASE
+======================================== */
+
+const capricornCars = [
+
+    {
+        brand: "Capricorn",
+        model: "01 Zagato",
+
+        production: "2026",
+        country: "Germany",
+
+        engine: "5.2l V8",
+        power: "900 hp",
+        torque: "1400 Nm",
+
+        transmission: "5-speed manual",
+        drivetrain: "RWD",
+
+        acceleration: "2.9 s",
+        topSpeed: "360 km/h",
+
+        length: "4736 mm",
+        width: "1669 mm",
+        height: "1100 mm",
+
+        weight: "1200 kg",
+
+        productionCount: "19",
+        price: "$3.4-3.5M",
+
+        location: "Don_Huayra Collection",
+
+        images: [
+         {
+            src: "images/german/mata-1.jpg",
+            license: "CC BY 2.0",
+            author: "SG2012",
+            source: "https://commons.wikimedia.org/wiki/File:Opel_Manta_i400_Replica_(1985).jpg"
+        },
+        {
+            src: "images/german/mana-2.jpg",
+            license: "CC BY-SA 3.0",
+            author: "Charles01",
+            source: "https://commons.wikimedia.org/wiki/File:Opel_Manta_400_rear_three-quarters_at_Schaffen-Diest_Fly-drive_2013.JPG"
+        },
+        {
+            src: "images/german/mata-3.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Vauxford",
+            source: "https://commons.wikimedia.org/wiki/File:1981_Opel_Manta_400_2.4_Front.jpg"
+        },
+        {
+            src: "images/german/mana-4.jpg",
+            license: "CC BY 2.0",
+            author: "estoril",
+            source: "https://commons.wikimedia.org/wiki/File:Opel_Manta_400_-_Race_Retro_2008_07.jpg"
+        }
+    ]
+
+    }
+   
+];
+
+/* ========================================
    Opel CAR DATABASE
 ======================================== */
 
