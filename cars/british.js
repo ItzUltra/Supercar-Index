@@ -6,7 +6,7 @@ const arashCars = [
 
     {
         brand: "Arash",
-        model: "Af10",
+        model: "AF10",
 
         production: "2010",
         country: "UK",
@@ -55,6 +55,58 @@ const arashCars = [
 
     },
 
+
+   {
+        brand: "Arash",
+        model: "AF8",
+
+        production: "2014-",
+        country: "UK",
+
+        engine: "7l V8",
+        power: "560 hp",
+        torque: "645 Nm",
+
+        transmission: "6-speed manual",
+        drivetrain: "RWD",
+
+        acceleration: "3.5 s",
+        topSpeed: "324 km/h",
+
+        length: "4150 mm",
+        width: "1900 mm",
+        height: "1100 mm",
+
+        weight: "1200 kg",
+
+        productionCount: "4",
+        price: "$700K",
+
+        location: "The Arash Collection",
+
+        images: [
+            {
+            src: "images/british/arash1-1.jpg",
+            license: "CC BY 4.0",
+            author: "Norbert Aepli",
+            source: "https://commons.wikimedia.org/wiki/File:2016-03-01_Geneva_Motor_Show_0775.JPG"
+        },
+             {
+            src: "images/british/arash1-2.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Alexander Migl",
+            source: "https://commons.wikimedia.org/wiki/File:Arash_AF10_Monaco_IMG_1211.jpg"
+        },
+              {
+            src: "images/british/arash1-3.jpg",
+            license: "CC BY 4.0",
+            author: "Norbert Aepli",
+            source: "https://commons.wikimedia.org/wiki/File:2016-03-01_Geneva_Motor_Show_0772.JPG"
+        }
+        ]
+
+    },
+   
    ];
 
    /* ========================================
