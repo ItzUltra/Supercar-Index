@@ -873,9 +873,9 @@ const mclarenCars = [
         images: [
          {
             src: "images/mclaren/alsahara-1.jpg",
-            license: "",
+            license: "none",
             author: "ChatGPT",
-            source: ""
+            source: "ChatGPT"
        }
         ]
 
@@ -1381,9 +1381,9 @@ const mclarenCars = [
         images: [
             {
             src: "images/mclaren/bespokeproject8-1.jpg",
-            license: "",
+            license: "none",
             author: "ChatGPT",
-            source: ""
+            source: "ChatGPT"
        }
         ]
 
@@ -1423,9 +1423,9 @@ const mclarenCars = [
         images: [
             {
             src: "images/mclaren/bespokeproject8-2.jpg",
-            license: "",
+            license: "none",
             author: "ChatGPT",
-            source: ""
+            source: "ChatGPT"
        }
         ]
 
