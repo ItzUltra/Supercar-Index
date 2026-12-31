@@ -32,6 +32,8 @@ const capricornCars = [
 
         location: "Don_Huayra Collection",
 
+     description: "A modern old styled hypercar,  the last car added in 2026",
+
         images: [
          {
             src: "images/german/capricorn-1.jpg",
