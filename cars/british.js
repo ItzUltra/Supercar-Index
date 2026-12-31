@@ -103,6 +103,68 @@ const arashCars = [
    
    ];
 
+
+  /* ========================================
+   Brabham CAR DATABASE
+======================================== */
+
+const brabhamCars = [
+
+    {
+        brand: "Brabham",
+        model: "BT62",
+
+        production: "2018-",
+        country: "UK-Australia",
+
+        engine: "5.4l V8",
+        power: "700 hp",
+        torque: "667 Nm",
+
+        transmission: "6-speed sequential",
+        drivetrain: "RWD",
+
+        acceleration: "2.8 s",
+        topSpeed: "322 km/h",
+
+        length: "4460 mm",
+        width: "1950 mm",
+        height: "1200 mm",
+
+        weight: "972 kg",
+
+        productionCount: "70",
+        price: "$1.4M",
+
+        location: "The Bailey Collection",
+
+       description: "A track hypercar by the Brabham formula1 team",
+
+        images: [
+            {
+            src: "images/british/defeder-1.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Mr.choppers",
+            source: "https://commons.wikimedia.org/wiki/File:2025_Land_Rover_Defender_110_P635_OCTA_in_Charente_Grey,_front_right.jpg"
+        },
+        {
+            src: "images/british/deender-2.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Mr.choppers",
+            source: "https://commons.wikimedia.org/wiki/File:2025_Land_Rover_Defender_110_P635_OCTA_in_Charente_Grey,_rear_right.jpg"
+        },
+        {
+            src: "images/british/defeder-3.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Matti Blume",
+            source: "https://commons.wikimedia.org/wiki/File:Land_Rover,_Auto_2025,_Zurich_(20251029-P1074453).jpg"
+        }
+        ]
+
+    }
+   
+];
+
    /* ========================================
    Keating CAR DATABASE
 ======================================== */
