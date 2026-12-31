@@ -148,6 +148,40 @@ const keatingCars = [
         }
         ]
 
+    },
+
+
+   {
+        brand: "keating",
+        model: "Bolt",
+
+        production: "2013",
+        country: "UK",
+
+        engine: "7l GM V8",
+        power: "640 hp",
+        torque: "637 Nm",
+
+        transmission: "5 or 6-speed manual",
+        drivetrain: "RWD",
+
+        acceleration: "2 s",
+        topSpeed: "370 km/h",
+
+        length: "4400 mm",
+        width: "1900 mm",
+        height: "1170 mm",
+
+        weight: "990 kg",
+
+        productionCount: "unknown",
+        price: "unknown",
+
+        location: "Unknown",
+
+
+        images: []
+
     }
    
 ];
