@@ -1422,7 +1422,7 @@ const mclarenCars = [
 
         images: [
             {
-            src: "images/mclaren/bespokeproject8-1.jpg",
+            src: "images/mclaren/bespokeproject8-2.jpg",
             license: "",
             author: "ChatGPT",
             source: ""
