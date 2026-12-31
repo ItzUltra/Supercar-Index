@@ -148,7 +148,7 @@ const brabhamCars = [
             source: "https://commons.wikimedia.org/wiki/File:2018_Brabham_BT62_5.4_Front.jpg"
         },
         {
-            src: "images/british/brabhamr-2.jpg",
+            src: "images/british/brabham-2.jpg",
             license: "CC BY-SA 4.0",
             author: "Vauxford",
             source: "https://commons.wikimedia.org/wiki/File:2018_Brabham_BT62_5.4_Rear.jpg"
