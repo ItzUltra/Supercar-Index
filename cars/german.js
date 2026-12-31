@@ -34,28 +34,10 @@ const capricornCars = [
 
         images: [
          {
-            src: "images/german/mata-1.jpg",
-            license: "CC BY 2.0",
-            author: "SG2012",
-            source: "https://commons.wikimedia.org/wiki/File:Opel_Manta_i400_Replica_(1985).jpg"
-        },
-        {
-            src: "images/german/mana-2.jpg",
-            license: "CC BY-SA 3.0",
-            author: "Charles01",
-            source: "https://commons.wikimedia.org/wiki/File:Opel_Manta_400_rear_three-quarters_at_Schaffen-Diest_Fly-drive_2013.JPG"
-        },
-        {
-            src: "images/german/mata-3.jpg",
+            src: "images/german/capricorn-1.jpg",
             license: "CC BY-SA 4.0",
-            author: "Vauxford",
-            source: "https://commons.wikimedia.org/wiki/File:1981_Opel_Manta_400_2.4_Front.jpg"
-        },
-        {
-            src: "images/german/mana-4.jpg",
-            license: "CC BY 2.0",
-            author: "estoril",
-            source: "https://commons.wikimedia.org/wiki/File:Opel_Manta_400_-_Race_Retro_2008_07.jpg"
+            author: "MrWalkr",
+            source: "https://commons.wikimedia.org/wiki/File:2026_Capricorn_01_Zagato_USG26.jpg"
         }
     ]
 
