@@ -1346,7 +1346,7 @@ const astonMartinCars = [
 
         images: [
            {
-            src: "images/mclaren/virageshootingbrake-1.jpg",
+            src: "images/astonmartin/virageshootingbrake-1.jpg",
             license: "none",
             author: "ChatGPT",
             source: "ChatGPT"
