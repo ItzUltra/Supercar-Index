@@ -1344,7 +1344,14 @@ const astonMartinCars = [
 
        description: "",
 
-        images: []
+        images: [
+           {
+            src: "images/mclaren/virageshootingbrake-1.jpg",
+            license: "none",
+            author: "ChatGPT",
+            source: "ChatGPT"
+       }
+        ]
 
     },
 
