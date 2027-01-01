@@ -3194,6 +3194,66 @@ const porscheCars = [
 
     },
 
+
+   {
+        brand: "Porsche",
+        model: "Boxster GTS",
+
+        production: "2014-2016",
+        country: "Germany",
+
+        engine: "3.4l flat-six boxer",
+        power: "330 hp",
+        torque: "370 Nm",
+
+        transmission: "6-speed manual / 7-speed automatic",
+        drivetrain: "RWD",
+
+        acceleration: "4.9 s",
+        topSpeed: "280 km/h",
+
+        length: "4404 mm",
+        width: "1801 mm",
+        height: "1262 mm",
+
+        weight: "1345-1375 kg",
+
+        productionCount: "unknown",
+        price: "$45-70K",
+
+        location: "unknown",
+
+      description: "Lil roadster 911",
+
+        images: [
+           {
+            src: "images/porsche/91k-1.jpg",
+            license: "CC BY-SA 3.0",
+            author: "Morio",
+            source: "https://commons.wikimedia.org/wiki/File:Porsche_917K_(Austria)_front-left_Porsche_Museum.jpg"
+        },
+        {
+            src: "images/porsche/917-2.jpg",
+            license: "CC BY-SA 3.0",
+            author: "Morio",
+            source: "https://commons.wikimedia.org/wiki/File:Porsche_917K_(Austria)_rear_Porsche_Museum.jpg"
+        },
+        {
+            src: "images/porsche/97k-3.jpg",
+            license: "CC BY-SA 3.0",
+            author: "Morio",
+            source: "https://commons.wikimedia.org/wiki/File:Porsche_917K_(Austria)_left_Porsche_Museum.jpg"
+        },
+            {
+            src: "images/porsche/97k-4.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Alexander Migl",
+            source: "https://commons.wikimedia.org/wiki/File:Porsche_917_Classic-Days_2022_IMG_6984.jpg"
+        }
+    ]
+
+    },
+
    
    {
         brand: "Porsche",
