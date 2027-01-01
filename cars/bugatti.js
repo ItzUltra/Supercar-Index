@@ -330,17 +330,11 @@ const bugattiCars = [
         location: "unknown",
 
         images: [
-          {
+         {
             src: "images/bugatti/chiron/chironsport-1.jpg",
             license: "CC BY-SA 4.0",
-            author: "Calreyn88",
-            source: "https://commons.wikimedia.org/wiki/File:Bugatti_Chiron_Sport_16.jpg"
-        },
-        {
-            src: "images/bugatti/chiron/chironsport-2.jpg",
-            license: "CC BY-SA 4.0",
-            author: "Calreyn88",
-            source: "https://commons.wikimedia.org/wiki/File:Bugatti_Chiron_Sport_17.jpg"
+            author: "MrWalkr",
+            source: "https://commons.wikimedia.org/wiki/File:2019_Bugatti_Chiron_Sport_SCD24.jpg"
         },
         {
             src: "images/bugatti/chiron/chironsport-3.jpg",
@@ -1535,7 +1529,20 @@ const bugattiCars = [
 
         location: "one is located somewhere in Buggenhout",
 
-        images: []
+        images: [
+          {
+            src: "images/bugatti/chiron/noirelegance-1.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:Bugatti_Chiron_Sport_16.jpg"
+        },
+        {
+            src: "images/bugatti/chiron/noirelegance-2.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Calreyn88",
+            source: "https://commons.wikimedia.org/wiki/File:Bugatti_Chiron_Sport_17.jpg"
+        },
+        ]
 
     },
 
