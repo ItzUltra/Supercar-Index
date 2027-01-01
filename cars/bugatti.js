@@ -1423,7 +1423,14 @@ const bugattiCars = [
 
         location: "somewhere in: Opfikon, other twos location is unknown",
 
-        images: []
+        images: [
+         {
+            src: "images/bugatti/veyron/ettorebugatti-1.jpg",
+            license: "none",
+            author: "ChatGPT",
+            source: "ChatGPT"
+       }
+        ]
 
     },
 
@@ -1456,7 +1463,14 @@ const bugattiCars = [
 
         location: "somewhere in: Rotterdam,Miskolc,Haar",
 
-        images: []
+        images: [
+         {
+            src: "images/bugatti/chiron/lebe-1.jpg",
+            license: "none",
+            author: "ChatGPT",
+            source: "ChatGPT"
+       }
+        ]
 
     },
 
@@ -1575,7 +1589,14 @@ const bugattiCars = [
 
         location: "one is located somewhere in Dubai",
 
-        images: []
+        images: [
+          {
+            src: "images/bugatti/chiron/noirsportive-1.jpg",
+            license: "none",
+            author: "ChatGPT",
+            source: "ChatGPT"
+       }
+        ]
 
     },
 
