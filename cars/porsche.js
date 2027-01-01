@@ -3223,32 +3223,26 @@ const porscheCars = [
 
         location: "unknown",
 
-      description: "Lil roadster 911",
+      description: "Lil roadster 911,  First car added in 2027",
 
         images: [
            {
-            src: "images/porsche/91k-1.jpg",
-            license: "CC BY-SA 3.0",
-            author: "Morio",
-            source: "https://commons.wikimedia.org/wiki/File:Porsche_917K_(Austria)_front-left_Porsche_Museum.jpg"
-        },
-        {
-            src: "images/porsche/917-2.jpg",
-            license: "CC BY-SA 3.0",
-            author: "Morio",
-            source: "https://commons.wikimedia.org/wiki/File:Porsche_917K_(Austria)_rear_Porsche_Museum.jpg"
-        },
-        {
-            src: "images/porsche/97k-3.jpg",
-            license: "CC BY-SA 3.0",
-            author: "Morio",
-            source: "https://commons.wikimedia.org/wiki/File:Porsche_917K_(Austria)_left_Porsche_Museum.jpg"
-        },
-            {
-            src: "images/porsche/97k-4.jpg",
+            src: "images/porsche/boxstergts-1.jpg",
             license: "CC BY-SA 4.0",
-            author: "Alexander Migl",
-            source: "https://commons.wikimedia.org/wiki/File:Porsche_917_Classic-Days_2022_IMG_6984.jpg"
+            author: "Cjp24",
+            source: "https://commons.wikimedia.org/wiki/File:Porsche_981_Boxster_GTS_(1).jpg"
+        },
+        {
+            src: "images/porsche/boxstergts-2.jpg",
+            license: "CC BY-SA 4.0",
+            author: "Cjp24",
+            source: "https://commons.wikimedia.org/wiki/File:Porsche_981_Boxster_GTS_(3).jpg"
+        },
+        {
+            src: "images/porsche/boxstergts-3.jpg",
+            license: "CC BY-SA 2.0",
+            author: "Alexandre Prevot",
+            source: "https://commons.wikimedia.org/wiki/File:Porsche_Boxster_GTS_(18358920523).jpg"
         }
     ]
 
